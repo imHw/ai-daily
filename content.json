@@ -1,89 +1,89 @@
 {
   "issue": {
-    "vol": "2026338",
-    "date": "2026年12月4日",
-    "weekday": "星期五",
-    "dateISO": "2026-12-04",
-    "tagline": "Claude 可本地部署 · Gemini 覆盖 184 国 · Dots 登陆欧盟，ChatGPT 重启设计"
+    "vol": "2026339",
+    "date": "2026年12月5日",
+    "weekday": "星期六",
+    "dateISO": "2026-12-05",
+    "tagline": "后量子加密开跑 · Grok Bot 1.0 深度 · Pillowfort 游戏画布 · Claude 上 Apple Watch"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "Claude 可部署到客户数据中心，Gemini 扩至 184 国免费，ChatGPT 推出 Dots 与全新界面",
+    "title": "后量子安全成为新的基础设施竞赛，Grok Bot 1.0 宣告「数字同事」时代",
     "paras": [
-      "Anthropic 今日官宣 Claude 可通过 AWS AI Factories 以本地形式部署：组织可以在自己的数据中心运行 Claude，提示和输出数据不出门。这是 Claude 从纯 API 走向企业级部署的关键一步——AWS 负责底层基础设施，客户只需申请可用区域即可上线。同日，Claude 还发布了一条关于悉尼 garvan 研究所的科普内容，展示科学家如何用 Claude 探索疾病成因与新药研发路径。",
-      "Google 的 Josh Woodward 宣布：Gemini 现在向全球 184 个国家和地区免费提供任务型使用能力——15 天内从 6 国扩至 184 国。他强调大多数人仍把 AI 当作问答机器，而 Gemini App 正在培养一种新习惯：把任务交给 Gemini，让它成为后台的个人助理帮你省时间省钱。",
-      "Sam Altman 在 X 发文确认：Dots（ChatGPT 的思考可视化功能）今日面向 Plus 用户开放，同时登陆欧盟；此外还附带一次 ChatGPT App 的重启式 redesign，Altman 本人表示「非常喜欢这个新版本」。Thibault Sottiaux 紧随其后发布更新说明，称 EU 用户和 Plus 订阅者同步获得该功能。"
+      "后量子加密（PQC）正式从论文走进生产环境。Vercel 的 Guillermo Rauch 宣布正在 CDN 上测试 P-384 证书——384 位椭圆曲线，强于 P-256 与 RSA-2048，目前后量子就绪度评分 96/100；他还开源了检查工具并写了份「加密末日」生存指南。Box CEO Aaron Levie 同日发布表态：「每家企业都应假设这会是大事，是时候转向后量子了。」Replit 的 Amjad Masad 则更直接：Replit 托管的应用默认启用后量子加密。针对「现在截获、日后解密」的威胁，Web 基础设施正在集体换挡。",
+      "本期播客围绕 SpaceX AI 的 Grok Bot 1.0 展开：核心叙事是从 agent 到 bot 的代际跃迁——bot 是更人类化的「数字同事」，会参加你的会议、主动干活、持续学习。1.0 版本打包了多人协作队友（multiplayer teammates）、主动式队友、更强的 computer use 与连接能力。产品势能上，Grok Bot 9 月周活 40 万，10 月付费周活已达 80 万。",
+      "消费端两连发：Claude 的个人财务功能（Personal Finance）已对美国 100% 的 Pro、Max、Ultra 用户开放 beta，同时 Claude 登陆 Apple Watch，可手腕上发起或续接语音对话；Google Labs 推出 Pillowfort——用想法或手绘草图直接生成可玩、可再编辑的 2D/3D 游戏，并给尝鲜用户重置了积分、发起假日主题游戏挑战。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "LLMs 为何可能先掌握科学方法，再掌握生物学 — Sri Kosuri（Octant Bio CEO）",
-    "meta": "Latent Space · Sri Kosuri · 2026年12月3日",
+    "title": "Grok Bot 1.0 深度：当团队里每个人都有一只 bot — Lauren Tan & Matt Palmer",
+    "meta": "Latent Space · Lauren Tan & Matt Palmer · 2026年12月4日",
     "paras": [
-      "这一期的核心论点相当反直觉：生物比人类思维更复杂，因此 AI 在做科学发现这件事上，反而会比理解生物学本身更有优势。Sri Kosuri 是 Octant Bio 的联合创始人兼 CEO，早年曾在 George Church 实验室做病毒基因组重构，后任 UCLA 教授并顺利拿到终身教职，才转身创办公司至今。他的第一条药物已进入临床试验阶段，这次做客 Latent Space 聊了两个重点：Octant 的临床进展，以及即将公开的新数据集 Open ADMET。",
-      "Kosuri 用一个尖锐的类比说明了问题本质：如果抑郁症只是培养皿里的一团细胞，CRISPR 敲一遍就解了。但疾病的复杂性往往是涌现出来的——在一个细胞、一个器官或整个身体的层面交织在一起，我们甚至不知道哪一层才是关键。药物研发不是人笨，而是模型不够好。他由此推断，AI 或许能更快学会写下来的「科学方法论」（即人类思维的显式化流程），而不是直接学会理解生物学本身——因为前者结构清晰，后者充满未知的层次嵌套。",
-      "整期 podcast 还有一个有趣的话题是关于「如何挑选对的模型」。Kosuri 反问主持人：如果你得了抑郁症，你能不能拿一管抑郁放在培养皿里做实验？答案显然是不行。这暗示了在 biology 这种复杂系统面前，即便拥有最强大的 LLM，选择正确建模层次的「品味」本身就是最难的部分——而这恰恰是 AI 目前最欠缺的人类判断力。"
+      "这是 Latent Space 对 Grok Bot 1.0 的正式拆解。两位嘉宾 Lauren Tan 和 Matt Palmer 是 SpaceX AI 的核心人物：Matt 的 changelog 视频在 X 上单条 4000 万播放，Elon 是他的常驻回复者；Lauren 则是 AIE Day 后一个月就被封为「史上最火 AI Engineer 演讲者」的人。团队在 8 月完成了对 Cursor 的收购（600 亿美元，终于交割），Grok Bot 随后于 8 月发布，9 月周活 40 万，10 月付费周活 80 万。",
+      "本期最值得带走的框架是 Swyx 提出的「agent → bot」代际观察：表面上 bot 只是 agent 的更人类化说法，实际上它打包了 proactive、ambient、continual learning 这些原本各叫各名字的下一代 agent 概念，统一成了「数字同事」——它会替你参加会议、主动提 PR。同期 Cognition 收购 Poke.com 并改造成 Devin Bots，也印证了这条赛道。嘉宾分享的用法：Lauren 把 bot 连上所有工具（connectors 越多越顺），主持人演示了让 bot 直接和同事的 bot 在 Slack 里对话、搞懂变更再提 PR 的工作流。",
+      "团队内部也聊了分歧：上个月合了 11,000 个 PR，「但这不意味着有 11,000 个新功能」——速度不等于产品判断。对工程师的建议是多建连接、把 bot 当队友用，并期待 2027 年 agent 演化的下一个词：engines（引擎）。"
     ],
-    "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo"
+    "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg"
   },
   "voices": {
     "label": "建造者观点",
     "items": [
       {
-        "name": "Sam Altman",
-        "org": "CEO @OpenAI",
-        "handle": "sama",
-        "text": "Dots 今日登陆 Plus 和欧盟，同时还带来了 ChatGPT App 的一次全量重启式设计——他自己评价「非常喜欢这个新版」。这条推文获得超过 3800 赞，是近期 OpenAI 动态中热度最高的帖子之一。",
-        "url": "https://x.com/sama/status/2128248766792618217"
-      },
-      {
-        "name": "Josh Woodward",
-        "org": "VP @Google Labs / Gemini App",
-        "handle": "joshwoodward",
-        "text": "Gemini 在 15 天内将免费可用的国家和地区从 6 个扩展到 184 个，接下来正计划开放欧洲市场。他指出，大多数用户仍然把 AI 当问答机器用，但现在越来越多的人在 Gemini App 上养成一个新习惯——把任务丢给 Gemini，让它在后台帮自己省时间省钱。",
-        "url": "https://x.com/joshwoodward/status/2128229982975689048"
-      },
-      {
         "name": "Guillermo Rauch",
         "org": "CEO @Vercel",
         "handle": "rauchg",
-        "text": "Vercel MCP 正式发布 AI Gateway MCP 工具集（generate_ai_gateway_text / generate_ai_gateway_decision）。编码 agent 接入 Vercel MCP 后，除了读 traces 和 logs，还能直接生成图片。Rauch 展望：一旦 MCP Events 广泛部署，image/video generation 的回调用、批量推理调度等场景会彻底改变 agent 的工作流。",
-        "url": "https://x.com/rauchg/status/2128193805446746423"
+        "text": "Vercel 正在 CDN 上测试 P-384 后量子证书的灰度发布，目前后量子就绪度评分 96/100。他还写了份应对加密「末日」的实地指南，覆盖对 Web、数据、鉴权、加密货币的冲击，并开源了检查自家后量子就绪度的工具。",
+        "url": "https://x.com/rauchg/status/2128619417483592118"
       },
       {
-        "name": "Claude (官方账号)",
-        "org": "@anthropicai",
-        "handle": "claudeai",
-        "text": "Claude 现可通过 AWS AI Factories 在客户自有数据中心内网部署，所有 prompt 和输出数据保留在企业内部，基础设施由 AWS 构建和维护。与此同时，Garvan 研究所的科学家团队展示了他们如何使用 Claude 研究疾病成因和开发新药。两条推文合计获得超过 9000 赞。",
-        "url": "https://x.com/claudeai/status/2128280613883162826"
-      },
-      {
-        "name": "Dan Shipper",
-        "org": "CEO @Every",
-        "handle": "danshipper",
-        "text": "Codex 原开发者 Andrew Ambrosino 在 Thesis 2027 会议上谈了一个关键洞察：Codex 应用当前功能太多，已经到了「即将决定删减某些模块」的边缘。新模型迭代速度太快，计划模式和目标模式这类功能，可能在下个模型版本就变得过时。他认为未来每 3 个月就有新一代模型，产品形态决策永远要在「现在好用」和「下月过时」之间走钢丝。",
-        "url": "https://x.com/danshipper/status/2128176755274113260"
+        "name": "Aaron Levie",
+        "org": "CEO @Box",
+        "handle": "levie",
+        "text": "「每家企业都应该假设这件事马上会非常重要，是时候转向后量子了。」Box 正在加速后量子安全迁移——「还有很多活要干，但我们正在踩油门」。",
+        "url": "https://x.com/levie/status/2128393047834816869"
       },
       {
         "name": "Amjad Masad",
         "org": "CEO @Replit",
         "handle": "amasad",
-        "text": "「最好的 AI 安全提案不是对抗行业竞争，而是利用竞争动力——把 RSI（递归自我改进）绑定到公共部署。」他引用一条热帖表示这是行业内近年最优雅的安全思路，既不妨碍创新，又能通过市场机制约束风险外溢。",
-        "url": "https://x.com/amasad/status/2128279527873028432"
+        "text": "Replit 托管的应用现在默认启用后量子加密。另一条观察：Replit 用户开始让 Agent 跑「一周级」的长项目并且效果很好——「AI 现在感觉像个真正的队友」。",
+        "url": "https://x.com/amasad/status/2128710373033619560"
       },
       {
-        "name": "Thariq",
-        "org": "现 @OpenAI，前 @Anthropic Claude Code",
-        "handle": "trq212",
-        "text": "支持 OpenAI 将内部更强模型的访问权限逐步推向公众的做法，认为这不仅对 RSI 节奏有益，更是公平性和技术普惠的问题——内部存在比公开更强的模型，本质上违背了这一精神。但他也承认定价和分类器层面的难题尚未完全解决。",
-        "url": "https://x.com/trq212/status/2128294166715380114"
+        "name": "Google Labs",
+        "org": "官方 @GoogleLabs",
+        "handle": "GoogleLabs",
+        "text": "新实验 Pillowfort：把想法或自己的手绘草图变成可玩、可再编辑的 2D/3D 游戏，全程保持手工控制。官方还给尝鲜用户重置了积分，并发起挑战：做一个「假日混乱大逃亡」主题游戏放评论区，官方会试玩并把喜欢的加进 showcase。",
+        "url": "https://x.com/GoogleLabs/status/2128554301614420249"
       },
       {
-        "name": "Garry Tan",
-        "org": "President & CEO @Y Combinator",
-        "handle": "garrytan",
-        "text": "提出一个问题发问社区：福布斯 Midas List 前十的创业者，有几个人同时也能排进 GitHub 月度开源贡献 Top 10？他用 gstack 工具做了一个交叉查询，暗示真正顶尖的创业者应当兼具投资眼光和工程动手能力。",
-        "url": "https://x.com/garrytan/status/2128313838764544295"
+        "name": "Claude",
+        "org": "官方 @anthropicai",
+        "handle": "claudeai",
+        "text": "两条产品动态：Claude 的个人财务（Personal Finance）功能已对美国 100% 的 Pro、Max、Ultra 用户开放 beta；Claude 登陆 Apple Watch，可以从手腕发起语音对话或续接最近的会话，全套餐可用。",
+        "url": "https://x.com/claudeai/status/2128554320027066723"
+      },
+      {
+        "name": "Swyx",
+        "org": "Latent Space 创始人 / AI Engineer 大会",
+        "handle": "swyx",
+        "text": "预告本期 Grok Bot 1.0 深度：让 bot 去 Slack 找同事的 bot 聊清楚变更、回来提 PR。同时宣布 Latent Space 在招全职记者、制片、研究员，方向是 1) 创业公司 2) 企业 3) 模型/产品评测，旧金山优先，美国可远程。",
+        "url": "https://x.com/swyx/status/2128724609763877013"
+      },
+      {
+        "name": "Peter Yang",
+        "org": "AI 教程与访谈博主",
+        "handle": "petergyang",
+        "text": "Ramp 的企业榜单里最让他意外的点：OpenAI 在增长上落后 Anthropic 12 个名次。另写了一篇「AI 如何像颠覆软件一样颠覆媒体」的文章，核心判断：他现在大部分线上内容是通过 AI 对话线程消费的，创作者必须适应这个分发变革。",
+        "url": "https://x.com/petergyang/status/2128634684859097546"
+      },
+      {
+        "name": "Aditya Agarwal",
+        "org": "GP @SPC",
+        "handle": "adityaag",
+        "text": "「推理（inference）将成为有史以来最大的市场。」他所在的 SPC 从 2019 年就开始投 Baseten（当时 BERT 和 GPT-2 还被当玩具 demo），为团队的新融资祝贺。",
+        "url": "https://x.com/adityaag/status/2128541316476772715"
       }
     ]
   },
@@ -91,8 +91,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 15 位建造者 · 26 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 15 位建造者，26 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-03 06:41 UTC",
-    "generatedAt": "2026-12-04T02:00:51.742Z"
+    "source": "follow-builders feed · 14 位建造者 · 32 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 14 位建造者，32 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-04 06:29 UTC",
+    "generatedAt": "2026-12-05T02:10:00.000Z"
   }
 }

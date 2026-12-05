@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月5日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026339</span><span>2026年12月5日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">后量子加密开跑 · Grok Bot 1.0 深度 · Pillowfort 游戏画布 · Claude 上 Apple Watch</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>后量子安全成为新的基础设施竞赛，Grok Bot 1.0 宣告「数字同事」时代</h1>
+      <p>后量子加密（PQC）正式从论文走进生产环境。Vercel 的 Guillermo Rauch 宣布正在 CDN 上测试 P-384 证书——384 位椭圆曲线，强于 P-256 与 RSA-2048，目前后量子就绪度评分 96/100；他还开源了检查工具并写了份「加密末日」生存指南。Box CEO Aaron Levie 同日发布表态：「每家企业都应假设这会是大事，是时候转向后量子了。」Replit 的 Amjad Masad 则更直接：Replit 托管的应用默认启用后量子加密。针对「现在截获、日后解密」的威胁，Web 基础设施正在集体换挡。</p>
+          <p>本期播客围绕 SpaceX AI 的 Grok Bot 1.0 展开：核心叙事是从 agent 到 bot 的代际跃迁——bot 是更人类化的「数字同事」，会参加你的会议、主动干活、持续学习。1.0 版本打包了多人协作队友（multiplayer teammates）、主动式队友、更强的 computer use 与连接能力。产品势能上，Grok Bot 9 月周活 40 万，10 月付费周活已达 80 万。</p>
+          <p>消费端两连发：Claude 的个人财务功能（Personal Finance）已对美国 100% 的 Pro、Max、Ultra 用户开放 beta，同时 Claude 登陆 Apple Watch，可手腕上发起或续接语音对话；Google Labs 推出 Pillowfort——用想法或手绘草图直接生成可玩、可再编辑的 2D/3D 游戏，并给尝鲜用户重置了积分、发起假日主题游戏挑战。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Grok Bot 1.0 深度：当团队里每个人都有一只 bot — Lauren Tan &amp; Matt Palmer</h2>
+      <div class="meta-line">Latent Space · Lauren Tan &amp; Matt Palmer · 2026年12月4日</div>
+      <p>这是 Latent Space 对 Grok Bot 1.0 的正式拆解。两位嘉宾 Lauren Tan 和 Matt Palmer 是 SpaceX AI 的核心人物：Matt 的 changelog 视频在 X 上单条 4000 万播放，Elon 是他的常驻回复者；Lauren 则是 AIE Day 后一个月就被封为「史上最火 AI Engineer 演讲者」的人。团队在 8 月完成了对 Cursor 的收购（600 亿美元，终于交割），Grok Bot 随后于 8 月发布，9 月周活 40 万，10 月付费周活 80 万。</p>
+          <p>本期最值得带走的框架是 Swyx 提出的「agent → bot」代际观察：表面上 bot 只是 agent 的更人类化说法，实际上它打包了 proactive、ambient、continual learning 这些原本各叫各名字的下一代 agent 概念，统一成了「数字同事」——它会替你参加会议、主动提 PR。同期 Cognition 收购 Poke.com 并改造成 Devin Bots，也印证了这条赛道。嘉宾分享的用法：Lauren 把 bot 连上所有工具（connectors 越多越顺），主持人演示了让 bot 直接和同事的 bot 在 Slack 里对话、搞懂变更再提 PR 的工作流。</p>
+          <p>团队内部也聊了分歧：上个月合了 11,000 个 PR，「但这不意味着有 11,000 个新功能」——速度不等于产品判断。对工程师的建议是多建连接、把 bot 当队友用，并期待 2027 年 agent 演化的下一个词：engines（引擎）。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=v5IJwVnTxzg">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · CEO @Vercel</span>
+              
+            </div>
+            <p class="voice-quote">Vercel 正在 CDN 上测试 P-384 后量子证书的灰度发布，目前后量子就绪度评分 96/100。他还写了份应对加密「末日」的实地指南，覆盖对 Web、数据、鉴权、加密货币的冲击，并开源了检查自家后量子就绪度的工具。 <a class="read-more" href="https://x.com/rauchg/status/2128619417483592118" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · CEO @Box</span>
+              
+            </div>
+            <p class="voice-quote">「每家企业都应该假设这件事马上会非常重要，是时候转向后量子了。」Box 正在加速后量子安全迁移——「还有很多活要干，但我们正在踩油门」。 <a class="read-more" href="https://x.com/levie/status/2128393047834816869" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · CEO @Replit</span>
+              
+            </div>
+            <p class="voice-quote">Replit 托管的应用现在默认启用后量子加密。另一条观察：Replit 用户开始让 Agent 跑「一周级」的长项目并且效果很好——「AI 现在感觉像个真正的队友」。 <a class="read-more" href="https://x.com/amasad/status/2128710373033619560" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Google Labs</span>
+              <span class="voice-handle">@GoogleLabs · 官方 @GoogleLabs</span>
+              
+            </div>
+            <p class="voice-quote">新实验 Pillowfort：把想法或自己的手绘草图变成可玩、可再编辑的 2D/3D 游戏，全程保持手工控制。官方还给尝鲜用户重置了积分，并发起挑战：做一个「假日混乱大逃亡」主题游戏放评论区，官方会试玩并把喜欢的加进 showcase。 <a class="read-more" href="https://x.com/GoogleLabs/status/2128554301614420249" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · 官方 @anthropicai</span>
+              
+            </div>
+            <p class="voice-quote">两条产品动态：Claude 的个人财务（Personal Finance）功能已对美国 100% 的 Pro、Max、Ultra 用户开放 beta；Claude 登陆 Apple Watch，可以从手腕发起语音对话或续接最近的会话，全套餐可用。 <a class="read-more" href="https://x.com/claudeai/status/2128554320027066723" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · Latent Space 创始人 / AI Engineer 大会</span>
+              
+            </div>
+            <p class="voice-quote">预告本期 Grok Bot 1.0 深度：让 bot 去 Slack 找同事的 bot 聊清楚变更、回来提 PR。同时宣布 Latent Space 在招全职记者、制片、研究员，方向是 1) 创业公司 2) 企业 3) 模型/产品评测，旧金山优先，美国可远程。 <a class="read-more" href="https://x.com/swyx/status/2128724609763877013" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 教程与访谈博主</span>
+              
+            </div>
+            <p class="voice-quote">Ramp 的企业榜单里最让他意外的点：OpenAI 在增长上落后 Anthropic 12 个名次。另写了一篇「AI 如何像颠覆软件一样颠覆媒体」的文章，核心判断：他现在大部分线上内容是通过 AI 对话线程消费的，创作者必须适应这个分发变革。 <a class="read-more" href="https://x.com/petergyang/status/2128634684859097546" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · GP @SPC</span>
+              
+            </div>
+            <p class="voice-quote">「推理（inference）将成为有史以来最大的市场。」他所在的 SPC 从 2019 年就开始投 Baseten（当时 BERT 和 GPT-2 还被当玩具 demo），为团队的新融资祝贺。 <a class="read-more" href="https://x.com/adityaag/status/2128541316476772715" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 14 位建造者 · 32 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 14 位建造者，32 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-04 06:29 UTC<br>
+      生成于 2026-12-05T02:10:00.000Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
