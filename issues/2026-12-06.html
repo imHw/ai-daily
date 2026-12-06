@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月6日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026340</span><span>2026年12月6日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Ode 融 15 亿美元 · Agentmaxxing 时代 · Project Genie 开放 · Shape Up 遇上 agent</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「服务业务」被 agent 重新定价：Ode 融 15 亿美元，Y Combinator 称 3 人团队 7 个月做到 8000 万 ARR</h1>
+      <p>本期最强信号来自两个相互印证的故事。其一：Ode 放出史上第一支播客，完整披露了从 Fractional 到 Ode 的演进路径，以及以约 100 人团队拿到 Anthropic、Blackstone、Hellman &amp; Friedman、Goldman Sachs 等 15 亿美元融资的过程。Ode 的核心叙事是 Forward Deployed Engineering（FDE）：「4 个对的人 + 对的技术 + 对的初始条件 + 客户认同，几个月内就能对公司产生 10 亿美元级的影响」，而 Lenny 的数据也显示 FDE 是当下增长最快的技术岗位。其二：Y Combinator CEO Garry Tan 转述了一家 3 位联合创始人、靠一支 agent 编队 7 个月从零做到 8000 万美元年化营收的公司，并给出判断：「通过 agentmaxxing 实现规模化」的新时代已经到来。</p>
+          <p>Box CEO Aaron Levie 补充了同一趋势的另一面：以知识工作为主的公司（软件、IT、咨询、设计、交易）如果现在起步，相比传统企业有巨大优势——「10 人的公司越来越多地表现得像 100 人公司，未来 1000 人公司将拥有 10000 人公司的产出」。当 agent 承担大部分执行时，工作流程、信息组织、目标设定方式都会彻底改变，行业竞争格局将被重写，相邻领域的新玩家也会靠 AI 进入自己原本够不到的市场。</p>
+          <p>产品侧两条值得注意：Google 的 Project Genie（Genie 4 玩法）已对 Google AI Ultra 订阅者开放、AI Pro 用户可排队等候；Vercel 的 Guillermo Rauch 宣布 AI Gateway 提供免费 token，走的是美国本地推理。方法论上，Dan Shipper 采访 Basecamp 联合创始人 Jason Fried，聊「vibe coding 时代 Shape Up 还剩什么」：探索便宜了，但纪律不能丢，不然产品会变成「郊区蔓延」而不是「紧凑的城市街区」。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>走进 Ode：Anthropic 15 亿美元 AI 服务押注背后的 FDE 故事 — Eddie Siegel &amp; Hugh Wimberly</h2>
+      <div class="meta-line">Latent Space · Eddie Siegel &amp; Hugh Wimberly · 2026年12月4日</div>
+      <p>这是 Ode 的第一支播客，嘉宾 Eddie Siegel 与 Hugh Wimberly 把从 Fractional 到 Ode 的完整故事讲了个遍。Eddie 是公司的起点：创业初期团队只有 30 来人，「上一任团队走的时候把源码装在 Word 文档里交接」，之后 Ode 在低调中运转了两年半，「一直打得很漂亮，但只有公司里的人和客户知道」。</p>
+          <p>最值得记住的判断是关于 FDE（Forward Deployed Engineering）这门生意本身：「四个对的人、对的技术、对的初始条件、加上客户的认同，几个月内就能对公司产生 10 亿美元级的影响」，这就是 Ode 的轨迹；而「最大的可能生意」是他们押的方向，「我们正处在一个可以真正做出万亿美元级服务业务的时刻」。融资 15 亿美元的阵容包括 Anthropic、Blackstone、Hellman &amp; Friedman、Goldman Sachs，团队规模约 100 人。</p>
+          <p>主持人还点出行业背景：Lenny's Podcast 数据显示 FDE 是增长最快的技术岗位赛道，Ode 的播客正是围绕「为什么优质的 FDE 既稀缺又值钱」展开。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=KpqDOP3YoTo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · CEO @Y Combinator</span>
+              
+            </div>
+            <p class="voice-quote">「7 个月从零做到 8000 万美元年化营收，3 位联合创始人，一支 agent 编队。通过 agentmaxxing 实现规模化的新时代已经到来。」（该条点赞 1400+，为本期热度最高的观点） <a class="read-more" href="https://x.com/garrytan/status/2128996104624832709" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · CEO @Box</span>
+              
+            </div>
+            <p class="voice-quote">以知识工作为主的公司现在起步，相比同领域传统企业有巨大优势。当 agent 承担大部分执行时，工作流、信息组织、目标设定方式都会巨变：「10 人的公司越来越多表现得像 100 人公司，未来 1000 人公司会拥有 1 万人的产出」。这会改变许多行业的竞争格局，也会有新创业公司从零开始，用更低价格、更高质量服务更多客户。 <a class="read-more" href="https://x.com/levie/status/2129092696388354389" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@trq212 · OpenAI（前 Anthropic Claude Code）</span>
+              
+            </div>
+            <p class="voice-quote">「很高兴看到 AI 公司最近对公众的透明度，无法高估其中一些内容此前是守了多严的秘密。」（该条点赞 2500+） <a class="read-more" href="https://x.com/trq212/status/2128935186499063961" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · CEO @Vercel</span>
+              
+            </div>
+            <p class="voice-quote">两条产品动态：一是 2.0 版本「很 beautiful」；二是 AI Gateway 提供免费 token，「不是 ZDR（零数据留存），但走的是美国本地推理，且背后是一家 major lab」。 <a class="read-more" href="https://x.com/rauchg/status/2129060506384380266" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Google Labs</span>
+              <span class="voice-handle">@GoogleLabs · 官方 @GoogleLabs</span>
+              
+            </div>
+            <p class="voice-quote">Project Genie（基于 Genie 4）已对 Google AI Ultra 订阅者开放，AI Pro 用户可排队，官方正在持续放号。开发过程中与 Anand Gandhi、Will 等电影人和艺术家合作，目标是做一个「按讲故事的人的思维方式工作」的工具，并发布了幕后花絮。 <a class="read-more" href="https://x.com/GoogleLabs/status/2128937977393095009" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 教程博主（petergyang）</span>
+              
+            </div>
+            <p class="voice-quote">自曝现在的工作日：「让 agent 带着模糊 prompt 开始一些有野心的任务，然后一边打 GTA 6 任务一边用手机查岗。」另有一篇高热度反方观点（206 赞、113 回复）：他觉得云端的日常知识工作 agent 被吹过头了——用不了主浏览器/主力电脑、签入频繁掉线，视频剪辑也不想往云上传几个 GB，「编码场景除外，云 agent 我确实服」。 <a class="read-more" href="https://x.com/petergyang/status/2128900038587998660" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · Latent Space 创始人 / AI Engineer 大会</span>
+              
+            </div>
+            <p class="voice-quote">预告 Ode 的第一支播客：这是 Ode 与 Anthropic 合作的第一次公开，完整披露从创立到 15 亿美元融资的全程，并解释「为什么优质 FDE 既难又值钱」。Lenny 的数据里 FDE 是增长最快的技术岗位赛道。 <a class="read-more" href="https://x.com/swyx/status/2128964891298144590" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · CEO @Every</span>
+              
+            </div>
+            <p class="voice-quote">两条：一是实操建议——「如果你每次出新模型就手工重写 prompt，试试 DSPy：给例子和评分方式，它替你写 prompt」；二是新播客：采访 Basecamp 联合创始人 Jason Fried 谈「vibe coding 时代 Shape Up 的未来」——37signals 一年前还不让团队用 AI 写代码，如今正用约 10 周同时重建 6 个原生应用，客服也第一次开始提 PR；但「appetite 变小了，纪律不能丢」，否则产品会变成郊区蔓延。 <a class="read-more" href="https://x.com/danshipper/status/2128905274945872095" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 13 位建造者 · 25 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 13 位建造者，25 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-05 06:27 UTC<br>
+      生成于 2026-12-06T02:01:03.000Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>

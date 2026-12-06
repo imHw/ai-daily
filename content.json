@@ -1,89 +1,89 @@
 {
   "issue": {
-    "vol": "2026339",
-    "date": "2026年12月5日",
-    "weekday": "星期六",
-    "dateISO": "2026-12-05",
-    "tagline": "后量子加密开跑 · Grok Bot 1.0 深度 · Pillowfort 游戏画布 · Claude 上 Apple Watch"
+    "vol": "2026340",
+    "date": "2026年12月6日",
+    "weekday": "星期日",
+    "dateISO": "2026-12-06",
+    "tagline": "Ode 融 15 亿美元 · Agentmaxxing 时代 · Project Genie 开放 · Shape Up 遇上 agent"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "后量子安全成为新的基础设施竞赛，Grok Bot 1.0 宣告「数字同事」时代",
+    "title": "「服务业务」被 agent 重新定价：Ode 融 15 亿美元，Y Combinator 称 3 人团队 7 个月做到 8000 万 ARR",
     "paras": [
-      "后量子加密（PQC）正式从论文走进生产环境。Vercel 的 Guillermo Rauch 宣布正在 CDN 上测试 P-384 证书——384 位椭圆曲线，强于 P-256 与 RSA-2048，目前后量子就绪度评分 96/100；他还开源了检查工具并写了份「加密末日」生存指南。Box CEO Aaron Levie 同日发布表态：「每家企业都应假设这会是大事，是时候转向后量子了。」Replit 的 Amjad Masad 则更直接：Replit 托管的应用默认启用后量子加密。针对「现在截获、日后解密」的威胁，Web 基础设施正在集体换挡。",
-      "本期播客围绕 SpaceX AI 的 Grok Bot 1.0 展开：核心叙事是从 agent 到 bot 的代际跃迁——bot 是更人类化的「数字同事」，会参加你的会议、主动干活、持续学习。1.0 版本打包了多人协作队友（multiplayer teammates）、主动式队友、更强的 computer use 与连接能力。产品势能上，Grok Bot 9 月周活 40 万，10 月付费周活已达 80 万。",
-      "消费端两连发：Claude 的个人财务功能（Personal Finance）已对美国 100% 的 Pro、Max、Ultra 用户开放 beta，同时 Claude 登陆 Apple Watch，可手腕上发起或续接语音对话；Google Labs 推出 Pillowfort——用想法或手绘草图直接生成可玩、可再编辑的 2D/3D 游戏，并给尝鲜用户重置了积分、发起假日主题游戏挑战。"
+      "本期最强信号来自两个相互印证的故事。其一：Ode 放出史上第一支播客，完整披露了从 Fractional 到 Ode 的演进路径，以及以约 100 人团队拿到 Anthropic、Blackstone、Hellman & Friedman、Goldman Sachs 等 15 亿美元融资的过程。Ode 的核心叙事是 Forward Deployed Engineering（FDE）：「4 个对的人 + 对的技术 + 对的初始条件 + 客户认同，几个月内就能对公司产生 10 亿美元级的影响」，而 Lenny 的数据也显示 FDE 是当下增长最快的技术岗位。其二：Y Combinator CEO Garry Tan 转述了一家 3 位联合创始人、靠一支 agent 编队 7 个月从零做到 8000 万美元年化营收的公司，并给出判断：「通过 agentmaxxing 实现规模化」的新时代已经到来。",
+      "Box CEO Aaron Levie 补充了同一趋势的另一面：以知识工作为主的公司（软件、IT、咨询、设计、交易）如果现在起步，相比传统企业有巨大优势——「10 人的公司越来越多地表现得像 100 人公司，未来 1000 人公司将拥有 10000 人公司的产出」。当 agent 承担大部分执行时，工作流程、信息组织、目标设定方式都会彻底改变，行业竞争格局将被重写，相邻领域的新玩家也会靠 AI 进入自己原本够不到的市场。",
+      "产品侧两条值得注意：Google 的 Project Genie（Genie 4 玩法）已对 Google AI Ultra 订阅者开放、AI Pro 用户可排队等候；Vercel 的 Guillermo Rauch 宣布 AI Gateway 提供免费 token，走的是美国本地推理。方法论上，Dan Shipper 采访 Basecamp 联合创始人 Jason Fried，聊「vibe coding 时代 Shape Up 还剩什么」：探索便宜了，但纪律不能丢，不然产品会变成「郊区蔓延」而不是「紧凑的城市街区」。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "Grok Bot 1.0 深度：当团队里每个人都有一只 bot — Lauren Tan & Matt Palmer",
-    "meta": "Latent Space · Lauren Tan & Matt Palmer · 2026年12月4日",
+    "title": "走进 Ode：Anthropic 15 亿美元 AI 服务押注背后的 FDE 故事 — Eddie Siegel & Hugh Wimberly",
+    "meta": "Latent Space · Eddie Siegel & Hugh Wimberly · 2026年12月4日",
     "paras": [
-      "这是 Latent Space 对 Grok Bot 1.0 的正式拆解。两位嘉宾 Lauren Tan 和 Matt Palmer 是 SpaceX AI 的核心人物：Matt 的 changelog 视频在 X 上单条 4000 万播放，Elon 是他的常驻回复者；Lauren 则是 AIE Day 后一个月就被封为「史上最火 AI Engineer 演讲者」的人。团队在 8 月完成了对 Cursor 的收购（600 亿美元，终于交割），Grok Bot 随后于 8 月发布，9 月周活 40 万，10 月付费周活 80 万。",
-      "本期最值得带走的框架是 Swyx 提出的「agent → bot」代际观察：表面上 bot 只是 agent 的更人类化说法，实际上它打包了 proactive、ambient、continual learning 这些原本各叫各名字的下一代 agent 概念，统一成了「数字同事」——它会替你参加会议、主动提 PR。同期 Cognition 收购 Poke.com 并改造成 Devin Bots，也印证了这条赛道。嘉宾分享的用法：Lauren 把 bot 连上所有工具（connectors 越多越顺），主持人演示了让 bot 直接和同事的 bot 在 Slack 里对话、搞懂变更再提 PR 的工作流。",
-      "团队内部也聊了分歧：上个月合了 11,000 个 PR，「但这不意味着有 11,000 个新功能」——速度不等于产品判断。对工程师的建议是多建连接、把 bot 当队友用，并期待 2027 年 agent 演化的下一个词：engines（引擎）。"
+      "这是 Ode 的第一支播客，嘉宾 Eddie Siegel 与 Hugh Wimberly 把从 Fractional 到 Ode 的完整故事讲了个遍。Eddie 是公司的起点：创业初期团队只有 30 来人，「上一任团队走的时候把源码装在 Word 文档里交接」，之后 Ode 在低调中运转了两年半，「一直打得很漂亮，但只有公司里的人和客户知道」。",
+      "最值得记住的判断是关于 FDE（Forward Deployed Engineering）这门生意本身：「四个对的人、对的技术、对的初始条件、加上客户的认同，几个月内就能对公司产生 10 亿美元级的影响」，这就是 Ode 的轨迹；而「最大的可能生意」是他们押的方向，「我们正处在一个可以真正做出万亿美元级服务业务的时刻」。融资 15 亿美元的阵容包括 Anthropic、Blackstone、Hellman & Friedman、Goldman Sachs，团队规模约 100 人。",
+      "主持人还点出行业背景：Lenny's Podcast 数据显示 FDE 是增长最快的技术岗位赛道，Ode 的播客正是围绕「为什么优质的 FDE 既稀缺又值钱」展开。"
     ],
-    "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg"
+    "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo"
   },
   "voices": {
     "label": "建造者观点",
     "items": [
       {
-        "name": "Guillermo Rauch",
-        "org": "CEO @Vercel",
-        "handle": "rauchg",
-        "text": "Vercel 正在 CDN 上测试 P-384 后量子证书的灰度发布，目前后量子就绪度评分 96/100。他还写了份应对加密「末日」的实地指南，覆盖对 Web、数据、鉴权、加密货币的冲击，并开源了检查自家后量子就绪度的工具。",
-        "url": "https://x.com/rauchg/status/2128619417483592118"
+        "name": "Garry Tan",
+        "org": "CEO @Y Combinator",
+        "handle": "garrytan",
+        "text": "「7 个月从零做到 8000 万美元年化营收，3 位联合创始人，一支 agent 编队。通过 agentmaxxing 实现规模化的新时代已经到来。」（该条点赞 1400+，为本期热度最高的观点）",
+        "url": "https://x.com/garrytan/status/2128996104624832709"
       },
       {
         "name": "Aaron Levie",
         "org": "CEO @Box",
         "handle": "levie",
-        "text": "「每家企业都应该假设这件事马上会非常重要，是时候转向后量子了。」Box 正在加速后量子安全迁移——「还有很多活要干，但我们正在踩油门」。",
-        "url": "https://x.com/levie/status/2128393047834816869"
+        "text": "以知识工作为主的公司现在起步，相比同领域传统企业有巨大优势。当 agent 承担大部分执行时，工作流、信息组织、目标设定方式都会巨变：「10 人的公司越来越多表现得像 100 人公司，未来 1000 人公司会拥有 1 万人的产出」。这会改变许多行业的竞争格局，也会有新创业公司从零开始，用更低价格、更高质量服务更多客户。",
+        "url": "https://x.com/levie/status/2129092696388354389"
       },
       {
-        "name": "Amjad Masad",
-        "org": "CEO @Replit",
-        "handle": "amasad",
-        "text": "Replit 托管的应用现在默认启用后量子加密。另一条观察：Replit 用户开始让 Agent 跑「一周级」的长项目并且效果很好——「AI 现在感觉像个真正的队友」。",
-        "url": "https://x.com/amasad/status/2128710373033619560"
+        "name": "Thariq",
+        "org": "OpenAI（前 Anthropic Claude Code）",
+        "handle": "trq212",
+        "text": "「很高兴看到 AI 公司最近对公众的透明度，无法高估其中一些内容此前是守了多严的秘密。」（该条点赞 2500+）",
+        "url": "https://x.com/trq212/status/2128935186499063961"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "CEO @Vercel",
+        "handle": "rauchg",
+        "text": "两条产品动态：一是 2.0 版本「很 beautiful」；二是 AI Gateway 提供免费 token，「不是 ZDR（零数据留存），但走的是美国本地推理，且背后是一家 major lab」。",
+        "url": "https://x.com/rauchg/status/2129060506384380266"
       },
       {
         "name": "Google Labs",
         "org": "官方 @GoogleLabs",
         "handle": "GoogleLabs",
-        "text": "新实验 Pillowfort：把想法或自己的手绘草图变成可玩、可再编辑的 2D/3D 游戏，全程保持手工控制。官方还给尝鲜用户重置了积分，并发起挑战：做一个「假日混乱大逃亡」主题游戏放评论区，官方会试玩并把喜欢的加进 showcase。",
-        "url": "https://x.com/GoogleLabs/status/2128554301614420249"
+        "text": "Project Genie（基于 Genie 4）已对 Google AI Ultra 订阅者开放，AI Pro 用户可排队，官方正在持续放号。开发过程中与 Anand Gandhi、Will 等电影人和艺术家合作，目标是做一个「按讲故事的人的思维方式工作」的工具，并发布了幕后花絮。",
+        "url": "https://x.com/GoogleLabs/status/2128937977393095009"
       },
       {
-        "name": "Claude",
-        "org": "官方 @anthropicai",
-        "handle": "claudeai",
-        "text": "两条产品动态：Claude 的个人财务（Personal Finance）功能已对美国 100% 的 Pro、Max、Ultra 用户开放 beta；Claude 登陆 Apple Watch，可以从手腕发起语音对话或续接最近的会话，全套餐可用。",
-        "url": "https://x.com/claudeai/status/2128554320027066723"
+        "name": "Peter Yang",
+        "org": "AI 教程博主（petergyang）",
+        "handle": "petergyang",
+        "text": "自曝现在的工作日：「让 agent 带着模糊 prompt 开始一些有野心的任务，然后一边打 GTA 6 任务一边用手机查岗。」另有一篇高热度反方观点（206 赞、113 回复）：他觉得云端的日常知识工作 agent 被吹过头了——用不了主浏览器/主力电脑、签入频繁掉线，视频剪辑也不想往云上传几个 GB，「编码场景除外，云 agent 我确实服」。",
+        "url": "https://x.com/petergyang/status/2128900038587998660"
       },
       {
         "name": "Swyx",
         "org": "Latent Space 创始人 / AI Engineer 大会",
         "handle": "swyx",
-        "text": "预告本期 Grok Bot 1.0 深度：让 bot 去 Slack 找同事的 bot 聊清楚变更、回来提 PR。同时宣布 Latent Space 在招全职记者、制片、研究员，方向是 1) 创业公司 2) 企业 3) 模型/产品评测，旧金山优先，美国可远程。",
-        "url": "https://x.com/swyx/status/2128724609763877013"
+        "text": "预告 Ode 的第一支播客：这是 Ode 与 Anthropic 合作的第一次公开，完整披露从创立到 15 亿美元融资的全程，并解释「为什么优质 FDE 既难又值钱」。Lenny 的数据里 FDE 是增长最快的技术岗位赛道。",
+        "url": "https://x.com/swyx/status/2128964891298144590"
       },
       {
-        "name": "Peter Yang",
-        "org": "AI 教程与访谈博主",
-        "handle": "petergyang",
-        "text": "Ramp 的企业榜单里最让他意外的点：OpenAI 在增长上落后 Anthropic 12 个名次。另写了一篇「AI 如何像颠覆软件一样颠覆媒体」的文章，核心判断：他现在大部分线上内容是通过 AI 对话线程消费的，创作者必须适应这个分发变革。",
-        "url": "https://x.com/petergyang/status/2128634684859097546"
-      },
-      {
-        "name": "Aditya Agarwal",
-        "org": "GP @SPC",
-        "handle": "adityaag",
-        "text": "「推理（inference）将成为有史以来最大的市场。」他所在的 SPC 从 2019 年就开始投 Baseten（当时 BERT 和 GPT-2 还被当玩具 demo），为团队的新融资祝贺。",
-        "url": "https://x.com/adityaag/status/2128541316476772715"
+        "name": "Dan Shipper",
+        "org": "CEO @Every",
+        "handle": "danshipper",
+        "text": "两条：一是实操建议——「如果你每次出新模型就手工重写 prompt，试试 DSPy：给例子和评分方式，它替你写 prompt」；二是新播客：采访 Basecamp 联合创始人 Jason Fried 谈「vibe coding 时代 Shape Up 的未来」——37signals 一年前还不让团队用 AI 写代码，如今正用约 10 周同时重建 6 个原生应用，客服也第一次开始提 PR；但「appetite 变小了，纪律不能丢」，否则产品会变成郊区蔓延。",
+        "url": "https://x.com/danshipper/status/2128905274945872095"
       }
     ]
   },
@@ -91,8 +91,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 14 位建造者 · 32 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 14 位建造者，32 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-04 06:29 UTC",
-    "generatedAt": "2026-12-05T02:10:00.000Z"
+    "source": "follow-builders feed · 13 位建造者 · 25 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 13 位建造者，25 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-05 06:27 UTC",
+    "generatedAt": "2026-12-06T02:01:03.000Z"
   }
 }
