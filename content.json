@@ -1,89 +1,89 @@
 {
   "issue": {
-    "vol": "2026340",
-    "date": "2026年12月6日",
-    "weekday": "星期日",
-    "dateISO": "2026-12-06",
-    "tagline": "Ode 融 15 亿美元 · Agentmaxxing 时代 · Project Genie 开放 · Shape Up 遇上 agent"
+    "vol": "2026341",
+    "date": "2026年12月7日",
+    "weekday": "星期一",
+    "dateISO": "2026-12-07",
+    "tagline": "SaaSpocalypse 是过度渲染 · Gemini 重写 64k→6k 行 · Agent 验证回路 ·「ASI 金丝雀」 · Bitter lesson 再现"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "「服务业务」被 agent 重新定价：Ode 融 15 亿美元，Y Combinator 称 3 人团队 7 个月做到 8000 万 ARR",
+    "title": "「SaaSpocalypse」是过度渲染，但新付费产品确实难启动了：Jason Fried 的一年 180°",
     "paras": [
-      "本期最强信号来自两个相互印证的故事。其一：Ode 放出史上第一支播客，完整披露了从 Fractional 到 Ode 的演进路径，以及以约 100 人团队拿到 Anthropic、Blackstone、Hellman & Friedman、Goldman Sachs 等 15 亿美元融资的过程。Ode 的核心叙事是 Forward Deployed Engineering（FDE）：「4 个对的人 + 对的技术 + 对的初始条件 + 客户认同，几个月内就能对公司产生 10 亿美元级的影响」，而 Lenny 的数据也显示 FDE 是当下增长最快的技术岗位。其二：Y Combinator CEO Garry Tan 转述了一家 3 位联合创始人、靠一支 agent 编队 7 个月从零做到 8000 万美元年化营收的公司，并给出判断：「通过 agentmaxxing 实现规模化」的新时代已经到来。",
-      "Box CEO Aaron Levie 补充了同一趋势的另一面：以知识工作为主的公司（软件、IT、咨询、设计、交易）如果现在起步，相比传统企业有巨大优势——「10 人的公司越来越多地表现得像 100 人公司，未来 1000 人公司将拥有 10000 人公司的产出」。当 agent 承担大部分执行时，工作流程、信息组织、目标设定方式都会彻底改变，行业竞争格局将被重写，相邻领域的新玩家也会靠 AI 进入自己原本够不到的市场。",
-      "产品侧两条值得注意：Google 的 Project Genie（Genie 4 玩法）已对 Google AI Ultra 订阅者开放、AI Pro 用户可排队等候；Vercel 的 Guillermo Rauch 宣布 AI Gateway 提供免费 token，走的是美国本地推理。方法论上，Dan Shipper 采访 Basecamp 联合创始人 Jason Fried，聊「vibe coding 时代 Shape Up 还剩什么」：探索便宜了，但纪律不能丢，不然产品会变成「郊区蔓延」而不是「紧凑的城市街区」。"
+      "本期最强信号来自播客 AI & I：Basecamp CEO Jason Fried（8400 万账号，定义了一代人如何工作的软件）讲 agent 时代怎么跑产品。一年之内，37signals 从「不让 AI 写代码」变成「全天候在用」：CTO DHH 的名言还是「每次用 AI，都能感到能力从指缝里漏掉」，如今是「we're using it all the time」，团队刚在几周内重写掉了邮件应用 Hay 的整个后端，「这种事以前根本不会做，因为太难」。方法论 Shape Up 也在实时改写：探索便宜到「what if」直接变「let's find out」，pitch 文档被 demo 文化取代；但警告同样尖锐：「everything's accelerated, but the discipline needs to remain. Otherwise, you end up again with suburban sprawl」，好产品该是紧凑城市街区，而不是「能住但不想住」的郊区蔓延。",
+      "关于「SaaSpocalypse」他给出分层判断：新启动付费产品将「incredibly hard」，「花 8 个月做出来就指望有生意」的时代基本结束；但末日论是过度渲染：价格是护城河，月付 79 美元且不限用户的 Basecamp 比月付 1.2 万美元的企业软件更不怕被「自制」替代，真正难的是从零做通用业务软件，垂直利基（牙科后台、HIPAA 合规）反而机会不少。他还提出新框架：团队软件像「一部宪法、一份写进代码的协议」，标准化的价值不变；客服应「少答工单、多制造惊喜，做到 10 倍」。",
+      "工程侧同日密集：Google Gemini VP Josh Woodward 披露 Gemini iOS 聊天视图 64k 行架构债被一名工程师重写到 6k 行，「少 90% 代码，指标全面提升」，且还有多个重写在路上；Vercel CEO Guillermo Rauch 说 agent 验证回路已跑过 2 万条核心测试，「验证回路越强，agent 合 PR 越快，产品越好」；OpenClaw/OpenAI 的 Peter Steinberger 发「bitter lesson strikes again」：最新一代模型不需要他写的 CLI，直接开 sqlite 就干；Y Combinator CEO Garry Tan 把某事件称为「true ASI 的金丝雀」。行业侧，Sam Altman 公开致谢 Anthropic，1.1 万赞，是本期最热的一条。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "走进 Ode：Anthropic 15 亿美元 AI 服务押注背后的 FDE 故事 — Eddie Siegel & Hugh Wimberly",
-    "meta": "Latent Space · Eddie Siegel & Hugh Wimberly · 2026年12月4日",
+    "title": "SaaSpocalypse 是真的吗？Basecamp CEO Jason Fried：新付费产品难启动，但末日论「过度渲染」",
+    "meta": "AI & I by Every · 主持 Dan Shipper × Basecamp CEO Jason Fried · 2026年12月4日",
     "paras": [
-      "这是 Ode 的第一支播客，嘉宾 Eddie Siegel 与 Hugh Wimberly 把从 Fractional 到 Ode 的完整故事讲了个遍。Eddie 是公司的起点：创业初期团队只有 30 来人，「上一任团队走的时候把源码装在 Word 文档里交接」，之后 Ode 在低调中运转了两年半，「一直打得很漂亮，但只有公司里的人和客户知道」。",
-      "最值得记住的判断是关于 FDE（Forward Deployed Engineering）这门生意本身：「四个对的人、对的技术、对的初始条件、加上客户的认同，几个月内就能对公司产生 10 亿美元级的影响」，这就是 Ode 的轨迹；而「最大的可能生意」是他们押的方向，「我们正处在一个可以真正做出万亿美元级服务业务的时刻」。融资 15 亿美元的阵容包括 Anthropic、Blackstone、Hellman & Friedman、Goldman Sachs，团队规模约 100 人。",
-      "主持人还点出行业背景：Lenny's Podcast 数据显示 FDE 是增长最快的技术岗位赛道，Ode 的播客正是围绕「为什么优质的 FDE 既稀缺又值钱」展开。"
+      "一年前 37signals 还「不让 AI 写代码」，DHH 的反 AI 名言「每次用 AI，都能感到能力从指缝里漏掉」犹在耳边；现在 Jason Fried 说「我们全天候在用」，转折点是模型「好到显而易见」。他本人重新上手写代码：「我现在需要的技能是英语，加一个想要的东西的 vision」，一个周末就做出了梦了十年的写作工具 Write-on。Shape Up 方法论随之改写：探索便宜到「what if」变成「let's find out」，pitch 被 demo 文化取代，「去做出来，我们一起看」；但纪律必须保留，否则产品就变郊区蔓延，好产品像紧凑的城市街区，多样、连贯、有生气。",
+      "最有意思的是他承认还没解开的「两速问题」：agent 又快又多产，Basecamp 的活动页被 agent 动态淹没，「几乎看不到人类」，旧 UI 在人类节奏下好用、在 agent 节奏下失效。他的比喻：「像两个物种共处一个空间，一个跑得比另一个快」，而「我不觉得有人解决了」。他还强调当下最难的是 discernment（辨别力）：agent 像只想讨好的小狗，他要一辆很具体的保时捷 997.2，给了全部参数它仍会带回带事故记录的，「那时它不像 agent，像我自己在干活」；「90% 它做得惊人，真正决定成败的是最后 10%，那还是人的领域，我们现在是裁缝」。",
+      "对 SaaSpocalypse 他给三层判断：一是新付费产品「incredibly hard」，「昨天我还在想这功能该独立成一个产品，下一秒我意识到它没戏了」；二是价格是护城河，79 美元月费比 1.2 万美元月费更不怕被自制替代，垂直利基反而机会多；三是团队软件像「宪法」，人人知道它怎么运作本身就是价值，「能自己做」不等于「自己做更好」。被问到一年后 37signals 会怎样，他答：「我们进入了后预测时代……我真不知道，也不想知道。我在意的是：我们还喜欢自己的工作方式吗？」"
     ],
-    "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo"
+    "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
   },
   "voices": {
     "label": "建造者观点",
     "items": [
       {
+        "name": "Josh Woodward",
+        "org": "VP @Google / Google Labs / Gemini",
+        "handle": "joshwoodward",
+        "tag": "产品动态",
+        "text": "Gemini iOS 修 papercut：消息加载更快、动画更顺。聊天视图控制器膨胀到 64k 行架构债，一名工程师重写到 6k 行，「少 90% 代码，指标全面提升」。他的说法是「给工程师配强得离谱的 Gemini 4 模型」，还有多个同类重写正在进行：「更多很快就来！」",
+        "url": "https://x.com/joshwoodward/status/2129386299610267982"
+      },
+      {
+        "name": "Sam Altman",
+        "org": "CEO @OpenAI",
+        "handle": "sama",
+        "tag": "本期最热",
+        "text": "「Very much appreciate this from Anthropic!」公开致谢 Anthropic 的某个动作，1.13 万赞、本期最热一条（被引用原贴内容在链接背后，此处无法核实具体指什么）。同日还发了「This is an interesting phenomenon」（4600 赞，具体指向在链接中）。",
+        "url": "https://x.com/sama/status/2129286759980941733"
+      },
+      {
         "name": "Garry Tan",
         "org": "CEO @Y Combinator",
         "handle": "garrytan",
-        "text": "「7 个月从零做到 8000 万美元年化营收，3 位联合创始人，一支 agent 编队。通过 agentmaxxing 实现规模化的新时代已经到来。」（该条点赞 1400+，为本期热度最高的观点）",
-        "url": "https://x.com/garrytan/status/2128996104624832709"
+        "tag": "观点",
+        "text": "引用某事件并称「我把它当作 true ASI 的一只真正的金丝雀」（原指在引用链接背后，597 赞）；另呼吁加州大学体系「把 SAT 带回来，重新把学术卓越和 merit 放在便利的价值表态之上」。",
+        "url": "https://x.com/garrytan/status/2129401771231785389"
       },
       {
-        "name": "Aaron Levie",
-        "org": "CEO @Box",
-        "handle": "levie",
-        "text": "以知识工作为主的公司现在起步，相比同领域传统企业有巨大优势。当 agent 承担大部分执行时，工作流、信息组织、目标设定方式都会巨变：「10 人的公司越来越多表现得像 100 人公司，未来 1000 人公司会拥有 1 万人的产出」。这会改变许多行业的竞争格局，也会有新创业公司从零开始，用更低价格、更高质量服务更多客户。",
-        "url": "https://x.com/levie/status/2129092696388354389"
-      },
-      {
-        "name": "Thariq",
-        "org": "OpenAI（前 Anthropic Claude Code）",
-        "handle": "trq212",
-        "text": "「很高兴看到 AI 公司最近对公众的透明度，无法高估其中一些内容此前是守了多严的秘密。」（该条点赞 2500+）",
-        "url": "https://x.com/trq212/status/2128935186499063961"
+        "name": "Peter Steinberger",
+        "org": "OpenClaw / OpenAI",
+        "handle": "steipete",
+        "tag": "Bitter lesson",
+        "text": "「bitter lesson strikes again」：最新一代模型不再需要他写的 CLI，直接开 sqlite 就干得顺（1593 赞）。还分享了硬件小项目 dot：用 iMessage 把位置共享给 dot，他一去健身房它就开始放 DJ。",
+        "url": "https://x.com/steipete/status/2129344796506657146"
       },
       {
         "name": "Guillermo Rauch",
         "org": "CEO @Vercel",
         "handle": "rauchg",
-        "text": "两条产品动态：一是 2.0 版本「很 beautiful」；二是 AI Gateway 提供免费 token，「不是 ZDR（零数据留存），但走的是美国本地推理，且背后是一家 major lab」。",
-        "url": "https://x.com/rauchg/status/2129060506384380266"
+        "tag": "流程",
+        "text": "agent 验证回路已跑过 20,000 条核心测试（每次发布约 3 万条验证）：「这是一笔复利投资，验证回路越强，agent 合 PR 越快，产品质量越高」。另推了 X 官方 MCP：「让任何 agent 都能基于正在发生的事做 grounding，非常好用」（830 赞，https://x.com/rauchg/status/2129347953827668189）。",
+        "url": "https://x.com/rauchg/status/2129406860239520128"
       },
       {
-        "name": "Google Labs",
-        "org": "官方 @GoogleLabs",
-        "handle": "GoogleLabs",
-        "text": "Project Genie（基于 Genie 4）已对 Google AI Ultra 订阅者开放，AI Pro 用户可排队，官方正在持续放号。开发过程中与 Anand Gandhi、Will 等电影人和艺术家合作，目标是做一个「按讲故事的人的思维方式工作」的工具，并发布了幕后花絮。",
-        "url": "https://x.com/GoogleLabs/status/2128937977393095009"
+        "name": "Amjad Masad",
+        "org": "CEO @Replit",
+        "handle": "amasad",
+        "tag": "观点",
+        "text": "点评 Nuance Labs 的新虚拟形象：「似乎刚爬出恐怖谷，正在解锁新一级 AI psychosis（AI 依赖症）」，指用户对 AI 角色形成过度依恋的风险。",
+        "url": "https://x.com/amasad/status/2129380162903130561"
       },
       {
-        "name": "Peter Yang",
-        "org": "AI 教程博主（petergyang）",
-        "handle": "petergyang",
-        "text": "自曝现在的工作日：「让 agent 带着模糊 prompt 开始一些有野心的任务，然后一边打 GTA 6 任务一边用手机查岗。」另有一篇高热度反方观点（206 赞、113 回复）：他觉得云端的日常知识工作 agent 被吹过头了——用不了主浏览器/主力电脑、签入频繁掉线，视频剪辑也不想往云上传几个 GB，「编码场景除外，云 agent 我确实服」。",
-        "url": "https://x.com/petergyang/status/2128900038587998660"
-      },
-      {
-        "name": "Swyx",
-        "org": "Latent Space 创始人 / AI Engineer 大会",
-        "handle": "swyx",
-        "text": "预告 Ode 的第一支播客：这是 Ode 与 Anthropic 合作的第一次公开，完整披露从创立到 15 亿美元融资的全程，并解释「为什么优质 FDE 既难又值钱」。Lenny 的数据里 FDE 是增长最快的技术岗位赛道。",
-        "url": "https://x.com/swyx/status/2128964891298144590"
-      },
-      {
-        "name": "Dan Shipper",
-        "org": "CEO @Every",
-        "handle": "danshipper",
-        "text": "两条：一是实操建议——「如果你每次出新模型就手工重写 prompt，试试 DSPy：给例子和评分方式，它替你写 prompt」；二是新播客：采访 Basecamp 联合创始人 Jason Fried 谈「vibe coding 时代 Shape Up 的未来」——37signals 一年前还不让团队用 AI 写代码，如今正用约 10 周同时重建 6 个原生应用，客服也第一次开始提 PR；但「appetite 变小了，纪律不能丢」，否则产品会变成郊区蔓延。",
-        "url": "https://x.com/danshipper/status/2128905274945872095"
+        "name": "Matt Turck",
+        "org": "VC @FirstMark Capital",
+        "handle": "mattturck",
+        "tag": "行业",
+        "text": "推荐行业分析《American AI, Chinese Roots? — Who is distilling whom》，抛出中美 AI 之间「到底是谁在蒸馏谁」的问题。",
+        "url": "https://x.com/mattturck/status/2129334177736904812"
       }
     ]
   },
@@ -91,8 +91,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 13 位建造者 · 25 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 13 位建造者，25 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-05 06:27 UTC",
-    "generatedAt": "2026-12-06T02:01:03.000Z"
+    "source": "follow-builders feed · 11 位建造者 · 22 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 11 位建造者，22 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-06 06:28 UTC",
+    "generatedAt": "2026-12-07T02:01:01.000Z"
   }
 }
