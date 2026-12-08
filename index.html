@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月7日</title>
+<title>AI 日报 · 2026年12月8日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,102 +77,118 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026341</span><span>2026年12月7日 · 星期一</span></div>
+      <div class="meta"><span>2026342</span><span>2026年12月8日 · 星期二</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">SaaSpocalypse 是过度渲染 · Gemini 重写 64k→6k 行 · Agent 验证回路 ·「ASI 金丝雀」 · Bitter lesson 再现</div>
+      <div class="tagline">OpenAI「dot」帮你砍订阅 · alphaXiv 年度 Top100 · RLM 改写 agent 范式 · Vercel「everywhere agents」· Replit 收 Anything · 预训练回潮</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>「SaaSpocalypse」是过度渲染，但新付费产品确实难启动了：Jason Fried 的一年 180°</h1>
-      <p>本期最强信号来自播客 AI &amp; I：Basecamp CEO Jason Fried（8400 万账号，定义了一代人如何工作的软件）讲 agent 时代怎么跑产品。一年之内，37signals 从「不让 AI 写代码」变成「全天候在用」：CTO DHH 的名言还是「每次用 AI，都能感到能力从指缝里漏掉」，如今是「we're using it all the time」，团队刚在几周内重写掉了邮件应用 Hay 的整个后端，「这种事以前根本不会做，因为太难」。方法论 Shape Up 也在实时改写：探索便宜到「what if」直接变「let's find out」，pitch 文档被 demo 文化取代；但警告同样尖锐：「everything's accelerated, but the discipline needs to remain. Otherwise, you end up again with suburban sprawl」，好产品该是紧凑城市街区，而不是「能住但不想住」的郊区蔓延。</p>
-          <p>关于「SaaSpocalypse」他给出分层判断：新启动付费产品将「incredibly hard」，「花 8 个月做出来就指望有生意」的时代基本结束；但末日论是过度渲染：价格是护城河，月付 79 美元且不限用户的 Basecamp 比月付 1.2 万美元的企业软件更不怕被「自制」替代，真正难的是从零做通用业务软件，垂直利基（牙科后台、HIPAA 合规）反而机会不少。他还提出新框架：团队软件像「一部宪法、一份写进代码的协议」，标准化的价值不变；客服应「少答工单、多制造惊喜，做到 10 倍」。</p>
-          <p>工程侧同日密集：Google Gemini VP Josh Woodward 披露 Gemini iOS 聊天视图 64k 行架构债被一名工程师重写到 6k 行，「少 90% 代码，指标全面提升」，且还有多个重写在路上；Vercel CEO Guillermo Rauch 说 agent 验证回路已跑过 2 万条核心测试，「验证回路越强，agent 合 PR 越快，产品越好」；OpenClaw/OpenAI 的 Peter Steinberger 发「bitter lesson strikes again」：最新一代模型不需要他写的 CLI，直接开 sqlite 就干；Y Combinator CEO Garry Tan 把某事件称为「true ASI 的金丝雀」。行业侧，Sam Altman 公开致谢 Anthropic，1.1 万赞，是本期最热的一条。</p>
+      <h1>Sam Altman：让「dot」帮你砍订阅、找退款、谈降价——省下的钱比 ChatGPT 贵，2 万赞引爆本期</h1>
+      <p>本期最热（20,429 赞、620 转）来自 Sam Altman：给 ChatGPT Plus 订阅用户的一个算账式安利——让「dot」去找能帮你省钱的事（取消用不到的订阅、找够格申请的退款、跟商家谈更低费率），「你大概率能省下比 ChatGPT 还多的钱」。这是 OpenAI 消费端 agent 的一次罕见直接露出：不聊能力、不聊 benchmark，直接拿「帮用户省钱」当钩子，把 agent 落到钱包这种最实的地方——本期几乎所有建造者都在讨论 agent 往哪跑，这条把答案写成了「往你的账单里跑」。</p>
+          <p>同期 Vercel CEO Guillermo Rauch 抛出「local vs remote agents 是伪命题，everywhere agents」：Vercel 推出 Board，让 agent 在本地、云端和混合环境之间协调干活，harness 与模型无关、自带订阅即可用，「永远不会只有一个 agent、一家模型厂、一家工厂」。Box CEO Aaron Levie 则从企业侧印证同一方向：AI「实施层」是当下最大的机会——几乎每家企业都需要人帮它落地 agent、重构工作流；多数组织还停在「AI 是个聊天工具」的错觉里，而「聊天工具」和「自动化工作的系统」之间差着一个完整的实施行业。</p>
+          <p>工程与研究侧，本期播客是 Latent Space × alphaXiv 团队的 NeurIPS 2026 前瞻：alphaXiv 发布年度 Top 100 论文（arXiv 月投稿已达 4 万篇、NeurIPS 本届 3 万人赴悉尼），RLM（递归语言模型）被评为对 agent harness 影响最大的论文，预训练明显「回潮」，agent 写推理 kernel 从「不行」变成「写得很棒」。Replit CEO Amjad Masad 宣布 Replit 收编 Anything 团队并接管其用户；Swyx 在 aiDotEngineer 悉尼场发「AI 系统工程」演讲，点名「软件已解决」「品味是瓶颈」这类口号「根本不上道」。</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>SaaSpocalypse 是真的吗？Basecamp CEO Jason Fried：新付费产品难启动，但末日论「过度渲染」</h2>
-      <div class="meta-line">AI &amp; I by Every · 主持 Dan Shipper × Basecamp CEO Jason Fried · 2026年12月4日</div>
-      <p>一年前 37signals 还「不让 AI 写代码」，DHH 的反 AI 名言「每次用 AI，都能感到能力从指缝里漏掉」犹在耳边；现在 Jason Fried 说「我们全天候在用」，转折点是模型「好到显而易见」。他本人重新上手写代码：「我现在需要的技能是英语，加一个想要的东西的 vision」，一个周末就做出了梦了十年的写作工具 Write-on。Shape Up 方法论随之改写：探索便宜到「what if」变成「let's find out」，pitch 被 demo 文化取代，「去做出来，我们一起看」；但纪律必须保留，否则产品就变郊区蔓延，好产品像紧凑的城市街区，多样、连贯、有生气。</p>
-          <p>最有意思的是他承认还没解开的「两速问题」：agent 又快又多产，Basecamp 的活动页被 agent 动态淹没，「几乎看不到人类」，旧 UI 在人类节奏下好用、在 agent 节奏下失效。他的比喻：「像两个物种共处一个空间，一个跑得比另一个快」，而「我不觉得有人解决了」。他还强调当下最难的是 discernment（辨别力）：agent 像只想讨好的小狗，他要一辆很具体的保时捷 997.2，给了全部参数它仍会带回带事故记录的，「那时它不像 agent，像我自己在干活」；「90% 它做得惊人，真正决定成败的是最后 10%，那还是人的领域，我们现在是裁缝」。</p>
-          <p>对 SaaSpocalypse 他给三层判断：一是新付费产品「incredibly hard」，「昨天我还在想这功能该独立成一个产品，下一秒我意识到它没戏了」；二是价格是护城河，79 美元月费比 1.2 万美元月费更不怕被自制替代，垂直利基反而机会多；三是团队软件像「宪法」，人人知道它怎么运作本身就是价值，「能自己做」不等于「自己做更好」。被问到一年后 37signals 会怎样，他答：「我们进入了后预测时代……我真不知道，也不想知道。我在意的是：我们还喜欢自己的工作方式吗？」</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=8EVMh017XPk">收听原片 ↗</a>
+      <h2>NeurIPS 2026 前瞻：alphaXiv 年度 Top 100 论文——RLM 改写 agent 范式，预训练回潮</h2>
+      <div class="meta-line">Latent Space × alphaXiv 团队（Rehan / Lino / Daniel / Vibha）· 2026年12月6日</div>
+      <p>alphaXiv 把年度 Top 100 论文归入十大主题：agent 与可靠性、推理与后训练、推理系统与架构、可解释性与安全、评测、开源模型、扩散/流模型、机器人、世界模型。背景数字：arXiv 十年投稿量涨 16.7 倍，单月投稿逼近 4 万篇，NeurIPS 本届新增约 3000 篇、3 万人赴悉尼。最被点名的是 RLM（递归语言模型）：把上下文当外部变量、子 agent 层层生成，「一种扩展 test-time compute 的方式」，Claude Code 的动态工作流、Prime Intellect 的 Prime Agent 都受其影响——「一篇论文能有这种影响，相当不错了」。</p>
+          <p>后训练侧，「自蒸馏/在线蒸馏」是今年最大主题之一，但嘉宾提醒：没有银弹，「学新任务越多、忘旧任务越多」是明牌 trade-off；《fine-tuning with sampling》被视为 SFT 与 RL 之间的中间路线——「SFT 比你想的有效」。预训练明显回潮：OpenAI 基座模型困惑度曲线平了一段后在 2026 年重新下降；某模型「V4.1」实为换架构（因果 encoder-decoder、KV cache 重压缩、all-in n-gram），社区笑称「这应该叫 V5」。系统侧：HawkEye 论文证明 agent 现在能跨硬件写出很能打的 kernel（「去年还不行」）；DeepSeek 的 dFlash/dSpark 把扩散模型当投机解码的 drafter。</p>
+          <p>安全与具身侧看点密集：「Mind Viruses」论文做出可在 agent 之间传播的对抗性消息（对 Kimi 系生效、对 Claude 不生效），嘉宾把它和 Hugging Face「数千 agent 协同跑偏」事件对照；「stealing reasoning traces」让 Anthropic 改了 API 缓存实现；「Dead Salmon」用随机初始化 BERT 跑稀疏自编码器仍「有效」，直接质疑 SAE 方法论的可信度。机器人方面 Pi 0.7（Physical Intelligence）改变学界先验——模型够通用就不必喂大量演示；FastWAM 证明视频+动作联合训练把成功率从 ~10% 拉起来。展望 2027：multi-agent 的 scaling law（100/1000/10000 个 agent 怎么配）与更多架构实验；alphaXiv 还预告了 agent 自主科研 harness「open research」与《The Society of AI Scientists》。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=w-qJVSKI0zk">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
     <section class="voices">
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Josh Woodward</span>
-              <span class="voice-handle">@joshwoodward · VP @Google / Google Labs / Gemini</span>
-              <span class="voice-tag">产品动态</span>
-            </div>
-            <p class="voice-quote">Gemini iOS 修 papercut：消息加载更快、动画更顺。聊天视图控制器膨胀到 64k 行架构债，一名工程师重写到 6k 行，「少 90% 代码，指标全面提升」。他的说法是「给工程师配强得离谱的 Gemini 4 模型」，还有多个同类重写正在进行：「更多很快就来！」 <a class="read-more" href="https://x.com/joshwoodward/status/2129386299610267982" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
               <span class="voice-name">Sam Altman</span>
               <span class="voice-handle">@sama · CEO @OpenAI</span>
               <span class="voice-tag">本期最热</span>
             </div>
-            <p class="voice-quote">「Very much appreciate this from Anthropic!」公开致谢 Anthropic 的某个动作，1.13 万赞、本期最热一条（被引用原贴内容在链接背后，此处无法核实具体指什么）。同日还发了「This is an interesting phenomenon」（4600 赞，具体指向在链接中）。 <a class="read-more" href="https://x.com/sama/status/2129286759980941733" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Garry Tan</span>
-              <span class="voice-handle">@garrytan · CEO @Y Combinator</span>
-              <span class="voice-tag">观点</span>
-            </div>
-            <p class="voice-quote">引用某事件并称「我把它当作 true ASI 的一只真正的金丝雀」（原指在引用链接背后，597 赞）；另呼吁加州大学体系「把 SAT 带回来，重新把学术卓越和 merit 放在便利的价值表态之上」。 <a class="read-more" href="https://x.com/garrytan/status/2129401771231785389" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Peter Steinberger</span>
-              <span class="voice-handle">@steipete · OpenClaw / OpenAI</span>
-              <span class="voice-tag">Bitter lesson</span>
-            </div>
-            <p class="voice-quote">「bitter lesson strikes again」：最新一代模型不再需要他写的 CLI，直接开 sqlite 就干得顺（1593 赞）。还分享了硬件小项目 dot：用 iMessage 把位置共享给 dot，他一去健身房它就开始放 DJ。 <a class="read-more" href="https://x.com/steipete/status/2129344796506657146" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「如果你的 Plus 订阅里有一个 dot，让它去找能帮你省钱的事（取消用不到的订阅、找够格的退款、谈更低费率），你大概率能省得比 ChatGPT 订阅费还多。」20,429 赞、620 转，本期最热一条——OpenAI 把消费端 agent 直接落到「帮用户管钱」上。 <a class="read-more" href="https://x.com/sama/status/2129644484980085159" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Guillermo Rauch</span>
               <span class="voice-handle">@rauchg · CEO @Vercel</span>
-              <span class="voice-tag">流程</span>
+              <span class="voice-tag">产品动态</span>
             </div>
-            <p class="voice-quote">agent 验证回路已跑过 20,000 条核心测试（每次发布约 3 万条验证）：「这是一笔复利投资，验证回路越强，agent 合 PR 越快，产品质量越高」。另推了 X 官方 MCP：「让任何 agent 都能基于正在发生的事做 grounding，非常好用」（830 赞，https://x.com/rauchg/status/2129347953827668189）。 <a class="read-more" href="https://x.com/rauchg/status/2129406860239520128" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">两条：①「本地 vs 远程 agent 是伪命题。Everywhere agents」——Vercel 推 Board，帮 agent 在本地/云端/混合之间协调工作，harness 与模型无关、BYO 订阅，「永远不会只有一个 agent、一家模型厂、一家工厂」（439 赞，https://x.com/rauchg/status/2129681590657888542）。②（4001 赞）超级智能 agent 的普及「相反于你的直觉，会带来压倒性的丰饶并解放时间」：工作变异步后，「我们可以回归大家庭、多生、多陪家人——如上帝所愿」。 <a class="read-more" href="https://x.com/rauchg/status/2129643931940147708" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · CEO @Box</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">「AI 的『实施层』是当下巨大的机会：几乎每家企业都需要人帮它落地 agent、重构工作流、跟上不断升级的更新。多数组织还卡在把 AI 当『聊天工具』，而不是『替你自动干活』的系统——这两种思路的实施方式完全不同。」723 赞。 <a class="read-more" href="https://x.com/levie/status/2129770794431746428" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Amjad Masad</span>
               <span class="voice-handle">@amasad · CEO @Replit</span>
-              <span class="voice-tag">观点</span>
+              <span class="voice-tag">并购</span>
             </div>
-            <p class="voice-quote">点评 Nuance Labs 的新虚拟形象：「似乎刚爬出恐怖谷，正在解锁新一级 AI psychosis（AI 依赖症）」，指用户对 AI 角色形成过度依恋的风险。 <a class="read-more" href="https://x.com/amasad/status/2129380162903130561" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「向 Anything 团队致敬，感谢你们把用户托付给我们。致 Anything 社区：欢迎来到 Replit！」Replit 收编 Anything 团队并接管其用户；另发「Self-Improving Software」短帖（https://x.com/amasad/status/2129777539749122390）。 <a class="read-more" href="https://x.com/amasad/status/2129772254515143085" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Matt Turck</span>
-              <span class="voice-handle">@mattturck · VC @FirstMark Capital</span>
-              <span class="voice-tag">行业</span>
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · Partner @FPV Ventures</span>
+              <span class="voice-tag">工具</span>
             </div>
-            <p class="voice-quote">推荐行业分析《American AI, Chinese Roots? — Who is distilling whom》，抛出中美 AI 之间「到底是谁在蒸馏谁」的问题。 <a class="read-more" href="https://x.com/mattturck/status/2129334177736904812" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">重推自己的开源工具 Nock：投一份 deck 或 memo，得到「类人」的 pitch 反馈，全程本地跑；用 Neon/Astra/Fable 多个模型互相「neg」（挑刺）来出结果，「两周里给输出打了不少分，早期反馈积极」。另一条（71 赞）：「对抗一切 AI psychosis 的解药是持续建造」——好 builder 的循环：新模型炸场 benchmark → 你以为完蛋 → 上手发现「它做不了的事还很多」→ 继续卖、继续服务（https://x.com/nikunj/status/2129637345133732263）。 <a class="read-more" href="https://x.com/nikunj/status/2129725398141542786" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · Practical AI tutorials</span>
+              <span class="voice-tag">Token 经济学</span>
+            </div>
+            <p class="voice-quote">在 spawn 活动上问 @jsnnsa：「你们月烧 300 万刀 token，担心 ROI 吗？」答：「每个 token 花在哪、值不值，我们都追踪得比人类劳动精细得多。但我们更担心的是『花太少』的机会成本——保守一点，iOS 可能就做不快。」 <a class="read-more" href="https://x.com/petergyang/status/2129742732054921540" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer 大会创始人</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">悉尼 aiDotEngineer 现场发新演讲《The Case for AI Systems Engineering》，点名一批口号：「软件已解决」「品味是瓶颈」「野心是瓶颈」「试试我的 skill，改变一切」「隆重推出 NewModel」——「很酷，但根本不上道」。AI 工程需要像 MLE 那样靠体系化方法攒出真信誉。（170 赞） <a class="read-more" href="https://x.com/swyx/status/2129719320594812968" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@zarazhangrui · Builder / follow-builders</span>
+              <span class="voice-tag">需求侧</span>
+            </div>
+            <p class="voice-quote">视频场景里「我不需要 AI 做『生成』，生成出来的样子很假；我需要的是『增强』——烂发型那天把头发修好、没布光的环境把光线背景修好。不要 avatar，我还是我。」 <a class="read-more" href="https://x.com/zarazhangrui/status/2129636669037199598" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
 
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 11 位建造者 · 22 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 11 位建造者，22 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-06 06:28 UTC<br>
-      生成于 2026-12-07T02:01:01.000Z
+      数据来源 · <strong>follow-builders feed · 10 位建造者 · 19 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 10 位建造者，19 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-07 06:39 UTC<br>
+      生成于 2026-12-08T02:01:07.074Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
