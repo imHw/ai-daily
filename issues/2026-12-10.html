@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月10日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026344</span><span>2026年12月10日 · 星期四</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Claude 接入 QuickBooks · OpenAI 只留一个「big」· Nano Banana 3 进 Flow · agent 的第一单是 API 调用 · Knuth 悬赏停摆</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>Claude 接入 QuickBooks 开始管账：12,470 赞的财务 agent 入口开了，OpenAI 只留了一个「big」</h1>
+      <p>本期两大最热帖都在「agent 管钱」这条线上。Claude 官方账号宣布 QuickBooks 接入 Claude：给企业的交易做分类、对账、管账单，每一步先由用户 review 再落库，美国区所有 Claude 订阅可用——12,470 赞、754 转，这是主流 AI 助手第一次正式把财务记账当产品能力卖。同期 OpenAI 的 Thibault Sottiaux（Codex &amp; ChatGPT）只发了一句「有人在 Slack 里说了 big，我同意」（6,391 赞、1,619 评论）——OpenAI 罕见谜语式预告，社区已经开始竞猜是新模型还是新产品。一明一暗，两家都在把 agent 往钱包里引。</p>
+          <p>Google 侧，Josh Woodward（Google Labs VP）官宣 Nano Banana 3 × Flow 的能力清单：透明度（呼声最高的需求）、对象分割、字体颜色/风格控制、拖拽移动、标注即编辑、视觉理解，配文「创意人的 raw power」；同日补一句「由做图的人做的图像体验」（184 赞）。Vercel CEO Guillermo Rauch 则放话「最好的还没来——不同的是，最好的到来速度」（452 赞）。</p>
+          <p>agent 经济这一期正式开讲：播客是 Latent Space × Apify CEO Jan Čurn 聊 agentic commerce——Apify 每月付给创作者网络约 200 万美元（去年同期 4 倍），一个 API key 接入约 10 万服务；主持人 Swyx 的判断是「agent 买的第一样东西可能不是一双鞋，而是一次 API 调用」。Replit CEO Amjad Masad 补了一个时代注脚：Knuth 常年为书中错误付 2.56 美元悬赏，今年 5 月起报错邮件从零星变成「17 条、91 条、200 多条」，他被迫暂停悬赏（533 赞）。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Agentic Commerce 现状：Apify CEO Jan Čurn——agent 的第一单，可能不是鞋而是 API 调用</h2>
+      <div class="meta-line">Latent Space × Apify CEO Jan Čurn · 2026年12月8日</div>
+      <p>本期开场数字：Apify 现在每月付给创作者约 200 万美元，「是去年的 4 倍」。Apify 提供约 10 万个服务，「一个 API key 就能拿到 10 万级服务的访问权」。在 Stripe 收购 OpenRouter 之后，行业都在找「工具界的 OpenRouter」，Apify 是绕不开的一家，也难怪嘉宾称其增长「surprisingly well」。</p>
+          <p>核心辩论是 agentic payments（agent 自主支付）到底能不能成。主持人 Swyx 称这是「2027 和 2028 最分裂的一个赌注」；Sequoia 的 Alfred Lin 提醒：别低估当年人们把信用卡放上互联网时的阻力，「这种警告要认真听」。但 Swyx 换了个角度：如果 agent 买的第一样东西不是一双鞋，而是一次 API 调用呢？工具调用型支付可能先于消费型落地。</p>
+          <p>节目进一步展开三件事：给 agent 建工具的经济账、是否需要新的支付轨道（payment rails）、以及「给 agent 独立钱包」之后会发生什么。嘉宾的逻辑是：要让 agent 跑更长、更复杂的任务，「到头来你得给它钱，给它某种经济自主权」——这是 agentic commerce 绕不过去的下一层。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=RgKcyG61-3Y">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic 官方账号</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「QuickBooks 接入 Claude：给企业的交易分类、对账、管账单，每一步先由你审、批准后再保存。美国区所有 Claude 订阅可用。」12,470 赞、754 转——主流 AI 助手第一次把「管账」当产品能力直接卖。 <a class="read-more" href="https://x.com/claudeai/status/2130290328305565878" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI（Codex &amp; ChatGPT）</span>
+              <span class="voice-tag">预告</span>
+            </div>
+            <p class="voice-quote">「有人在 Slack 里说了『big』，我同意。」6,391 赞、1,619 评论——OpenAI 罕见的谜语式预告，评论区已经在竞猜是新模型还是新产品。 <a class="read-more" href="https://x.com/thsottiaux/status/2130209164953841732" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">时代注脚</span>
+            </div>
+            <p class="voice-quote">转 Knuth 悬赏故事：Knuth 常年为书中每个错误付 2.56 美元，今年 5 月起报错邮件从「零星」变成「17 条、91 条、200 多条」，他被迫暂停悬赏——「好得能写任何别的东西」（533 赞）。另发「The Mechanical Turk」（2,286 赞）与「Archives from the singularity」。 <a class="read-more" href="https://x.com/amasad/status/2130330124990222784" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@joshwoodward · Google Labs VP</span>
+              <span class="voice-tag">产品动态</span>
+            </div>
+            <p class="voice-quote">「Nano Banana 3 × Flow：创意人的 raw power——透明度（呼声最高的需求）、对象分割、字体颜色/风格控制、拖拽移动、标注即编辑、视觉理解。」（164 赞）同日补一句：「由做图的人做的图像体验。」（184 赞） <a class="read-more" href="https://x.com/joshwoodward/status/2130413153288876277" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「最好的还没来。你听过这话，因为过去 100 多年的集体进步就是证据。不同的是——『最好的』到来得快了多少。」452 赞。另调侃「Kimi mogged Kimi」（295 赞）。 <a class="read-more" href="https://x.com/rauchg/status/2130417230668325326" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · 实用 AI 教程作者</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">「AI 之前：会开太多、文档太多、出货太少。AI 之后：agent 和团队不停出货，很多领导完全不知道什么出了门。」55 赞——出货越快，治理与可观测性缺口越大。 <a class="read-more" href="https://x.com/petergyang/status/2130426069107019928" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nan Yu</span>
+              <span class="voice-handle">@thenanyu · OpenAI Codex 团队（前 Linear）</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">「agent 越聪明，软件就该越『傻』。在位厂商最大的考验，是愿不愿意砍掉老用户最爱的功能。」55 赞——给 agent 用的产品应该做减法。 <a class="read-more" href="https://x.com/thenanyu/status/2130479161462673828" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">用法</span>
+            </div>
+            <p class="voice-quote">「我现在对 agent 最爱的魔法词是『skillify』：想让它做得更好，就让它写进自己的 skill 文件、以后照此执行。In-context learning 是普通 AI 用户被低估 1000 倍的能力。」272 赞。另：「agent 群现在做硬件也很猛」。 <a class="read-more" href="https://x.com/garrytan/status/2130360804856004849" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 11 位建造者 · 27 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 11 位建造者，27 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-09 06:36 UTC<br>
+      生成于 2026-12-10T02:01:03.741Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
