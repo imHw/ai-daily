@@ -1,30 +1,30 @@
 {
   "issue": {
-    "vol": "2026344",
-    "date": "2026年12月10日",
-    "weekday": "星期四",
-    "dateISO": "2026-12-10",
-    "tagline": "Claude 接入 QuickBooks · OpenAI 只留一个「big」· Nano Banana 3 进 Flow · agent 的第一单是 API 调用 · Knuth 悬赏停摆"
+    "vol": "2026346",
+    "date": "2026年12月12日",
+    "weekday": "星期六",
+    "dateISO": "2026-12-12",
+    "tagline": "Claude Duet 走出研究预览 · OpenAI 进入「跃迁与突破的时代」· 谷歌眼镜 41g 开售 · Lovable 把 vibe coding 做成 $13B 工厂 · 开源权重该不该公共化"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "Claude 接入 QuickBooks 开始管账：12,470 赞的财务 agent 入口开了，OpenAI 只留了一个「big」",
+    "title": "Claude Duet 走出研究预览：agent 协调层正式开卖，Lovable 把 vibe coding 撑成 $13B 工厂，开源权重吵成公共品之争",
     "paras": [
-      "本期两大最热帖都在「agent 管钱」这条线上。Claude 官方账号宣布 QuickBooks 接入 Claude：给企业的交易做分类、对账、管账单，每一步先由用户 review 再落库，美国区所有 Claude 订阅可用——12,470 赞、754 转，这是主流 AI 助手第一次正式把财务记账当产品能力卖。同期 OpenAI 的 Thibault Sottiaux（Codex & ChatGPT）只发了一句「有人在 Slack 里说了 big，我同意」（6,391 赞、1,619 评论）——OpenAI 罕见谜语式预告，社区已经开始竞猜是新模型还是新产品。一明一暗，两家都在把 agent 往钱包里引。",
-      "Google 侧，Josh Woodward（Google Labs VP）官宣 Nano Banana 3 × Flow 的能力清单：透明度（呼声最高的需求）、对象分割、字体颜色/风格控制、拖拽移动、标注即编辑、视觉理解，配文「创意人的 raw power」；同日补一句「由做图的人做的图像体验」（184 赞）。Vercel CEO Guillermo Rauch 则放话「最好的还没来——不同的是，最好的到来速度」（452 赞）。",
-      "agent 经济这一期正式开讲：播客是 Latent Space × Apify CEO Jan Čurn 聊 agentic commerce——Apify 每月付给创作者网络约 200 万美元（去年同期 4 倍），一个 API key 接入约 10 万服务；主持人 Swyx 的判断是「agent 买的第一样东西可能不是一双鞋，而是一次 API 调用」。Replit CEO Amjad Masad 补了一个时代注脚：Knuth 常年为书中错误付 2.56 美元悬赏，今年 5 月起报错邮件从零星变成「17 条、91 条、200 多条」，他被迫暂停悬赏（533 赞）。"
+      "两个 agent 玩家同时把产品往「能用」推。Anthropic 的 Claude Duet 今天正式走出研究预览：iOS、Android、Mac 与 Web 全平台，Pro、Max、Ultra、Team 不再排队，它启动邮件、日历、文档类工作前先问的频率降了约三分之二，但涉及支付、删除等高风险动作仍会先征求批准（870 赞）。Boris Cherny 给了一个很生活化的场景：散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地（1,870 赞）。同期 OpenAI 的 Thibault Sottiaux（Codex & ChatGPT）只丢下一句「我们正在进入一个跃迁与突破的时代」（2,768 赞），下一波能力与产品节奏正式被预热。",
+      "基础设施这一期把账算透：播客是 Latent Space × Syntax.fm 特辑，聊 Lovable CTO Fabian Hadin。这家公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。Lovable 低调在背后搭了「最后一块软件」：agent + 云（Postgres、推理、邮件、支付、分析、A/B 测试）+ 商业能力（注册公司、银行账户、给 agent 单独开卡）。最秀的工程轶事，是团队 vibe code 了一个 Vite 的完整 Rust 重写，叫 Orange Juice。主持人 Swyx 的判断：Lovable 是「Stripe + Wix + Squarespace + WordPress + 你自己的 app」的野心组合，而「杀掉我的 SaaS」这波趋势跟它是同一形状。",
+      "开源权重的公共品之争也在这期正式开讲。Replit CEO Amjad Masad 放话「用公共数据训的 AI 该是公共品，预训练 base model 至少该公开」，顺手做了件印着「从 Hugging Face 下载的语言模型完整权重」的 T 恤，配文「COME AND TRACE IT」（1,887 赞）。Garry Tan（Y Combinator）补一句「让开源权重模型保持合法」（225 赞）。Meta 的 Madhu Guru（前 Google，主导过 Gemini、Veo、Nano Banana）则点了个醒：模型智能在指数级增长，X 上这帮人「装懂」的游戏得赶紧跨领域泛化，很快生物、医学、材料都会有突破，「我们得在几小时内对它们都拿出强观点，准备吧」。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "Agentic Commerce 现状：Apify CEO Jan Čurn——agent 的第一单，可能不是鞋而是 API 调用",
-    "meta": "Latent Space × Apify CEO Jan Čurn · 2026年12月8日",
+    "title": "Lovable：把 vibe coding 做成 $13B 工厂，CTO Fabian Hadin 谈 agent、云与「商业能力」",
+    "meta": "Latent Space × Syntax.fm 特辑 · Lovable CTO Fabian Hadin · 2026年12月10日",
     "paras": [
-      "本期开场数字：Apify 现在每月付给创作者约 200 万美元，「是去年的 4 倍」。Apify 提供约 10 万个服务，「一个 API key 就能拿到 10 万级服务的访问权」。在 Stripe 收购 OpenRouter 之后，行业都在找「工具界的 OpenRouter」，Apify 是绕不开的一家，也难怪嘉宾称其增长「surprisingly well」。",
-      "核心辩论是 agentic payments（agent 自主支付）到底能不能成。主持人 Swyx 称这是「2027 和 2028 最分裂的一个赌注」；Sequoia 的 Alfred Lin 提醒：别低估当年人们把信用卡放上互联网时的阻力，「这种警告要认真听」。但 Swyx 换了个角度：如果 agent 买的第一样东西不是一双鞋，而是一次 API 调用呢？工具调用型支付可能先于消费型落地。",
-      "节目进一步展开三件事：给 agent 建工具的经济账、是否需要新的支付轨道（payment rails）、以及「给 agent 独立钱包」之后会发生什么。嘉宾的逻辑是：要让 agent 跑更长、更复杂的任务，「到头来你得给它钱，给它某种经济自主权」——这是 agentic commerce 绕不过去的下一层。"
+      "一句话 takeaway：Lovable 不只是个「写代码」的工具，而是把 agent、云和「商业能力」做成一套无缝基础设施，让不会写代码的人也能在线上建起并跑通一门真生意。嘉宾是 Lovable CTO 兼联合创始人 Fabian Hadin，公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。本期在悉尼的 AI Engineer（AEI）Code 大会现场录制，由 Syntax.fm 的 Scott Tolinski 共同主持。",
+      "多数人以为 Lovable 是「落地页、营销页」，真正的功夫在后台。他们的路径：从 hosted GPT engineer 起步，一路 hill climbing。早期就做 RAG，把整片 app 当成知识库，遇到某个库的版本报错就拉最新文档注入；现在能 fork agent、fork 电脑、跑 100 个 agent 并行探索不同解法再合并回来。Fabian 的关键洞察在「可验证性」：只要你能验证自己在做什么，就能往外扩。build error、type error 很好验证，但「这个版本有没有让人掏钱」才是难问题，而 Lovable 80% 的用户是来创造价值、来变现的。",
+      "最有意思的工程轶事：一个工程师 vibe code 了 Vite 的完整 Rust 重写，叫 Orange Juice。因为它是构建工具，只要输入输出对得上就可验证，所以一周重写也做得成。他还提到两年前写过的内部备忘「Kill CMS」：自然语言加预览，直接取代传统 CMS 的编辑体验。定价上他们从「按消息」改到「按输出 token」，就是为了扛住新模型话多。最能被引用的一句忠告：「build for what works today」，为了优化下一个模型而错过今天这波巨大机会，是很危险的。下一步的「白鲸」是真实世界的商业能力：注册公司、开银行账户、甚至给 agent 单独开一张卡。用他的话说，「我们光写代码已经不够了，得跟人打交道」。"
     ],
-    "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y"
+    "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA"
   },
   "voices": {
     "label": "建造者观点",
@@ -34,64 +34,64 @@
         "org": "Anthropic 官方账号",
         "handle": "claudeai",
         "tag": "产品发布",
-        "text": "「QuickBooks 接入 Claude：给企业的交易分类、对账、管账单，每一步先由你审、批准后再保存。美国区所有 Claude 订阅可用。」12,470 赞、754 转——主流 AI 助手第一次把「管账」当产品能力直接卖。",
-        "url": "https://x.com/claudeai/status/2130290328305565878"
+        "text": "「Claude Duet 登陆 iOS、Android、Mac 与 Web，企业版可找销售申请私有 beta，EEA、UK、瑞士随后跟上。它现在启动邮件、日历、文档类工作前先问的频率降了约三分之二，可以一次性授权它某些步骤；但涉及支付、删除等高风险动作，仍会先征求你批准。」（870 赞）",
+        "url": "https://x.com/claudeai/status/2131090980371575010"
+      },
+      {
+        "name": "Boris Cherny",
+        "org": "Anthropic（Claude）",
+        "handle": "bcherny",
+        "tag": "用法",
+        "text": "「散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地、随时可用。从同一条 thread 里，我还能直接起一个 Project 或 Claude Code 会话，或去看我正在电脑上跑的那个。今天它正式走出研究预览，Pro、Max、Ultra 与 Team 不再排队。去试试，然后告诉我你会改哪里。」（1,870 赞）",
+        "url": "https://x.com/bcherny/status/2131105499487887415"
       },
       {
         "name": "Thibault Sottiaux",
         "org": "OpenAI（Codex & ChatGPT）",
         "handle": "thsottiaux",
         "tag": "预告",
-        "text": "「有人在 Slack 里说了『big』，我同意。」6,391 赞、1,619 评论——OpenAI 罕见的谜语式预告，评论区已经在竞猜是新模型还是新产品。",
-        "url": "https://x.com/thsottiaux/status/2130209164953841732"
-      },
-      {
-        "name": "Amjad Masad",
-        "org": "Replit CEO",
-        "handle": "amasad",
-        "tag": "时代注脚",
-        "text": "转 Knuth 悬赏故事：Knuth 常年为书中每个错误付 2.56 美元，今年 5 月起报错邮件从「零星」变成「17 条、91 条、200 多条」，他被迫暂停悬赏——「好得能写任何别的东西」（533 赞）。另发「The Mechanical Turk」（2,286 赞）与「Archives from the singularity」。",
-        "url": "https://x.com/amasad/status/2130330124990222784"
+        "text": "「我们正在进入一个跃迁与突破的时代。」（2,768 赞）另补一句「我们还该改进什么？」（1,872 赞、1,932 评论），OpenAI 的下一波能力与产品节奏被正式预热，评论区已在竞猜。",
+        "url": "https://x.com/thsottiaux/status/2131156698006159392"
       },
       {
         "name": "Josh Woodward",
         "org": "Google Labs VP",
         "handle": "joshwoodward",
         "tag": "产品动态",
-        "text": "「Nano Banana 3 × Flow：创意人的 raw power——透明度（呼声最高的需求）、对象分割、字体颜色/风格控制、拖拽移动、标注即编辑、视觉理解。」（164 赞）同日补一句：「由做图的人做的图像体验。」（184 赞）",
-        "url": "https://x.com/joshwoodward/status/2130413153288876277"
+        "text": "「眼镜来了，今天开售。41g，单次充电最长 9 小时，能实时翻译 70 多种语言，还配了一个物理关闭开关。音质很好，路上打电话、听歌都够用。」（352 赞）同日补一句「眼镜开售！」（216 赞）。",
+        "url": "https://x.com/joshwoodward/status/2131074439009947711"
+      },
+      {
+        "name": "Amjad Masad",
+        "org": "Replit CEO",
+        "handle": "amasad",
+        "tag": "立场",
+        "text": "「用公共数据训出来的 AI 应该是公共品。Replit 最早一批做 coding 模型，既然在开源上训的，就该是开源的；至少预训练的 base model 应该公开，公司可以保留在私有数据上后训练的模型。」为呼应这个主张，他做了一件印着「从 Hugging Face 下载的某个语言模型完整权重」的 T 恤，配文「COME AND TRACE IT。」（1,887 赞）",
+        "url": "https://x.com/amasad/status/2131109776130252818"
       },
       {
         "name": "Guillermo Rauch",
         "org": "Vercel CEO",
         "handle": "rauchg",
         "tag": "观点",
-        "text": "「最好的还没来。你听过这话，因为过去 100 多年的集体进步就是证据。不同的是——『最好的』到来得快了多少。」452 赞。另调侃「Kimi mogged Kimi」（295 赞）。",
-        "url": "https://x.com/rauchg/status/2130417230668325326"
+        "text": "「我们做了更难、更隐蔽的 nextjs evals（基于 harborframework，即 terminal-bench 背后的那套），取材自 Vercel 内部代码库里最刁钻的真实问题。数据印证了直觉：Fable 是世上 IQ 最高的模型，Neon 是当下性价比最好、最有效的模型。但模型还有很长一段路。我们的工作已经从『DX engineering』转成『eval engineering』，只为把 agent 的表现调到最好。」（178 赞）另：「回头看 AI 之前的软件工程师，我们会想：『那些居然是靠手做出来的！？』」（1,668 赞）",
+        "url": "https://x.com/rauchg/status/2131082259918938388"
       },
       {
-        "name": "Peter Yang",
-        "org": "实用 AI 教程作者",
-        "handle": "petergyang",
-        "tag": "行业观察",
-        "text": "「AI 之前：会开太多、文档太多、出货太少。AI 之后：agent 和团队不停出货，很多领导完全不知道什么出了门。」55 赞——出货越快，治理与可观测性缺口越大。",
-        "url": "https://x.com/petergyang/status/2130426069107019928"
+        "name": "Aaron Levie",
+        "org": "Box CEO",
+        "handle": "levie",
+        "tag": "观点",
+        "text": "「跟上 AI 变化的速度难到离谱，所以把 AI 前沿和公司内部真实工作桥接起来，本身就是一门套利。落地 AI 对很多公司已经够难，而每周都有新的 harness 最佳实践、新模型、新能力、新安全范式、新的 agent 编排方式。这是 AI 扩散里的大机会：每个企业都会跟不上。机会在四类：公司内部的 AI / FDE 岗位、把最佳实践带进公司的部署公司、端到端交付的应用型 AI、以及 agent-native 的服务公司。」（531 赞）",
+        "url": "https://x.com/levie/status/2130921538115469704"
       },
       {
-        "name": "Nan Yu",
-        "org": "OpenAI Codex 团队（前 Linear）",
-        "handle": "thenanyu",
-        "tag": "产品哲学",
-        "text": "「agent 越聪明，软件就该越『傻』。在位厂商最大的考验，是愿不愿意砍掉老用户最爱的功能。」55 赞——给 agent 用的产品应该做减法。",
-        "url": "https://x.com/thenanyu/status/2130479161462673828"
-      },
-      {
-        "name": "Garry Tan",
-        "org": "Y Combinator CEO",
-        "handle": "garrytan",
-        "tag": "用法",
-        "text": "「我现在对 agent 最爱的魔法词是『skillify』：想让它做得更好，就让它写进自己的 skill 文件、以后照此执行。In-context learning 是普通 AI 用户被低估 1000 倍的能力。」272 赞。另：「agent 群现在做硬件也很猛」。",
-        "url": "https://x.com/garrytan/status/2130360804856004849"
+        "name": "Madhu Guru",
+        "org": "Meta 高级 AI 总监（前 Google，主导过 Gemini / Veo / Nano Banana）",
+        "handle": "realmadhuguru",
+        "tag": "提醒",
+        "text": "「模型智能在指数级增长，我们的『装懂』游戏跟得上吗？过去一年我们在 X 上一直装懂：装得像聊纳维叶-斯托克斯、黎曼猜想琢磨了一辈子那样，还信誓旦旦地聊 P = BQP。但我们的装懂得跨领域泛化。很快生物学、医学、材料科学会有突破，我们得在几小时内对它们都拿出强观点。准备吧。」（15 赞）",
+        "url": "https://x.com/realmadhuguru/status/2131193127457403283"
       }
     ]
   },
@@ -100,8 +100,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 11 位建造者 · 27 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 11 位建造者，27 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-09 06:36 UTC",
-    "generatedAt": "2026-12-10T02:01:03.741Z"
+    "source": "follow-builders feed · 16 位建造者 · 34 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 16 位建造者，34 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-11 06:35 UTC",
+    "generatedAt": "2026-12-12T02:01:13.597Z"
   }
 }

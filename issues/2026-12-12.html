@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月12日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026346</span><span>2026年12月12日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Claude Duet 走出研究预览 · OpenAI 进入「跃迁与突破的时代」· 谷歌眼镜 41g 开售 · Lovable 把 vibe coding 做成 $13B 工厂 · 开源权重该不该公共化</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>Claude Duet 走出研究预览：agent 协调层正式开卖，Lovable 把 vibe coding 撑成 $13B 工厂，开源权重吵成公共品之争</h1>
+      <p>两个 agent 玩家同时把产品往「能用」推。Anthropic 的 Claude Duet 今天正式走出研究预览：iOS、Android、Mac 与 Web 全平台，Pro、Max、Ultra、Team 不再排队，它启动邮件、日历、文档类工作前先问的频率降了约三分之二，但涉及支付、删除等高风险动作仍会先征求批准（870 赞）。Boris Cherny 给了一个很生活化的场景：散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地（1,870 赞）。同期 OpenAI 的 Thibault Sottiaux（Codex &amp; ChatGPT）只丢下一句「我们正在进入一个跃迁与突破的时代」（2,768 赞），下一波能力与产品节奏正式被预热。</p>
+          <p>基础设施这一期把账算透：播客是 Latent Space × Syntax.fm 特辑，聊 Lovable CTO Fabian Hadin。这家公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。Lovable 低调在背后搭了「最后一块软件」：agent + 云（Postgres、推理、邮件、支付、分析、A/B 测试）+ 商业能力（注册公司、银行账户、给 agent 单独开卡）。最秀的工程轶事，是团队 vibe code 了一个 Vite 的完整 Rust 重写，叫 Orange Juice。主持人 Swyx 的判断：Lovable 是「Stripe + Wix + Squarespace + WordPress + 你自己的 app」的野心组合，而「杀掉我的 SaaS」这波趋势跟它是同一形状。</p>
+          <p>开源权重的公共品之争也在这期正式开讲。Replit CEO Amjad Masad 放话「用公共数据训的 AI 该是公共品，预训练 base model 至少该公开」，顺手做了件印着「从 Hugging Face 下载的语言模型完整权重」的 T 恤，配文「COME AND TRACE IT」（1,887 赞）。Garry Tan（Y Combinator）补一句「让开源权重模型保持合法」（225 赞）。Meta 的 Madhu Guru（前 Google，主导过 Gemini、Veo、Nano Banana）则点了个醒：模型智能在指数级增长，X 上这帮人「装懂」的游戏得赶紧跨领域泛化，很快生物、医学、材料都会有突破，「我们得在几小时内对它们都拿出强观点，准备吧」。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Lovable：把 vibe coding 做成 $13B 工厂，CTO Fabian Hadin 谈 agent、云与「商业能力」</h2>
+      <div class="meta-line">Latent Space × Syntax.fm 特辑 · Lovable CTO Fabian Hadin · 2026年12月10日</div>
+      <p>一句话 takeaway：Lovable 不只是个「写代码」的工具，而是把 agent、云和「商业能力」做成一套无缝基础设施，让不会写代码的人也能在线上建起并跑通一门真生意。嘉宾是 Lovable CTO 兼联合创始人 Fabian Hadin，公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。本期在悉尼的 AI Engineer（AEI）Code 大会现场录制，由 Syntax.fm 的 Scott Tolinski 共同主持。</p>
+          <p>多数人以为 Lovable 是「落地页、营销页」，真正的功夫在后台。他们的路径：从 hosted GPT engineer 起步，一路 hill climbing。早期就做 RAG，把整片 app 当成知识库，遇到某个库的版本报错就拉最新文档注入；现在能 fork agent、fork 电脑、跑 100 个 agent 并行探索不同解法再合并回来。Fabian 的关键洞察在「可验证性」：只要你能验证自己在做什么，就能往外扩。build error、type error 很好验证，但「这个版本有没有让人掏钱」才是难问题，而 Lovable 80% 的用户是来创造价值、来变现的。</p>
+          <p>最有意思的工程轶事：一个工程师 vibe code 了 Vite 的完整 Rust 重写，叫 Orange Juice。因为它是构建工具，只要输入输出对得上就可验证，所以一周重写也做得成。他还提到两年前写过的内部备忘「Kill CMS」：自然语言加预览，直接取代传统 CMS 的编辑体验。定价上他们从「按消息」改到「按输出 token」，就是为了扛住新模型话多。最能被引用的一句忠告：「build for what works today」，为了优化下一个模型而错过今天这波巨大机会，是很危险的。下一步的「白鲸」是真实世界的商业能力：注册公司、开银行账户、甚至给 agent 单独开一张卡。用他的话说，「我们光写代码已经不够了，得跟人打交道」。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=BSh9_j5MtOA">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic 官方账号</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「Claude Duet 登陆 iOS、Android、Mac 与 Web，企业版可找销售申请私有 beta，EEA、UK、瑞士随后跟上。它现在启动邮件、日历、文档类工作前先问的频率降了约三分之二，可以一次性授权它某些步骤；但涉及支付、删除等高风险动作，仍会先征求你批准。」（870 赞） <a class="read-more" href="https://x.com/claudeai/status/2131090980371575010" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@bcherny · Anthropic（Claude）</span>
+              <span class="voice-tag">用法</span>
+            </div>
+            <p class="voice-quote">「散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地、随时可用。从同一条 thread 里，我还能直接起一个 Project 或 Claude Code 会话，或去看我正在电脑上跑的那个。今天它正式走出研究预览，Pro、Max、Ultra 与 Team 不再排队。去试试，然后告诉我你会改哪里。」（1,870 赞） <a class="read-more" href="https://x.com/bcherny/status/2131105499487887415" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI（Codex &amp; ChatGPT）</span>
+              <span class="voice-tag">预告</span>
+            </div>
+            <p class="voice-quote">「我们正在进入一个跃迁与突破的时代。」（2,768 赞）另补一句「我们还该改进什么？」（1,872 赞、1,932 评论），OpenAI 的下一波能力与产品节奏被正式预热，评论区已在竞猜。 <a class="read-more" href="https://x.com/thsottiaux/status/2131156698006159392" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@joshwoodward · Google Labs VP</span>
+              <span class="voice-tag">产品动态</span>
+            </div>
+            <p class="voice-quote">「眼镜来了，今天开售。41g，单次充电最长 9 小时，能实时翻译 70 多种语言，还配了一个物理关闭开关。音质很好，路上打电话、听歌都够用。」（352 赞）同日补一句「眼镜开售！」（216 赞）。 <a class="read-more" href="https://x.com/joshwoodward/status/2131074439009947711" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">立场</span>
+            </div>
+            <p class="voice-quote">「用公共数据训出来的 AI 应该是公共品。Replit 最早一批做 coding 模型，既然在开源上训的，就该是开源的；至少预训练的 base model 应该公开，公司可以保留在私有数据上后训练的模型。」为呼应这个主张，他做了一件印着「从 Hugging Face 下载的某个语言模型完整权重」的 T 恤，配文「COME AND TRACE IT。」（1,887 赞） <a class="read-more" href="https://x.com/amasad/status/2131109776130252818" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「我们做了更难、更隐蔽的 nextjs evals（基于 harborframework，即 terminal-bench 背后的那套），取材自 Vercel 内部代码库里最刁钻的真实问题。数据印证了直觉：Fable 是世上 IQ 最高的模型，Neon 是当下性价比最好、最有效的模型。但模型还有很长一段路。我们的工作已经从『DX engineering』转成『eval engineering』，只为把 agent 的表现调到最好。」（178 赞）另：「回头看 AI 之前的软件工程师，我们会想：『那些居然是靠手做出来的！？』」（1,668 赞） <a class="read-more" href="https://x.com/rauchg/status/2131082259918938388" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「跟上 AI 变化的速度难到离谱，所以把 AI 前沿和公司内部真实工作桥接起来，本身就是一门套利。落地 AI 对很多公司已经够难，而每周都有新的 harness 最佳实践、新模型、新能力、新安全范式、新的 agent 编排方式。这是 AI 扩散里的大机会：每个企业都会跟不上。机会在四类：公司内部的 AI / FDE 岗位、把最佳实践带进公司的部署公司、端到端交付的应用型 AI、以及 agent-native 的服务公司。」（531 赞） <a class="read-more" href="https://x.com/levie/status/2130921538115469704" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Madhu Guru</span>
+              <span class="voice-handle">@realmadhuguru · Meta 高级 AI 总监（前 Google，主导过 Gemini / Veo / Nano Banana）</span>
+              <span class="voice-tag">提醒</span>
+            </div>
+            <p class="voice-quote">「模型智能在指数级增长，我们的『装懂』游戏跟得上吗？过去一年我们在 X 上一直装懂：装得像聊纳维叶-斯托克斯、黎曼猜想琢磨了一辈子那样，还信誓旦旦地聊 P = BQP。但我们的装懂得跨领域泛化。很快生物学、医学、材料科学会有突破，我们得在几小时内对它们都拿出强观点。准备吧。」（15 赞） <a class="read-more" href="https://x.com/realmadhuguru/status/2131193127457403283" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 16 位建造者 · 34 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 16 位建造者，34 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-11 06:35 UTC<br>
+      生成于 2026-12-12T02:01:13.597Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
