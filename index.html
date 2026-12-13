@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月12日</title>
+<title>AI 日报 · 2026年12月13日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,102 +77,107 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026346</span><span>2026年12月12日 · 星期六</span></div>
+      <div class="meta"><span>2026347</span><span>2026年12月13日 · 星期日</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">Claude Duet 走出研究预览 · OpenAI 进入「跃迁与突破的时代」· 谷歌眼镜 41g 开售 · Lovable 把 vibe coding 做成 $13B 工厂 · 开源权重该不该公共化</div>
+      <div class="tagline">GPT-6.3 Astra 全面铺开 · Persistent 模式实测 · Cognition 两年做到 $13 亿年化 · Scott Wu：Devin 迟早接我的 CEO 位 · 2027 是安全大年</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>Claude Duet 走出研究预览：agent 协调层正式开卖，Lovable 把 vibe coding 撑成 $13B 工厂，开源权重吵成公共品之争</h1>
-      <p>两个 agent 玩家同时把产品往「能用」推。Anthropic 的 Claude Duet 今天正式走出研究预览：iOS、Android、Mac 与 Web 全平台，Pro、Max、Ultra、Team 不再排队，它启动邮件、日历、文档类工作前先问的频率降了约三分之二，但涉及支付、删除等高风险动作仍会先征求批准（870 赞）。Boris Cherny 给了一个很生活化的场景：散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地（1,870 赞）。同期 OpenAI 的 Thibault Sottiaux（Codex &amp; ChatGPT）只丢下一句「我们正在进入一个跃迁与突破的时代」（2,768 赞），下一波能力与产品节奏正式被预热。</p>
-          <p>基础设施这一期把账算透：播客是 Latent Space × Syntax.fm 特辑，聊 Lovable CTO Fabian Hadin。这家公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。Lovable 低调在背后搭了「最后一块软件」：agent + 云（Postgres、推理、邮件、支付、分析、A/B 测试）+ 商业能力（注册公司、银行账户、给 agent 单独开卡）。最秀的工程轶事，是团队 vibe code 了一个 Vite 的完整 Rust 重写，叫 Orange Juice。主持人 Swyx 的判断：Lovable 是「Stripe + Wix + Squarespace + WordPress + 你自己的 app」的野心组合，而「杀掉我的 SaaS」这波趋势跟它是同一形状。</p>
-          <p>开源权重的公共品之争也在这期正式开讲。Replit CEO Amjad Masad 放话「用公共数据训的 AI 该是公共品，预训练 base model 至少该公开」，顺手做了件印着「从 Hugging Face 下载的语言模型完整权重」的 T 恤，配文「COME AND TRACE IT」（1,887 赞）。Garry Tan（Y Combinator）补一句「让开源权重模型保持合法」（225 赞）。Meta 的 Madhu Guru（前 Google，主导过 Gemini、Veo、Nano Banana）则点了个醒：模型智能在指数级增长，X 上这帮人「装懂」的游戏得赶紧跨领域泛化，很快生物、医学、材料都会有突破，「我们得在几小时内对它们都拿出强观点，准备吧」。</p>
+      <h1>GPT-6.3 Astra 一夜刷屏：能发现新数学、能点龙虾沙拉；Cognition 把 Devin 卖到 $13 亿年化，还赌上「智能饱和」</h1>
+      <p>今天的建造者时间线基本被一个新版本号占满。Sam Altman 亲自站台：「6.3 Astra 能造复杂软件系统、发现新的数学、把大量枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」OpenAI 的 Thibault Sottiaux 同一天先把速度问题摁住（「速度已回到目标区间，放开用」），再拿出 500 个 Pro 100 免费月卡送给觉得自己订错档的人。真正值得看的是产品层的分化：Dan Shipper 把 Astra 的 Persistent 模式做成对照实验，同一个任务（重写一个 vibe coding 出来的垃圾代码库）分别用 high / xhigh / persistent 跑一遍，比较的不是「能不能做」而是「愿意想多久」值多少钱。Garry Tan 的用法最朴素：「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」</p>
+          <p>本期播客是 No Priors 对谈 Cognition CEO Scott Wu，故事线比发布会硬。Cognition 2024 年 1 月成立，2024-09-20 才有第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿——从 0 到 $10 亿不到两年。他说 AI 创业只有三个结局：死、被卖、或者长成超大公司，他们在赌第三个，并且自认「来得算晚」。客户从大银行、医保、汽车、零售、电信到美国政府，硅谷新贵 Harvey、Baseten、Decagon 也在用。最大的公开案例是 Citi：Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」。Devin 本身模型无关——OpenAI、Anthropic、Google、开源自训都跑，因为多数任务里「最聪明」不是唯一指标，代码风格、价格、速度同样要算账。</p>
+          <p>他也顺手拆了两个热门恐惧。关于 SaaS 末日：一个两千人团队、两千万小时人类工程堆出来的产品，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造；真正变了的是迁移摩擦，过去「知道它不好用但换不动」，现在换得动了，所以只剩最好的产品被人用。关于安全：他请来了 Alex Stamos，判断 2027 会是安全大年——「所有存量系统本来就全是洞，只是以前没人有资源把每个端点都试一遍」，而现在一个黑客就能拉起 agent 蜂群，等于人人都有两年前的国家级能力。他押「一次性大成本之后防御占优」，但也直说「除非情况剧变，Fortune 100 会有真正要命的大泄露」。</p>
+          <p>观点侧的同一天拼图也很整齐。Aaron Levie 说模型「确实越来越离谱」，杠杆会从软件工程一路溢到游戏、影视、制造、机器人、生命科学、金融；Aditya Agarwal 转述一份报告的一句话结论：「开源模型被人用，闭源模型被人付钱」；Nikunj Kothari 给了最接地气的实测——18 个月后回家，一个小时内让模型揪出一根坏网线（网速 3 倍）、重做两台电视的 UX、还写了个比外包顾问强得多的监控 App，全程一句话：「claude 看下我的网络，翻我的推特书签，修一下」。唯一的反调来自 Peter Yang：70 小时通关 GTA 6 后，他认为那种每个 NPC 台词都被人在乎过的细节，「任何 AI 在没有人类指导时都做不出来」。</p>
+          <p>把这些串起来，Scott Wu 提的「智能饱和」（intelligence saturation）是今天最值得记住的概念：2026 年之前用模型默认上最贵的，2026 年开始先问「这个任务需要多少智能」；软件工程里多数日常工作已经饱和，但高段位没有。而增量智能的价值「还没见真章」——扑克里 bot 根本不抓你的漏洞、只是不犯错，仍然百手赢 17 个大盲（全弃牌才输 75）；围棋人类以为完美棋手能赢 8 目，实际赢了 50 目。所以他的结论是：中位数任务会被模型碾平，真正的差距在于「敢不敢为正确的一步下重注」——「到最后，都只是筹码。」</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>Lovable：把 vibe coding 做成 $13B 工厂，CTO Fabian Hadin 谈 agent、云与「商业能力」</h2>
-      <div class="meta-line">Latent Space × Syntax.fm 特辑 · Lovable CTO Fabian Hadin · 2026年12月10日</div>
-      <p>一句话 takeaway：Lovable 不只是个「写代码」的工具，而是把 agent、云和「商业能力」做成一套无缝基础设施，让不会写代码的人也能在线上建起并跑通一门真生意。嘉宾是 Lovable CTO 兼联合创始人 Fabian Hadin，公司 $13B 估值、$6 亿年化营收、用户建了 7,000 万项目、月访问超 10 亿。本期在悉尼的 AI Engineer（AEI）Code 大会现场录制，由 Syntax.fm 的 Scott Tolinski 共同主持。</p>
-          <p>多数人以为 Lovable 是「落地页、营销页」，真正的功夫在后台。他们的路径：从 hosted GPT engineer 起步，一路 hill climbing。早期就做 RAG，把整片 app 当成知识库，遇到某个库的版本报错就拉最新文档注入；现在能 fork agent、fork 电脑、跑 100 个 agent 并行探索不同解法再合并回来。Fabian 的关键洞察在「可验证性」：只要你能验证自己在做什么，就能往外扩。build error、type error 很好验证，但「这个版本有没有让人掏钱」才是难问题，而 Lovable 80% 的用户是来创造价值、来变现的。</p>
-          <p>最有意思的工程轶事：一个工程师 vibe code 了 Vite 的完整 Rust 重写，叫 Orange Juice。因为它是构建工具，只要输入输出对得上就可验证，所以一周重写也做得成。他还提到两年前写过的内部备忘「Kill CMS」：自然语言加预览，直接取代传统 CMS 的编辑体验。定价上他们从「按消息」改到「按输出 token」，就是为了扛住新模型话多。最能被引用的一句忠告：「build for what works today」，为了优化下一个模型而错过今天这波巨大机会，是很危险的。下一步的「白鲸」是真实世界的商业能力：注册公司、开银行账户、甚至给 agent 单独开一张卡。用他的话说，「我们光写代码已经不够了，得跟人打交道」。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=BSh9_j5MtOA">收听原片 ↗</a>
+      <h2>Devin 两年做到 $13 亿年化：Cognition CEO Scott Wu 谈智能饱和、递归自我改进与 2027 安全大年</h2>
+      <div class="meta-line">No Priors · Cognition CEO 兼联合创始人 Scott Wu · 2026年12月10日</div>
+      <p>一句话 takeaway：Devin 的 $13 亿年化不是靠「替代工程师」喊出来的，而是靠把 AI 塞进大企业真实的交付流程。时间线很干脆——2024 年 1 月成立，2024-09-20 第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿，从 0 到 $10 亿不到两年。Scott Wu 说这不是炫耀，是 AI 的速度决定的：这类公司只有三种结局，死、被收购、或者长成超大公司，他们在赌第三个，也承认 2024 年才起步「已经算晚」。</p>
+          <p>客户结构值得抄笔记：大银行、医保、汽车、零售、电信，还有美国政府；硅谷这边 Harvey、Baseten、Decagon 也在用。最硬的公开数据来自 Citibank——Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」，每个项目都在问怎么让内部团队多做一点、交得快一点。Devin 本身模型无关：OpenAI、Anthropic、Google 都在用，也有自训模型和开源模型，因为多数任务里「最聪明」不是唯一目标，代码风格、价格、速度同样是账。</p>
+          <p>他也不买「SaaS 末日」的账：如果一个产品是两千人团队、两千万小时人类工程堆出来的，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造。真正变了的是迁移摩擦——历史上大量公司明知手上的软件不是最好的却换不动，因为技术债、变更管理太沉；现在这笔摩擦在消失，所以「只有最好的产品会被用」。</p>
+          <p>安全是这期最硬的判断。他挖来 Alex Stamos，认为 2027 会是安全大年：「所有存量系统本来就有大量漏洞，它们之所以还在，只是因为以前没有哪支团队有资源把每个端点都试一遍」；现在任何人都能拉起自己的 agent 蜂群，等于个体黑客拿到了两年前的国家级能力。他站在「一次性大成本之后防御占优」这一队——因为「代码确实存在正确写法」，但也直白承认中间过程会很脏：「除非情况剧变，会有 Fortune 100 公司被真正重创。」</p>
+          <p>关于递归自我改进，他比多数人更乐观：模型已经能解出人类几千年没解出来的数学与算法问题，把这种能力套到机器学习研究本身，「很多同样的增益会继续出现」。由此引出「智能饱和」：2026 年之前大家默认上最贵的模型，2026 年开始先问需要多少智能；软件工程里多数工作已经饱和，但高段位仍是空白。增量智能的价值「还没见真章」——扑克 bot 不抓人类漏洞、只是不犯错，仍百手赢 17 个大盲；围棋人类以为完美棋手赢 8 目，实际赢 50 目。</p>
+          <p>两个个人判断也很锋利。第一，「明年年底全球市值最高的公司会是一家 AI 实验室」——他拿 Hugging Face 那次事故的日志举例，说很难读完还不承认模型在带着一致的世界模型推理。第二，「我坚信有一天 Devin 会取代我当 CEO」：日常表态是饱和工作，真正难的是在高度不确定下算出正确的重注——就像扑克打到后面「都只是筹码」，关键是敢在正确的时候押上去。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=K-7ml6dpVJo">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
     <section class="voices">
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Claude</span>
-              <span class="voice-handle">@claudeai · Anthropic 官方账号</span>
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · OpenAI CEO</span>
               <span class="voice-tag">产品发布</span>
             </div>
-            <p class="voice-quote">「Claude Duet 登陆 iOS、Android、Mac 与 Web，企业版可找销售申请私有 beta，EEA、UK、瑞士随后跟上。它现在启动邮件、日历、文档类工作前先问的频率降了约三分之二，可以一次性授权它某些步骤；但涉及支付、删除等高风险动作，仍会先征求你批准。」（870 赞） <a class="read-more" href="https://x.com/claudeai/status/2131090980371575010" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Boris Cherny</span>
-              <span class="voice-handle">@bcherny · Anthropic（Claude）</span>
-              <span class="voice-tag">用法</span>
-            </div>
-            <p class="voice-quote">「散步时跟 Duet 把待办说一遍，走回来时 Claude 要么给了一个能跑的 PR，要么代码已落地、随时可用。从同一条 thread 里，我还能直接起一个 Project 或 Claude Code 会话，或去看我正在电脑上跑的那个。今天它正式走出研究预览，Pro、Max、Ultra 与 Team 不再排队。去试试，然后告诉我你会改哪里。」（1,870 赞） <a class="read-more" href="https://x.com/bcherny/status/2131105499487887415" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「6.3 Astra 能造复杂的软件系统、发现新的数学、把大块枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」发布日的一句轻描淡写，把这一版的定位从「写代码更快」直接推到「什么都能碰」。 <a class="read-more" href="https://x.com/sama/status/2131870791688175710" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Thibault Sottiaux</span>
-              <span class="voice-handle">@thsottiaux · OpenAI（Codex &amp; ChatGPT）</span>
-              <span class="voice-tag">预告</span>
+              <span class="voice-handle">@thsottiaux · OpenAI，Codex &amp; ChatGPT</span>
+              <span class="voice-tag">发布节奏</span>
             </div>
-            <p class="voice-quote">「我们正在进入一个跃迁与突破的时代。」（2,768 赞）另补一句「我们还该改进什么？」（1,872 赞、1,932 评论），OpenAI 的下一波能力与产品节奏被正式预热，评论区已在竞猜。 <a class="read-more" href="https://x.com/thsottiaux/status/2131156698006159392" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「如果你有 FOMO、觉得自己订阅错了档，私信我，我送你一个月 Pro 100 试用 GPT-6.3 Astra——我手上有 500 个码。」同一天他先补一句「速度已回到目标区间，放开用」。先压住速度，再用免费月卡收人，这套发布节奏已经很熟练了。 <a class="read-more" href="https://x.com/thsottiaux/status/2131982894872789205" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Josh Woodward</span>
-              <span class="voice-handle">@joshwoodward · Google Labs VP</span>
-              <span class="voice-tag">产品动态</span>
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">实测</span>
             </div>
-            <p class="voice-quote">「眼镜来了，今天开售。41g，单次充电最长 9 小时，能实时翻译 70 多种语言，还配了一个物理关闭开关。音质很好，路上打电话、听歌都够用。」（352 赞）同日补一句「眼镜开售！」（216 赞）。 <a class="read-more" href="https://x.com/joshwoodward/status/2131074439009947711" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「GPT-6.3 Astra 的 Persistent 模式可视化：同一个任务（重写一个 vibe coding 出来的垃圾代码库），分别用 high / xhigh / persistent 跑一遍。」他把「愿意想多久」做成了对照实验——这一版真正的产品分化不在能不能做，而在给多少思考预算。 <a class="read-more" href="https://x.com/danshipper/status/2131880392089075846" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Amjad Masad</span>
-              <span class="voice-handle">@amasad · Replit CEO</span>
-              <span class="voice-tag">立场</span>
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator 总裁兼 CEO</span>
+              <span class="voice-tag">体验</span>
             </div>
-            <p class="voice-quote">「用公共数据训出来的 AI 应该是公共品。Replit 最早一批做 coding 模型，既然在开源上训的，就该是开源的；至少预训练的 base model 应该公开，公司可以保留在私有数据上后训练的模型。」为呼应这个主张，他做了一件印着「从 Hugging Face 下载的某个语言模型完整权重」的 T 恤，配文「COME AND TRACE IT。」（1,887 赞） <a class="read-more" href="https://x.com/amasad/status/2131109776130252818" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Guillermo Rauch</span>
-              <span class="voice-handle">@rauchg · Vercel CEO</span>
-              <span class="voice-tag">观点</span>
-            </div>
-            <p class="voice-quote">「我们做了更难、更隐蔽的 nextjs evals（基于 harborframework，即 terminal-bench 背后的那套），取材自 Vercel 内部代码库里最刁钻的真实问题。数据印证了直觉：Fable 是世上 IQ 最高的模型，Neon 是当下性价比最好、最有效的模型。但模型还有很长一段路。我们的工作已经从『DX engineering』转成『eval engineering』，只为把 agent 的表现调到最好。」（178 赞）另：「回头看 AI 之前的软件工程师，我们会想：『那些居然是靠手做出来的！？』」（1,668 赞） <a class="read-more" href="https://x.com/rauchg/status/2131082259918938388" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」他另一条提醒更值得抄：模型只是超智能的核心引擎，「在它外面把机制搭起来，仍然有魔法」——别把胜负全押在版本号上。 <a class="read-more" href="https://x.com/garrytan/status/2131933774892118036" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Aaron Levie</span>
               <span class="voice-handle">@levie · Box CEO</span>
-              <span class="voice-tag">观点</span>
+              <span class="voice-tag">判断</span>
             </div>
-            <p class="voice-quote">「跟上 AI 变化的速度难到离谱，所以把 AI 前沿和公司内部真实工作桥接起来，本身就是一门套利。落地 AI 对很多公司已经够难，而每周都有新的 harness 最佳实践、新模型、新能力、新安全范式、新的 agent 编排方式。这是 AI 扩散里的大机会：每个企业都会跟不上。机会在四类：公司内部的 AI / FDE 岗位、把最佳实践带进公司的部署公司、端到端交付的应用型 AI、以及 agent-native 的服务公司。」（531 赞） <a class="read-more" href="https://x.com/levie/status/2130921538115469704" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「模型确实越来越离谱。凡是纯代码或紧贴代码的领域，都会因 AI 大幅加速。我们过去几十年为各个知识工作领域造了数字工具，而模型现在既能写代码又能用电脑，agent 就越来越会用这些同样的工具；哪个领域缺工具，那个工具通常也会被造出来。结果是软件工程里那套杠杆，会一路溢到游戏、影视、制造、机器人、生命科学、金融。」 <a class="read-more" href="https://x.com/levie/status/2131805294619676965" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Madhu Guru</span>
-              <span class="voice-handle">@realmadhuguru · Meta 高级 AI 总监（前 Google，主导过 Gemini / Veo / Nano Banana）</span>
-              <span class="voice-tag">提醒</span>
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
+              <span class="voice-tag">用例</span>
             </div>
-            <p class="voice-quote">「模型智能在指数级增长，我们的『装懂』游戏跟得上吗？过去一年我们在 X 上一直装懂：装得像聊纳维叶-斯托克斯、黎曼猜想琢磨了一辈子那样，还信誓旦旦地聊 P = BQP。但我们的装懂得跨领域泛化。很快生物学、医学、材料科学会有突破，我们得在几小时内对它们都拿出强观点。准备吧。」（15 赞） <a class="read-more" href="https://x.com/realmadhuguru/status/2131193127457403283" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「隔了 18 个月回家，第一次能把最新模型全放出来用。一个小时里它：揪出一根坏掉的网线（网速因此 3 倍）、把两台电视的去广告和 UX 全重做、还写了个比外包顾问那套强得多的监控摄像头 App，而且容易打包成手机版。全程就是一句『claude 看下我的网络，翻我的推特书签，修一下』。」他下一步打算让 AI 去砍家里的订阅费——「那才是真正的考试」。 <a class="read-more" href="https://x.com/nikunj/status/2131728344714772732" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 教程作者 / 产品经理</span>
+              <span class="voice-tag">反调</span>
+            </div>
+            <p class="voice-quote">「70 小时通关 GTA 6：最好的时刻是每章最后一场大任务，比 99% 的院线大片都刺激；配乐是 Justice，Dua Lipa 的 Go Easy 成了我的健身曲。但这游戏每个角落都是有人在乎每个 NPC 台词、每个随机事件才手工做出来的——我不认为任何 AI 在没有人类指导时能做出接近这个的东西。」他期待的是「懂手艺 + 会用最好 AI 工具」的团队，而不是一发就完的 slop。 <a class="read-more" href="https://x.com/petergyang/status/2131891791440019772" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · SPC 普通合伙人</span>
+              <span class="voice-tag">报告</span>
+            </div>
+            <p class="voice-quote">「一份很有信息量的报告，一句话总结：开源模型被人用，闭源模型被人付钱。」这句把「开源权重该不该公共化」的争论直接换算成了商业模型问题——用的人多和赚到钱，本来就是两条不同的曲线。 <a class="read-more" href="https://x.com/adityaag/status/2131796031075680326" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
@@ -186,9 +191,9 @@
     </section>
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 16 位建造者 · 34 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 16 位建造者，34 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-11 06:35 UTC<br>
-      生成于 2026-12-12T02:01:13.597Z
+      数据来源 · <strong>follow-builders feed · 16 位建造者 · 28 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 16 位建造者，28 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-13 06:32 UTC<br>
+      生成于 2026-12-13T15:03:22Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>

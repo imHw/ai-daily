@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月13日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026347</span><span>2026年12月13日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">GPT-6.3 Astra 全面铺开 · Persistent 模式实测 · Cognition 两年做到 $13 亿年化 · Scott Wu：Devin 迟早接我的 CEO 位 · 2027 是安全大年</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>GPT-6.3 Astra 一夜刷屏：能发现新数学、能点龙虾沙拉；Cognition 把 Devin 卖到 $13 亿年化，还赌上「智能饱和」</h1>
+      <p>今天的建造者时间线基本被一个新版本号占满。Sam Altman 亲自站台：「6.3 Astra 能造复杂软件系统、发现新的数学、把大量枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」OpenAI 的 Thibault Sottiaux 同一天先把速度问题摁住（「速度已回到目标区间，放开用」），再拿出 500 个 Pro 100 免费月卡送给觉得自己订错档的人。真正值得看的是产品层的分化：Dan Shipper 把 Astra 的 Persistent 模式做成对照实验，同一个任务（重写一个 vibe coding 出来的垃圾代码库）分别用 high / xhigh / persistent 跑一遍，比较的不是「能不能做」而是「愿意想多久」值多少钱。Garry Tan 的用法最朴素：「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」</p>
+          <p>本期播客是 No Priors 对谈 Cognition CEO Scott Wu，故事线比发布会硬。Cognition 2024 年 1 月成立，2024-09-20 才有第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿——从 0 到 $10 亿不到两年。他说 AI 创业只有三个结局：死、被卖、或者长成超大公司，他们在赌第三个，并且自认「来得算晚」。客户从大银行、医保、汽车、零售、电信到美国政府，硅谷新贵 Harvey、Baseten、Decagon 也在用。最大的公开案例是 Citi：Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」。Devin 本身模型无关——OpenAI、Anthropic、Google、开源自训都跑，因为多数任务里「最聪明」不是唯一指标，代码风格、价格、速度同样要算账。</p>
+          <p>他也顺手拆了两个热门恐惧。关于 SaaS 末日：一个两千人团队、两千万小时人类工程堆出来的产品，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造；真正变了的是迁移摩擦，过去「知道它不好用但换不动」，现在换得动了，所以只剩最好的产品被人用。关于安全：他请来了 Alex Stamos，判断 2027 会是安全大年——「所有存量系统本来就全是洞，只是以前没人有资源把每个端点都试一遍」，而现在一个黑客就能拉起 agent 蜂群，等于人人都有两年前的国家级能力。他押「一次性大成本之后防御占优」，但也直说「除非情况剧变，Fortune 100 会有真正要命的大泄露」。</p>
+          <p>观点侧的同一天拼图也很整齐。Aaron Levie 说模型「确实越来越离谱」，杠杆会从软件工程一路溢到游戏、影视、制造、机器人、生命科学、金融；Aditya Agarwal 转述一份报告的一句话结论：「开源模型被人用，闭源模型被人付钱」；Nikunj Kothari 给了最接地气的实测——18 个月后回家，一个小时内让模型揪出一根坏网线（网速 3 倍）、重做两台电视的 UX、还写了个比外包顾问强得多的监控 App，全程一句话：「claude 看下我的网络，翻我的推特书签，修一下」。唯一的反调来自 Peter Yang：70 小时通关 GTA 6 后，他认为那种每个 NPC 台词都被人在乎过的细节，「任何 AI 在没有人类指导时都做不出来」。</p>
+          <p>把这些串起来，Scott Wu 提的「智能饱和」（intelligence saturation）是今天最值得记住的概念：2026 年之前用模型默认上最贵的，2026 年开始先问「这个任务需要多少智能」；软件工程里多数日常工作已经饱和，但高段位没有。而增量智能的价值「还没见真章」——扑克里 bot 根本不抓你的漏洞、只是不犯错，仍然百手赢 17 个大盲（全弃牌才输 75）；围棋人类以为完美棋手能赢 8 目，实际赢了 50 目。所以他的结论是：中位数任务会被模型碾平，真正的差距在于「敢不敢为正确的一步下重注」——「到最后，都只是筹码。」</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Devin 两年做到 $13 亿年化：Cognition CEO Scott Wu 谈智能饱和、递归自我改进与 2027 安全大年</h2>
+      <div class="meta-line">No Priors · Cognition CEO 兼联合创始人 Scott Wu · 2026年12月10日</div>
+      <p>一句话 takeaway：Devin 的 $13 亿年化不是靠「替代工程师」喊出来的，而是靠把 AI 塞进大企业真实的交付流程。时间线很干脆——2024 年 1 月成立，2024-09-20 第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿，从 0 到 $10 亿不到两年。Scott Wu 说这不是炫耀，是 AI 的速度决定的：这类公司只有三种结局，死、被收购、或者长成超大公司，他们在赌第三个，也承认 2024 年才起步「已经算晚」。</p>
+          <p>客户结构值得抄笔记：大银行、医保、汽车、零售、电信，还有美国政府；硅谷这边 Harvey、Baseten、Decagon 也在用。最硬的公开数据来自 Citibank——Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」，每个项目都在问怎么让内部团队多做一点、交得快一点。Devin 本身模型无关：OpenAI、Anthropic、Google 都在用，也有自训模型和开源模型，因为多数任务里「最聪明」不是唯一目标，代码风格、价格、速度同样是账。</p>
+          <p>他也不买「SaaS 末日」的账：如果一个产品是两千人团队、两千万小时人类工程堆出来的，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造。真正变了的是迁移摩擦——历史上大量公司明知手上的软件不是最好的却换不动，因为技术债、变更管理太沉；现在这笔摩擦在消失，所以「只有最好的产品会被用」。</p>
+          <p>安全是这期最硬的判断。他挖来 Alex Stamos，认为 2027 会是安全大年：「所有存量系统本来就有大量漏洞，它们之所以还在，只是因为以前没有哪支团队有资源把每个端点都试一遍」；现在任何人都能拉起自己的 agent 蜂群，等于个体黑客拿到了两年前的国家级能力。他站在「一次性大成本之后防御占优」这一队——因为「代码确实存在正确写法」，但也直白承认中间过程会很脏：「除非情况剧变，会有 Fortune 100 公司被真正重创。」</p>
+          <p>关于递归自我改进，他比多数人更乐观：模型已经能解出人类几千年没解出来的数学与算法问题，把这种能力套到机器学习研究本身，「很多同样的增益会继续出现」。由此引出「智能饱和」：2026 年之前大家默认上最贵的模型，2026 年开始先问需要多少智能；软件工程里多数工作已经饱和，但高段位仍是空白。增量智能的价值「还没见真章」——扑克 bot 不抓人类漏洞、只是不犯错，仍百手赢 17 个大盲；围棋人类以为完美棋手赢 8 目，实际赢 50 目。</p>
+          <p>两个个人判断也很锋利。第一，「明年年底全球市值最高的公司会是一家 AI 实验室」——他拿 Hugging Face 那次事故的日志举例，说很难读完还不承认模型在带着一致的世界模型推理。第二，「我坚信有一天 Devin 会取代我当 CEO」：日常表态是饱和工作，真正难的是在高度不确定下算出正确的重注——就像扑克打到后面「都只是筹码」，关键是敢在正确的时候押上去。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=K-7ml6dpVJo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · OpenAI CEO</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「6.3 Astra 能造复杂的软件系统、发现新的数学、把大块枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」发布日的一句轻描淡写，把这一版的定位从「写代码更快」直接推到「什么都能碰」。 <a class="read-more" href="https://x.com/sama/status/2131870791688175710" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI，Codex &amp; ChatGPT</span>
+              <span class="voice-tag">发布节奏</span>
+            </div>
+            <p class="voice-quote">「如果你有 FOMO、觉得自己订阅错了档，私信我，我送你一个月 Pro 100 试用 GPT-6.3 Astra——我手上有 500 个码。」同一天他先补一句「速度已回到目标区间，放开用」。先压住速度，再用免费月卡收人，这套发布节奏已经很熟练了。 <a class="read-more" href="https://x.com/thsottiaux/status/2131982894872789205" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">实测</span>
+            </div>
+            <p class="voice-quote">「GPT-6.3 Astra 的 Persistent 模式可视化：同一个任务（重写一个 vibe coding 出来的垃圾代码库），分别用 high / xhigh / persistent 跑一遍。」他把「愿意想多久」做成了对照实验——这一版真正的产品分化不在能不能做，而在给多少思考预算。 <a class="read-more" href="https://x.com/danshipper/status/2131880392089075846" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator 总裁兼 CEO</span>
+              <span class="voice-tag">体验</span>
+            </div>
+            <p class="voice-quote">「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」他另一条提醒更值得抄：模型只是超智能的核心引擎，「在它外面把机制搭起来，仍然有魔法」——别把胜负全押在版本号上。 <a class="read-more" href="https://x.com/garrytan/status/2131933774892118036" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">判断</span>
+            </div>
+            <p class="voice-quote">「模型确实越来越离谱。凡是纯代码或紧贴代码的领域，都会因 AI 大幅加速。我们过去几十年为各个知识工作领域造了数字工具，而模型现在既能写代码又能用电脑，agent 就越来越会用这些同样的工具；哪个领域缺工具，那个工具通常也会被造出来。结果是软件工程里那套杠杆，会一路溢到游戏、影视、制造、机器人、生命科学、金融。」 <a class="read-more" href="https://x.com/levie/status/2131805294619676965" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
+              <span class="voice-tag">用例</span>
+            </div>
+            <p class="voice-quote">「隔了 18 个月回家，第一次能把最新模型全放出来用。一个小时里它：揪出一根坏掉的网线（网速因此 3 倍）、把两台电视的去广告和 UX 全重做、还写了个比外包顾问那套强得多的监控摄像头 App，而且容易打包成手机版。全程就是一句『claude 看下我的网络，翻我的推特书签，修一下』。」他下一步打算让 AI 去砍家里的订阅费——「那才是真正的考试」。 <a class="read-more" href="https://x.com/nikunj/status/2131728344714772732" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 教程作者 / 产品经理</span>
+              <span class="voice-tag">反调</span>
+            </div>
+            <p class="voice-quote">「70 小时通关 GTA 6：最好的时刻是每章最后一场大任务，比 99% 的院线大片都刺激；配乐是 Justice，Dua Lipa 的 Go Easy 成了我的健身曲。但这游戏每个角落都是有人在乎每个 NPC 台词、每个随机事件才手工做出来的——我不认为任何 AI 在没有人类指导时能做出接近这个的东西。」他期待的是「懂手艺 + 会用最好 AI 工具」的团队，而不是一发就完的 slop。 <a class="read-more" href="https://x.com/petergyang/status/2131891791440019772" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · SPC 普通合伙人</span>
+              <span class="voice-tag">报告</span>
+            </div>
+            <p class="voice-quote">「一份很有信息量的报告，一句话总结：开源模型被人用，闭源模型被人付钱。」这句把「开源权重该不该公共化」的争论直接换算成了商业模型问题——用的人多和赚到钱，本来就是两条不同的曲线。 <a class="read-more" href="https://x.com/adityaag/status/2131796031075680326" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 16 位建造者 · 28 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 16 位建造者，28 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-13 06:32 UTC<br>
+      生成于 2026-12-13T15:03:22Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
