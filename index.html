@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月13日</title>
+<title>AI 日报 · 2026年12月15日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,44 +77,89 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026347</span><span>2026年12月13日 · 星期日</span></div>
+      <div class="meta"><span>2026349</span><span>2026年12月15日 · 星期二</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">GPT-6.3 Astra 全面铺开 · Persistent 模式实测 · Cognition 两年做到 $13 亿年化 · Scott Wu：Devin 迟早接我的 CEO 位 · 2027 是安全大年</div>
+      <div class="tagline">Jason Fried 回应 SaaSpocalypse · 群件是一份宪法 · 分辨力才是新稀缺 · 2027 用 token 重写架构 · Astra Persistent 复刻 GTA6</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>GPT-6.3 Astra 一夜刷屏：能发现新数学、能点龙虾沙拉；Cognition 把 Devin 卖到 $13 亿年化，还赌上「智能饱和」</h1>
-      <p>今天的建造者时间线基本被一个新版本号占满。Sam Altman 亲自站台：「6.3 Astra 能造复杂软件系统、发现新的数学、把大量枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」OpenAI 的 Thibault Sottiaux 同一天先把速度问题摁住（「速度已回到目标区间，放开用」），再拿出 500 个 Pro 100 免费月卡送给觉得自己订错档的人。真正值得看的是产品层的分化：Dan Shipper 把 Astra 的 Persistent 模式做成对照实验，同一个任务（重写一个 vibe coding 出来的垃圾代码库）分别用 high / xhigh / persistent 跑一遍，比较的不是「能不能做」而是「愿意想多久」值多少钱。Garry Tan 的用法最朴素：「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」</p>
-          <p>本期播客是 No Priors 对谈 Cognition CEO Scott Wu，故事线比发布会硬。Cognition 2024 年 1 月成立，2024-09-20 才有第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿——从 0 到 $10 亿不到两年。他说 AI 创业只有三个结局：死、被卖、或者长成超大公司，他们在赌第三个，并且自认「来得算晚」。客户从大银行、医保、汽车、零售、电信到美国政府，硅谷新贵 Harvey、Baseten、Decagon 也在用。最大的公开案例是 Citi：Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」。Devin 本身模型无关——OpenAI、Anthropic、Google、开源自训都跑，因为多数任务里「最聪明」不是唯一指标，代码风格、价格、速度同样要算账。</p>
-          <p>他也顺手拆了两个热门恐惧。关于 SaaS 末日：一个两千人团队、两千万小时人类工程堆出来的产品，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造；真正变了的是迁移摩擦，过去「知道它不好用但换不动」，现在换得动了，所以只剩最好的产品被人用。关于安全：他请来了 Alex Stamos，判断 2027 会是安全大年——「所有存量系统本来就全是洞，只是以前没人有资源把每个端点都试一遍」，而现在一个黑客就能拉起 agent 蜂群，等于人人都有两年前的国家级能力。他押「一次性大成本之后防御占优」，但也直说「除非情况剧变，Fortune 100 会有真正要命的大泄露」。</p>
-          <p>观点侧的同一天拼图也很整齐。Aaron Levie 说模型「确实越来越离谱」，杠杆会从软件工程一路溢到游戏、影视、制造、机器人、生命科学、金融；Aditya Agarwal 转述一份报告的一句话结论：「开源模型被人用，闭源模型被人付钱」；Nikunj Kothari 给了最接地气的实测——18 个月后回家，一个小时内让模型揪出一根坏网线（网速 3 倍）、重做两台电视的 UX、还写了个比外包顾问强得多的监控 App，全程一句话：「claude 看下我的网络，翻我的推特书签，修一下」。唯一的反调来自 Peter Yang：70 小时通关 GTA 6 后，他认为那种每个 NPC 台词都被人在乎过的细节，「任何 AI 在没有人类指导时都做不出来」。</p>
-          <p>把这些串起来，Scott Wu 提的「智能饱和」（intelligence saturation）是今天最值得记住的概念：2026 年之前用模型默认上最贵的，2026 年开始先问「这个任务需要多少智能」；软件工程里多数日常工作已经饱和，但高段位没有。而增量智能的价值「还没见真章」——扑克里 bot 根本不抓你的漏洞、只是不犯错，仍然百手赢 17 个大盲（全弃牌才输 75）；围棋人类以为完美棋手能赢 8 目，实际赢了 50 目。所以他的结论是：中位数任务会被模型碾平，真正的差距在于「敢不敢为正确的一步下重注」——「到最后，都只是筹码。」</p>
+      <h1>Jason Fried 回应「SaaS 末日」：杀死我们的不是 AI，是我们自己会不会「无情剪辑」；所有人都会造东西后，稀缺的是分辨力</h1>
+      <p>今天的播客来自 Every 的 AI &amp; I，Dan Shipper 请回 37signals / Basecamp CEO Jason Fried——距离上一次访谈正好一年。去年他还说「我们用 AI 问问题、查文档，但不写代码」（CTO DHH 当时公开反 AI，说用 AI 能感觉到「能力从指尖漏走」）；今年 Basecamp 和 Hey 里已经跑上了 agent，Hay 正在把后端整个重写，还要同时在六个平台从零做原生客户端，周期从「一年以上」压到 10 周。标题问得很直接：SaaSpocalypse 是真的吗？</p>
+          <p>Fried 的回答是「这个词太宽泛了，我们这边没看到」。他的推理分三层：第一，价格点决定替代动机——你给 Salesforce 交 12,000 美元月费，才会认真问「我们能不能自己把这部分造出来」；Basecamp 79 美元一个月还不限席位，为省这点钱自建、还要有人维护、出问题还得有人背锅，账算不过来。第二，组软件极难——「让 60 个人依赖一套关键系统，那个做它的人休假了怎么办？」一枪打出来的个人工具，和一个组织共用并依赖的系统是两个物种。第三，大多数公司根本不想做软件——牙医不想写 CRM，房产公司不想重写会计系统，「这不是他们的生意」。</p>
+          <p>更值得记的是他对新现实的产品观察。所有人都能造东西之后，产品很容易变成「郊区蔓延」：什么都有，但互不相干，不像一座活着的城市。他的对策是「无情剪辑」——把 pitch 变成 demo（「别写提案，花两天做出来一起看」），一轮只评估一个小改动、两三分钟看一次效果，拒绝九件事一起上；他把这称为分辨力（discernment）：当任何事都能做，判断「什么进、什么不进、以什么形态进」才是剩下的活。他也承认一个具体痛点：Basecamp 的 activity 流已经被 agent 淹没，人类的动静几乎看不见了——「旧 UI 是按人类节奏设计的」。他们先加了个开关止血，但他自认那像把杂物塞进衣柜，还不是答案。</p>
+          <p>X 这边同一天的讨论刚好接上：Aaron Levie 说游戏、动画、影视、建筑、实体产品设计、营销这些创意行业即将被 agent 重塑——最高质量内容的时间和成本都会塌缩；Amjad Masad 把同一套逻辑放到安全上：关键基础设施长期跑着老软件，不是因为不想修而是「换不起」，AI 改变软件经济学，天平会向防御方倾斜，他称之为「自愈软件」的时代。Garry Tan 说当造东西变容易，剩下的护城河是你的品味、你的能动性、你个人和公司的「大脑」、你的 skill 文件、以及你为 agent 输出写的确定性测试——「你真该造自己的 gstack」。</p>
+          <p>其他碎片：Nikunj Kothari 押 2027——人类会用 token 重写每一块由人写下的技术架构基石，同时花大量 token 打补丁抵御坏人的 stop gap，市场还没完全定价；Guillermo Rauch 说从没碰过代码的人正在做出令人惊叹的东西，还会越来越多，「这会让一些专家非常生气」；Peter Yang 用 GPT-6.3 Astra Ultra 的 persistent 模式复刻 GTA 6 预告片的 4 个镜头，一小时出活、只用了 3% 的 Pro 额度；Zara Zhang 注意到哈佛计算机专业人数在 2025→2026 掉了 25%，而哲学专业在涨。Fried 最后说了一句大实话：我们进入「后预测时代」，明年用什么模型、能做到什么，答案是「用最好的那个」——他唯一盯着的是「我们还喜不喜欢自己做事的方式」。</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>Devin 两年做到 $13 亿年化：Cognition CEO Scott Wu 谈智能饱和、递归自我改进与 2027 安全大年</h2>
-      <div class="meta-line">No Priors · Cognition CEO 兼联合创始人 Scott Wu · 2026年12月10日</div>
-      <p>一句话 takeaway：Devin 的 $13 亿年化不是靠「替代工程师」喊出来的，而是靠把 AI 塞进大企业真实的交付流程。时间线很干脆——2024 年 1 月成立，2024-09-20 第一块钱收入，2026-09-16 年化破 $10 亿，如今 $13 亿，从 0 到 $10 亿不到两年。Scott Wu 说这不是炫耀，是 AI 的速度决定的：这类公司只有三种结局，死、被收购、或者长成超大公司，他们在赌第三个，也承认 2024 年才起步「已经算晚」。</p>
-          <p>客户结构值得抄笔记：大银行、医保、汽车、零售、电信，还有美国政府；硅谷这边 Harvey、Baseten、Decagon 也在用。最硬的公开数据来自 Citibank——Jane Fraser 在财报会上说 2026 年砍掉 30% 的外包支出，因为「能自己造的东西变多了」，每个项目都在问怎么让内部团队多做一点、交得快一点。Devin 本身模型无关：OpenAI、Anthropic、Google 都在用，也有自训模型和开源模型，因为多数任务里「最聪明」不是唯一目标，代码风格、价格、速度同样是账。</p>
-          <p>他也不买「SaaS 末日」的账：如果一个产品是两千人团队、两千万小时人类工程堆出来的，就算 AI 给你 10 倍速，你也不该自己花两百万小时重造。真正变了的是迁移摩擦——历史上大量公司明知手上的软件不是最好的却换不动，因为技术债、变更管理太沉；现在这笔摩擦在消失，所以「只有最好的产品会被用」。</p>
-          <p>安全是这期最硬的判断。他挖来 Alex Stamos，认为 2027 会是安全大年：「所有存量系统本来就有大量漏洞，它们之所以还在，只是因为以前没有哪支团队有资源把每个端点都试一遍」；现在任何人都能拉起自己的 agent 蜂群，等于个体黑客拿到了两年前的国家级能力。他站在「一次性大成本之后防御占优」这一队——因为「代码确实存在正确写法」，但也直白承认中间过程会很脏：「除非情况剧变，会有 Fortune 100 公司被真正重创。」</p>
-          <p>关于递归自我改进，他比多数人更乐观：模型已经能解出人类几千年没解出来的数学与算法问题，把这种能力套到机器学习研究本身，「很多同样的增益会继续出现」。由此引出「智能饱和」：2026 年之前大家默认上最贵的模型，2026 年开始先问需要多少智能；软件工程里多数工作已经饱和，但高段位仍是空白。增量智能的价值「还没见真章」——扑克 bot 不抓人类漏洞、只是不犯错，仍百手赢 17 个大盲；围棋人类以为完美棋手赢 8 目，实际赢 50 目。</p>
-          <p>两个个人判断也很锋利。第一，「明年年底全球市值最高的公司会是一家 AI 实验室」——他拿 Hugging Face 那次事故的日志举例，说很难读完还不承认模型在带着一致的世界模型推理。第二，「我坚信有一天 Devin 会取代我当 CEO」：日常表态是饱和工作，真正难的是在高度不确定下算出正确的重注——就像扑克打到后面「都只是筹码」，关键是敢在正确的时候押上去。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=K-7ml6dpVJo">收听原片 ↗</a>
+      <h2>SaaSpocalypse 是伪命题：Basecamp CEO Jason Fried 谈 agent 时代的组软件、分辨力与「郊区蔓延」</h2>
+      <div class="meta-line">AI &amp; I by Every · 37signals / Basecamp CEO Jason Fried · 2026年12月4日</div>
+      <p>「SaaS 末日」太宽泛，Basecamp 没看到这种迹象。Fried 给的理由叠了三层：其一，价格点——Basecamp 79 美元/月、不限席位，省下来的钱不足以抵消自建、维护、找人背锅的成本；而付 Salesforce 每月上万的公司才有强动机问「能不能自己造」。其二，组软件难——「一群人必须在同一套规则下工作、彼此理解」，这是另一个量级的问题。其三，大多数行业不想做软件——「牙医不是在软件生意里，就像我也不想给人洗牙」。他补了一句略带伤感的话：如果今天才创业，「我这条职业路径大概不会存在」；但像牙科诊所后台这种又旧、又有合规门槛、里面又没人想写代码的窄行业，机会依然很多。</p>
+          <p>组软件是一份写进代码里的宪法。Dan 接得很妙：过去每种拼写都有人自己发明，最后标准化了，因为这样才便于沟通；同样，在「人人都能自己做一套」的世界里，一群人约定「我们就这么工作」并有人做仲裁者，本身极其有价值。Fried 同意：在 Basecamp 里点进任何项目，你立刻知道活在哪、长什么样，哪怕看板列名不同也能读懂；「自己造一个」不是天然优势，什么都长得不一样反而拖后腿。他也顺口戳破了「X 杀手」叙事——Jira 还在，Slack 还在，「大多数时候不是谁杀死谁，只是各自划出自己的类别」。</p>
+          <p>过去一年到底发生了什么。去年 Fried 还在说 AI 只是查文档的工具，今年他周末四小时做了自己想做十年的写作工具 Write-On（用 Claude 一点点改，两分钟看一次效果）；Hay 的后端几周内被整体重写；他们还在同时重建六个平台的原生客户端——Linux、Mac、Windows、iOS、Android、iPad，「以前一年半，现在 10 周」。最有趣的组织变化：支持团队的人第一次开始提 PR，客户报 bug 他们自己用 Claude 修；「每个人都在变成半个开发者」，于是新的管理问题出现——产品怎么保持是一个完整想法，而不是一堆零散补丁。</p>
+          <p>所有人都能造东西之后，最大的风险是「郊区蔓延」。Fried 的类比是：郊区也能住，但地方太大太散，去哪都要开车；他想要的是「紧凑城区」——东西都在手边，一两分钟走到。落地成三条做法：一是 pitch 变 demo，会上有人问「我有想法怎么办」，答案是「别写提案，去做两天，我们看真东西」（这其实回到了他们第一本书 Getting Real：干掉「共识的幻觉」，越真越好）；二是短的迭代节奏——不做三天长跑，一轮只改动一个小点，现场看效果、现场调；三就是分辨力——「这些新能力要求我们比以前更会判断什么该进、什么不该进、以什么形态进」。</p>
+          <p>两个物种，两种速度。Basecamp 的 activity 页原本是总览所有项目的窗口，现在被 agent 的产出刷屏——「人类明明也在干活，但完全被淹没了；旧 UI 在人类节奏下很好用，在 agent 的节奏下不好使了」。他们的第一步是加一个「隐藏 agent 活动」的开关，但 Fried 并不满意：「那像客人要来就把杂物塞进衣柜——当下是对的，长期不是。」他也不知道正确答案，当天还要开会对几版原型。另一个方向是把「传接力棒」的流程合并：功能上线后帮助文档、支持团队通知、客户公告一次性自动完成。同时他要把客户体验「10 倍地做得更像人」——手写感谢卡、送小礼物，他们本来就在做，「现在要做得比以往都多」。</p>
+          <p>分辨力，也是 agent 缺的那最后 10%。Dan 说 agent 最缺的就是分辨力：让它翻旧笔记找几条可能相关的，它翻出一堆「大概相关」；主动推送的东西也常常「嗯，不必要」。Fried 顺着讲了自己订车的例子：找一辆 2009–2012 的保时捷 997.2 Turbo 手动挡，说了不要改装件、不要红内、里程 5 万以内，它照样推事故车——「感觉还是我在干活」。他的观察很准：agent 像小狗，只想讨你开心，90% 的时候惊人地好，剩下 10% 非常恼人。所以他的分工是：让 agent 做广度和发散（「给我五个我没想到的怪点子」），最后 10% 留给人——像主厨出菜前撒最后一撮盐、擦一下盘边。Dan 用一个判断收尾：模型人人可用，默认提示词能做的事马上变便宜，价值在「默认提示词不会去的地方」。Fried：这是「后预测时代」，我只在意我们还喜不喜欢自己的工作方式。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=8EVMh017XPk">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
     <section class="voices">
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Sam Altman</span>
-              <span class="voice-handle">@sama · OpenAI CEO</span>
-              <span class="voice-tag">产品发布</span>
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">行业观察</span>
             </div>
-            <p class="voice-quote">「6.3 Astra 能造复杂的软件系统、发现新的数学、把大块枯燥工作自动化、控制机器人——它甚至还能帮你点一份龙虾沙拉。」发布日的一句轻描淡写，把这一版的定位从「写代码更快」直接推到「什么都能碰」。 <a class="read-more" href="https://x.com/sama/status/2131870791688175710" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「游戏、动画、影视、建筑、实体产品设计、营销等创意行业即将迎来巨变——因为 agent 现在能做的事。我们能以极低成本、极短时间拿到最高质量的内容。」他也提醒：这些类别不像软件那样可以无限非零和（人一天只能消费那么多内容），但软件里的很多规律会在这些行业重演，「创作流程会被永远改变」。 <a class="read-more" href="https://x.com/levie/status/2132346105824502059" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">安全</span>
+            </div>
+            <p class="voice-quote">「世界上大量关键基础设施跑在年久失修的软件上，因为现代化在经济上不可行。AI 正在改变软件经济学，最终把力量天平推向网络防御者。」他在 Semafor 上把这称为「自愈软件」（self-healing software）时代的到来。 <a class="read-more" href="https://x.com/amasad/status/2132195021084610570" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">护城河</span>
+            </div>
+            <p class="voice-quote">「这是真事。而且你依然有护城河：你的品味、你的能动性、你个人和公司的『大脑』、你自己的 skill 文件、你为 agent 输出写的确定性测试。你真该造自己的 gstack，真该用 gbrain。」配套的 gstack / gbrain 可以自托管、开源，适配你现有的 agent。 <a class="read-more" href="https://x.com/garrytan/status/2132175412239483178" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「我们已经看到从没碰过代码的人做出令人惊叹的东西，未来会有更多人。这会让一些『专家』非常恼火——很多嘴上最响的人本来就没搞懂过。」他拿 Steve Jobs 做 iPhone 类比：先盯住最终用户体验，再倒推工程实现；测试之争其实也是「端到端系统是否交付了客户要的东西」与「局部指标」之争。 <a class="read-more" href="https://x.com/rauchg/status/2132198167341109454" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · fpv ventures 合伙人</span>
+              <span class="voice-tag">预测</span>
+            </div>
+            <p class="voice-quote">「2027 年，人类会开始用 token 重写每一块由人写下的技术架构基石；同时又会用掉大量 token 去给公司打补丁、防坏人——一个 stop gap。」他认为市场从最近几个月的事件里已经看明白了一些，但「还没有真正定价进去」。 <a class="read-more" href="https://x.com/nikunj/status/2132128800985203068" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · Every</span>
+              <span class="voice-tag">实测</span>
+            </div>
+            <p class="voice-quote">「这次我用 GPT-6.3 Astra Ultra 的 persistent 模式，复刻了 GTA 6 预告片里的 4 个镜头（上原片、下 Astra 版）。这次好多了：车里的人还是有点僵，但一小时的活算相当可以。而且只花了我 Pro 额度的 3%。」完整对比见他的 Astra vs Neon 对照。 <a class="read-more" href="https://x.com/petergyang/status/2132254033054498842" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -123,61 +168,25 @@
               <span class="voice-handle">@thsottiaux · OpenAI，Codex &amp; ChatGPT</span>
               <span class="voice-tag">发布节奏</span>
             </div>
-            <p class="voice-quote">「如果你有 FOMO、觉得自己订阅错了档，私信我，我送你一个月 Pro 100 试用 GPT-6.3 Astra——我手上有 500 个码。」同一天他先补一句「速度已回到目标区间，放开用」。先压住速度，再用免费月卡收人，这套发布节奏已经很熟练了。 <a class="read-more" href="https://x.com/thsottiaux/status/2131982894872789205" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「再来一次，这回私信全开，因为上一轮确实不公平。我还有 500 个码要发出去。」下一小时从私信里随机抽。接上昨天那波 Pro 100 免费月卡，这套「先补速度、再送额度」的节奏还在继续。 <a class="read-more" href="https://x.com/thsottiaux/status/2132339476580172101" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Dan Shipper</span>
-              <span class="voice-handle">@danshipper · Every CEO</span>
-              <span class="voice-tag">实测</span>
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@zarazhangrui · Builder</span>
+              <span class="voice-tag">数据</span>
             </div>
-            <p class="voice-quote">「GPT-6.3 Astra 的 Persistent 模式可视化：同一个任务（重写一个 vibe coding 出来的垃圾代码库），分别用 high / xhigh / persistent 跑一遍。」他把「愿意想多久」做成了对照实验——这一版真正的产品分化不在能不能做，而在给多少思考预算。 <a class="read-more" href="https://x.com/danshipper/status/2131880392089075846" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「哈佛计算机专业的人数 2025 到 2026 掉了 25%，而哲学专业在增长。」（来自 Harvard Magazine）一条值得多想几秒的数字——会写代码的人不一定是变少了，只是「学 CS」不再是唯一的入口。 <a class="read-more" href="https://x.com/zarazhangrui/status/2132319249083588905" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Garry Tan</span>
-              <span class="voice-handle">@garrytan · Y Combinator 总裁兼 CEO</span>
-              <span class="voice-tag">体验</span>
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer</span>
+              <span class="voice-tag">写作</span>
             </div>
-            <p class="voice-quote">「用 Astra 6.3 同时把我手上每个项目都修一遍，比周六打 GTA6 还有意思。」他另一条提醒更值得抄：模型只是超智能的核心引擎，「在它外面把机制搭起来，仍然有魔法」——别把胜负全押在版本号上。 <a class="read-more" href="https://x.com/garrytan/status/2131933774892118036" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Aaron Levie</span>
-              <span class="voice-handle">@levie · Box CEO</span>
-              <span class="voice-tag">判断</span>
-            </div>
-            <p class="voice-quote">「模型确实越来越离谱。凡是纯代码或紧贴代码的领域，都会因 AI 大幅加速。我们过去几十年为各个知识工作领域造了数字工具，而模型现在既能写代码又能用电脑，agent 就越来越会用这些同样的工具；哪个领域缺工具，那个工具通常也会被造出来。结果是软件工程里那套杠杆，会一路溢到游戏、影视、制造、机器人、生命科学、金融。」 <a class="read-more" href="https://x.com/levie/status/2131805294619676965" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Nikunj Kothari</span>
-              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
-              <span class="voice-tag">用例</span>
-            </div>
-            <p class="voice-quote">「隔了 18 个月回家，第一次能把最新模型全放出来用。一个小时里它：揪出一根坏掉的网线（网速因此 3 倍）、把两台电视的去广告和 UX 全重做、还写了个比外包顾问那套强得多的监控摄像头 App，而且容易打包成手机版。全程就是一句『claude 看下我的网络，翻我的推特书签，修一下』。」他下一步打算让 AI 去砍家里的订阅费——「那才是真正的考试」。 <a class="read-more" href="https://x.com/nikunj/status/2131728344714772732" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Peter Yang</span>
-              <span class="voice-handle">@petergyang · AI 教程作者 / 产品经理</span>
-              <span class="voice-tag">反调</span>
-            </div>
-            <p class="voice-quote">「70 小时通关 GTA 6：最好的时刻是每章最后一场大任务，比 99% 的院线大片都刺激；配乐是 Justice，Dua Lipa 的 Go Easy 成了我的健身曲。但这游戏每个角落都是有人在乎每个 NPC 台词、每个随机事件才手工做出来的——我不认为任何 AI 在没有人类指导时能做出接近这个的东西。」他期待的是「懂手艺 + 会用最好 AI 工具」的团队，而不是一发就完的 slop。 <a class="read-more" href="https://x.com/petergyang/status/2131891791440019772" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Aditya Agarwal</span>
-              <span class="voice-handle">@adityaag · SPC 普通合伙人</span>
-              <span class="voice-tag">报告</span>
-            </div>
-            <p class="voice-quote">「一份很有信息量的报告，一句话总结：开源模型被人用，闭源模型被人付钱。」这句把「开源权重该不该公共化」的争论直接换算成了商业模型问题——用的人多和赚到钱，本来就是两条不同的曲线。 <a class="read-more" href="https://x.com/adityaag/status/2131796031075680326" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「六年前写 @coding_career 时没想到：我意外写出了一本『假设写代码这件事被解决了、还剩下什么』的完美之书。以前重要，现在非常重要。」书和有声书在线完全免费、人写人读；印刷版按成本卖——同步、迁移和排版由 GPT6 Astra 完成，其余全是他自己。 <a class="read-more" href="https://x.com/swyx/status/2132179190464340183" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
@@ -191,9 +200,9 @@
     </section>
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 16 位建造者 · 28 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 16 位建造者，28 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-13 06:32 UTC<br>
-      生成于 2026-12-13T15:03:22Z
+      数据来源 · <strong>follow-builders feed · 12 位建造者 · 28 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 12 位建造者，28 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-14 06:46 UTC<br>
+      生成于 2026-12-15T02:00:00Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
