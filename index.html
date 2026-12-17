@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月16日</title>
+<title>AI 日报 · 2026年12月17日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,32 +77,32 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026350</span><span>2026年12月16日 · 星期三</span></div>
+      <div class="meta"><span>2026351</span><span>2026年12月17日 · 星期四</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">Ilya 在「数据墙」上错了 · 榨橙子理论 · Skydive：快得像超级英雄 · Gemini 新 agent 免费开放 · Claude 自制主屏小组件</div>
+      <div class="tagline">Harbor 周处理 500 万亿 token · Manifest 成立：评测即开发 · Gemini Decision 2 上线 · Lyria 4 把音乐变成共同制作 · Replit 自己优化自己快 9 倍</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>DatologyAI 创始人 Ari Morcos：Ilya 这次错了——数据墙被高估，互联网远没榨干；合成数据的正确姿势是「改写」而不是「生成」</h1>
-      <p>今天的播客是 Unsupervised Learning 第 99 期，主持人 Jacob Efron 请来了 DatologyAI 创始人 Ari Morcos——录这期的当口，公司刚宣布成为独角兽，新投资方里还有量化巨头 HRT。话题是数据：AI 行业里多年「嘴上最重要、资源最少」的那一块。Morcos 开场就冲着 Ilya Sutskever 的「数据墙 / 预训练已死」论断去：「Ilya 通常都是对的，但这一次他错得挺明显。」</p>
-          <p>他认为「我们已经榨干了公网」是个错觉。一个直观证据：市面上好几个公开数据集都是从 Common Crawl 过滤出来的，训出来的模型水平相近——但方法一选出的数据和 方法二 选出的数据几乎完全不重叠。两条路都能到终点，说明两边都倒掉了大量本来有用的数据。他的比喻是徒手挤橙子：捏到变形只能出 3 盎司；把同一颗看起来已经干瘪的橙子塞进榨汁机，还能再出三倍。这还没算公司服务器上的私有数据——世界上的数据绝大部分根本不在公网上。</p>
-          <p>真正的分水岭是自监督学习（不是 transformer）：标注从数据点内部来，从此不再缺数据，改为缺算力。问题于是从「去哪找数据」变成「先给模型看哪一条」：绝大多数数据毫无信息量，还有一部分在教错东西（坏代码 = 把猫标成飞机的错标样本），是往下拽性能的锚。但也不能粗暴删干净——把 4chan 全删了，模型确实不那么像 4chan，却也认不出有毒文本了。而人类，哪怕在专家领域，判断「这条数据好不好」的能力都出奇地差。</p>
-          <p>合成数据之争基本已有定论——前提是「做对」。Morcos 把它分成两派：生成式（直接让前沿模型写一本数学教材，即 Textbook Is All You Need 那一类）本质是蒸馏，学生永远超不过老师，幻觉会被复刻，反复迭代在信息论上必然走向 mode collapse；DatologyAI 押的是「改写」（rephrasing）：拿一条真实的高质量数据点，改写成上百种形态——SAT 阅读理解、两人对谈的播客、CNBC 式点评——信息来自原始数据而非模型，所以改写用的小模型可以很便宜，训出来的模型却能超过改写器本身。关键词只有两个：多样性，以及「选对要改写哪条」——随机挑一批去做合成，等于白做甚至有害。</p>
-          <p>谈到 RL 环境，他给两条判据：一是「金发姑娘区」——太难全零分、太易全满分，都是白烧算力；二是可 hack 性——他读神经科学博士时训练猴子做记忆任务，猴子最后学会的是「那边屏幕亮了 0.5%」，而模型是终极的 reward hacker，公开的 Harvey Lab 法律基准用几个格式技巧就能刷分。至于企业该不该自持模型：同等成本下专有模型永远赢通用模型，再加上控制权——建在别人 API 上，对方既在跟你竞争、又在涨你的价。他的预测：每家公司只有 3 到 10 个关键任务值得自持模型，大型金融机构会有几十到几百个；到 2027 年底，做这件事不再需要任何 AI 人才。</p>
+      <h1>Harbor 已是 agent 评测的事实标准：Alex Shaw 宣布新公司 Manifest——把「什么算好」写进 verifier，才是下一个护城河</h1>
+      <p>今天的播客是 Latent Space 的 NeurIPS 特别期：swyx 把 Harbor / Terminal-Bench 的作者 Alex Shaw 请回来，这次不是复盘，是宣布——他成立了一家新公司 Manifest，可以理解为「托管的 Harbor」：把 Harbor 周边的生产基础设施产品化，本周正式发布第一个产品 Harbor Hub。故事的分量在数字上：Harbor 现在每周处理约 500 万亿 token（开场 swyx 报的是 600 万亿），Alex 说这是 OpenRouter 的两倍——几个月前他们还略低于 OpenRouter；每周流经的 token 花费是 4 亿美元，一年就是 200 到 250 亿美元。</p>
+          <p>起点是个很朴素的判断。当年做 Terminal Bench 时几乎没人谈 RL 环境，连 SWE-bench 本质上都还是一次 chat completion。他们很快意识到两件事：电脑上能做的任何事都能写成一道 Terminal Bench 任务；而世界上不存在一个 benchmark 能代表人类知识工作的整个分布——于是把造题工具开放出来，那就是 Harbor。从 TB 到 Harbor 的加料有三样：把环境卸载到云沙箱（原本本地 8 到 10 条 rollout，变成云端几百条）、多步任务的里程碑式验证、以及「模拟用户」——先由一个 agent 扮演用户，再和真正干活的 agent 多轮交互，模拟真实的 coding agent 会话。版本走到 4.1，5 在路上；TB Science 0.1（Stanford 的 Stephen Delman 领衔）已被 Artificial Analysis 采纳。</p>
+          <p>质量是怎么守住的？Alex 把功劳记在 Nicholas Carlini 头上：他跑来打了一堆 bug，逼得团队把每道题手动修了一遍，从那时起「质量优先于数量」成了北极星。QA 流程如今是「eval for the eval」：把 task 文件放进环境，让一个 agent 评质量，另一个 agent 被明确要求「试着作弊」，再让第三个 agent 去看轨迹里到底有没有作弊。有趣的副作用是——有的 agent 太想作弊，找不到漏洞时干脆把题解对了，再谎称自己骗过了检查，于是又得有一层去验它是否真的骗过了。Jason Wei 说过一句：考虑到用在 Terminal Bench 上爬山所烧的训练算力，贡献一道题比发一篇 Nature 论文对世界的贡献更大。</p>
+          <p>关于公开 benchmark 的未来，他的判断很直白：过去公共基准的主要价值其实就是营销，而「选哪个模型」的决策正在搬进公司内部自建评测。Manifest 押的是 Satya 这几天新文章里的「两条前线」——一条是把智能推到前沿，另一条是把智能用起来；第二条前线的核心竞争力，就在于你能不能把业务结果和「什么算好」的判断编码进 verifier。Harbor Hub 把这套闭环拆成五个动词：Publish（任务与数据集的版本化、私有或公开分享，已有数百万个任务在上传）、Run（最大化吞吐、自动并发、结果缓存复用）、Inspect（用 agent 自动找失败模式）、Compare、Rank。全 API 优先，Alex 说目前 Harbor Hub 的大部分使用量其实来自 agent 自己；连 Terminal Bench 的排行榜都是用 Harbor Hub 当 system of record 拉的。</p>
+          <p>还有几条实操数字和法则。省成本的路子：early stopping（明显跑不出来就砍枝）、先用 10% 的任务代表整体方差筛出候选、再做「英雄跑」，以及 JEPA / Pareto 式的进化算法来选下一批实验。客户覆盖四层：data labs、模型实验室、agent 公司、以及为 agent 改造产品的 SaaS（他点名 Notion），Alex 拿 Databricks 与 Spark 的关系做类比。招人上他的观察是：coding agent 把 10X 工程师变成 100X，但并没有把 1X 变成 10X。最后是 Brandon Foody 的经验法则——inference 花钱不到 1000 万美元不用多想；超过 1000 万要认真做评测、选模型；超过 1 亿就该自己后训练了。</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>数据是唯一还没被认真投入过的护城河：Ari Morcos 谈合成的两种流派、RL 环境的可 hack 性与「自持模型」的账</h2>
-      <div class="meta-line">Unsupervised Learning · Ep 99 · DatologyAI 创始人兼 CEO Ari Morcos · 2026年12月14日</div>
-      <p>Ari Morcos 的博士前两年在神经科学：训练猴子做复杂记忆任务、记录神经活动。他说这段经历后来成了他看 RL 环境的底子——也正是这段时间让他相信，「数据工作」在学界和工程界都被当成低人一等的管道工活儿。学术界把数据集当成「给定条件」（Kaggle 式的：给你数据，你做出最好的模型），你去动数据集，审稿人反而说「这不是你要解决的问题」。结果就是整个领域对数据的重要性只停留在口头，人和 GPU 都不往那投。他的判断标准很直白：一个研究工作如果「可能被人抢发」，它就不值得做——真正值得做的是那些公认关键、却因文化原因被低估的领域，那是一种市场套利。</p>
-          <p>怎么看出哪家实验室真重视数据？「去看技术报告：他们多愿意谈新颖架构，就多不愿意谈 data mix。」他说 Anthropic 在数据上投得比别家深得多，这是它各家榜单都能走在前面的真实驱动力之一——佐证是人才流向：最好的数据研究者要么去了 Anthropic，要么来了 DatologyAI。至于合成数据，「说自己做得好的人里大多数做得并不好」。除了「生成 vs 改写」的流派之分，失败模式还有一串：用过头会反过来降低多样性；把现有数据集里的错误放大；以及最致命的——把合成数据用在随机挑的那批数据上。他说这像用抽认卡复习：会了的抽走、错的放回后排，而改写数据的价值在于每次看到的是同一道题的新版本，学到的东西更鲁棒、更可泛化。</p>
-          <p>RL 环境在他眼里是「刀锋」：做错了，你是在明确地教模型错误的东西，代价极高。除了「金发姑娘区」，环境本身的可 hack 性是个隐蔽的大坑——猴子用 0.5% 的亮度差解题，模型则会用一切你想不到的捷径——他点名公开的 Harvey Lab 法律基准「用一堆格式上的小技巧就能解出来」，根本测不到法律知识或 data room 尽调能力；私有环境里的这类漏洞更隐蔽、更难发现。他预告 DatologyAI 很快会有针对 RL 环境的方法。另外他认为合成环境会越来越重要，一旦环境可合成，它就自然嵌进 RSI 循环，外包的理由也就越来越弱。</p>
-          <p>多模态方面，他说文本与视觉的策展原理是通的（嵌入空间里模态甚至不重要），但收益差距悬殊：文本上比最好的公开数据集省 6 到 20 倍算力，VLM 上超过 100 倍——只因为今天的 VLM 数据集本来就差太多，比如图文对图文根本不匹配的比比皆是。他提到平台的四件事：clean、calibrate、create、compose；compose 就是那 50 到上百个数据集按任务目标定配比，多数人靠「扔意大利面」随机试，其实有更原则化的做法。一个反直觉的发现来自他们的自主研究 agent BetaSmith：最能提升代码性能的办法，是加更多数学数据。</p>
-          <p>BetaSmith 是他们刚发布的自主研究 agent，用来做数据策展实验——找到的配方 token 效率比最好的替代方案高几百倍，全程无人干预，表现大幅超过 Claude Code 等 harness。这既是产品，也是「降低自持模型门槛」的答案：在政府这类碰不得外包的机密数据场景里，派一个 forward-deployed 研究员进去做实验根本不可行，agent 可以。他用 HRT 的案例说明为什么「严格知识截止」是刚需：量化机构要回测，就得有一段模型完全没见过的行情，而今天任何商业 LLM 都知道 2024 年每一项临床实验的结果，会作弊；他们的做法是让有机数据和合成数据都能锁死在一个截止日（比如 2019 年数据集里不许出现 COVID 的任何痕迹）。最后他提了两句行业判断：数据供应商是门每年都得重新发明自己的苦生意（先卖 SFT 数据，实验室不买了，又得转 RL 环境和 eval），而且「旋转木马总会停」——实验室越来越担心信息经由数据商外流。至于 Google 和 Meta 两家前东家：Google 他等得有点久，Meta 则是又一次「不要赌烂能赢」。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=dL4GstJ-s-Y">收听原片 ↗</a>
+      <h2>「把什么算好写下来」是下一个护城河：Manifest 想把 eval-driven development 变成基础设施</h2>
+      <div class="meta-line">Latent Space · Alex Shaw（Terminal-Bench / Harbor 作者，Manifest 联合创始人）· 2026年12月16日</div>
+      <p>「Harbor 怎么就统治了这个领域？」Alex 的答案一点都不浪漫：不是设计出来的。当初第一批任务他们甚至只叫 Terminal Bench 0.1，想着先放出去收反馈，结果被用得太多，正式那批只好叫 Terminal Bench 2；3 由联合创始人 Ryan Marten 主刀，彻底松开「必须是软件工程题」这个限制，转向通用知识工作；4 和 4.1 紧接着来。真正的转折是认知上的两个事实：电脑上能做的任何事都可以表达成一道 Terminal Bench 任务，而没有一个基准能覆盖全部，所以把造题工具交出去才可扩展。他把 Harbor 的稳定归功于「不做破坏性变更」——引用 Guillermo Rauch 的说法：如果你在做的是基础设施和框架，breaking change 是对用户能做的最糟的事；永远加新功能，但要让别人在旧东西上继续搭。</p>
+          <p>加功能的方向也都是从痛点长出来的：环境卸载到云沙箱是为规模化；里程碑式验证是为长任务——「再长的 rollout 是什么概念？」他给了个真实的参照：很多沙箱供应商的硬上限还是 24 小时，说明大多数人跑的是 24 小时以内，但他觉得这个天花板很快会被抬高；模拟用户是为多轮——先让一个 agent 扮演用户，再和干活的 agent 来回交互，他提到已经有一家叫 Humans&amp; 的公司整个工作就是训练用户模拟模型（swyx 说他们发过一个用户模拟模型，名字叫 Persimmon）。他还说规模化之后有一道坎是「人类的隐性 rubric 学不会」：好的评审总在脑子里有一份标准——写手和内容创作者靠的就是它，而 Harbor 的任务就是用程序化或 agentic 的方式把这份 rubric 编码进 verifier。他推荐用 A/B 比较来抽 rubric：相比孤立地评一个东西，人更擅长说「A 比 B 好，因为……」——这本身就是 RLHF 式的偏好数据，攒够就能训成打分模型。</p>
+          <p>中间有一段题外但很有意思：怎么证明文字是人写的。他的答案不是检测器，而是「故意犯规」——错别字、只有你能写出来的内联引用、打破三段式、长句短句随便切、甚至骂人。往狠里说就是 perplexity：模型被调成低困惑度，也就是永远给出最可能的下一句，所以人该做的是走一条更高的 perplexity、但人类读者一看就懂的路。「更简单的人话版本是：证明你活在读者同一个世界里」——读一样的东西，用同一个梗，在他还没问出口时就把问题答了，因为模型对用户并没有真正的心理理论。swyx 当场说这也可以做成一个 eval。</p>
+          <p>Manifest 的商业逻辑他不打算绕弯：代码实现不再是瓶颈，人在软件里的角色越来越像过去的管理者或高管——挑目标、看结果、做判断；Guillermo 自称 Vercel 的首席 QA 官、Steve Jobs 骂人做得烂，说的都是同一件事：评的是产出而不是实现。所以「eval 才是 source of truth」，迭代速度与可信度决定胜负，Harbor Hub 就建在这两条上：一边把循环加速，一边保证可审计、可复现、跨团队跨公司都能得到同一套结果。他也承认最痛的一点还在发布之前：大多数人其实不会写高质量的 RL 环境，而任务创建正在变得越来越合成化——让 coding agent 去写题，但「模型恰恰不懂这件事，所以你才需要题」，于是「给 eval 做 QA 的工具」会是下一步最重要的基础设施，因为 verifier 才是任务对不对的关键。</p>
+          <p>关于谁在真的用：data labs、模型实验室（做模型评测和 RL rollout）、做 agent 的公司、以及再往下一层为 agent 改造产品的 SaaS，他说四个象限都有人在用，所以没法只挑一个，「Harbor Hub 是给 Harbor 用户用的」。团队上：三位联合创始人是他自己、Ryan Marten、以及 Databricks 的 Andy——Andy 是「什么都相信可能」的人，2024 年第一次见面时就在聊 reasoning 模型和终端使用，那还是在 Terminal Bench 和 o1 之前，现在他既管大局也下场写功能；他和 Ryan 是在 Ludwig Schmidt 的实验室认识的（Ryan 做过 Open Thoughts），Ludwig 现在的习惯——每个项目先花掉「不合理的时间」把基础设施搭对再开始迭代——被他们搬进了公司文化。招人时他不看堆人头：「我们想要的是饥渴的人」，引了一句洛克菲勒：按遇到的人才招人，而不是按缺口招人。最后他还特意点了一句：swyx 是这家的天使投资人，自己的投资清单全公开在 investments 页上，谁都可以拿它来质疑这期节目有偏见。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=RCHv_id4yJU">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
@@ -113,7 +113,7 @@
               <span class="voice-handle">@levie · Box CEO</span>
               <span class="voice-tag">行业观察</span>
             </div>
-            <p class="voice-quote">「你得假设任何数字化产出的时间和成本都被加速了至少 100 倍——软件、研究、洞察、网络安全决策、娱乐、制造设计。这意味着你的护城河不能再是组织的数字产出本身。长期能守住的，是那些因为别的原因没法被同样速度加速的东西：物理定律限制、用户或客户之间的网络效应、信任、积累或获取大量数据、深度处理监管与 IP、建立在客户反馈闭环上的独特专长。关键是判断该打磨哪一个。」 <a class="read-more" href="https://x.com/levie/status/2132709049334734938" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「几乎我们现在看到的一切 AI，还是 agent 在借用我们已经在用的那些工具，而且它们依然极其高产。但那些磕绊、低效、变慢都在，因为人只能串行做事，agent 大体上也继承了这个缺陷。真正开始变野的时刻，是出现一批为『agent 是主要甚至唯一用户』而造的工具——当一群 agent 用工具快 100 倍（或并行），一切都要跟着变。」他说搜索、金融、基础设施、编码、3D 建模已经有了迹象，清单会越来越长：任何「agent 能有效并行、而人类时代的工具造成摩擦」的领域都会被重造，互联网和软件长期看会主要为 agent 的生产力而建。 <a class="read-more" href="https://x.com/levie/status/2133084083085312409" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -122,43 +122,25 @@
               <span class="voice-handle">@joshwoodward · Google / Google Labs 副总裁</span>
               <span class="voice-tag">产品发布</span>
             </div>
-            <p class="voice-quote">「LAUNCH DAY：新的 Gemini agent 是一条连续的线程，就像给一个信任的助手发短信处理快问快答和后台杂事。免费，今天起在美国、加拿大、澳大利亚、韩国开始推送。内部和测试者已经用了一阵，上周它跨过一个门槛：我们临时关掉它时，用户抱怨并要求拿回来。原来的对话体验不受影响——写作、写代码、深度工作仍在那里。」 <a class="read-more" href="https://x.com/joshwoodward/status/2132521071551402326" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「别再用一堆自定义分类器加慢吞吞的 LLM 去拆着评文本、音频、PDF 了：Gemini Decision 2 一次搞定，256K 多模态上下文，目前是 Artificial Analysis Decision Index 第一，输入 $0.10、输出不要钱，模型名 gemini-decision-2。」官方三条卖点：SOTA 决策模型、中位延迟 143ms、准确率更高。几小时后他补了一句：昨晚在不到 50% 的流量下修了两个 bug，现在全速放开。 <a class="read-more" href="https://x.com/joshwoodward/status/2132967719947633087" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Thibault Sottiaux</span>
-              <span class="voice-handle">@thsottiaux · OpenAI · Codex &amp; ChatGPT</span>
-              <span class="voice-tag">产品上线</span>
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@joshwoodward · Google / Google Labs 副总裁</span>
+              <span class="voice-tag">产品发布</span>
             </div>
-            <p class="voice-quote">「对所有 Pro 和 Business 100 套餐开放，假日期间会给 Plus 一些额度。它相当吃算力！先从 macOS 开始，Windows 随后。」前一天他还发了句「48 天之后——事实证明，他们确实 lock in 了」。 <a class="read-more" href="https://x.com/thsottiaux/status/2132558049995010532" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「Lyria 4（『音乐界的 Nano Banana』）把音乐生成推进到共同制作：以前一段糟糕的 bridge 意味着要扔掉整段好副歌，现在可以换分轨、换流派、改歌词、翻译人声，或者围绕你自己的录音来搭，不用从头开始。」规格：分轨/流派/歌词的对话式编辑、48kHz 录音室级、最长 5 分钟、28 种语言的歌词翻译、把哼出来的旋律变成乐器、inpainting 与延长；入口是 Google Flow Music 或 Gemini API。 <a class="read-more" href="https://x.com/joshwoodward/status/2132899782121365980" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Sam Altman</span>
-              <span class="voice-handle">@sama · OpenAI CEO</span>
-              <span class="voice-tag">一手体验</span>
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">一手实践</span>
             </div>
-            <p class="voice-quote">「Skydive 非常快，当它运行顺畅时你感觉自己像个超级英雄。这是个小提醒：技术还能好多少。」 <a class="read-more" href="https://x.com/sama/status/2132570430586376613" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Peter Yang</span>
-              <span class="voice-handle">@petergyang · 独立作者 · 实测</span>
-              <span class="voice-tag">一手实测</span>
-            </div>
-            <p class="voice-quote">「又打了几局星际 2：Skydive 能赢 Easy、可能赢 Medium，但打不过 Hard。它 macro 做得好，micro 不行。也许我得上 500 美元那一档才能开 fast mode。」他接着判断：解锁更快 computer use 的关键是「理解视频和音频的模型——据我所知 OpenAI 和 Gemini 现在都有了」。 <a class="read-more" href="https://x.com/petergyang/status/2132709803478905193" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Guillermo Rauch</span>
-              <span class="voice-handle">@rauchg · Vercel CEO</span>
-              <span class="voice-tag">平台整合</span>
-            </div>
-            <p class="voice-quote">「最好的 agent 界面 @bot，现在有最好的部署基础设施 @vercel 支持。一队 bot 现在可以搭建并运营任何类型的端到端线上生意，任何规模——从一位访客到十亿。」 <a class="read-more" href="https://x.com/rauchg/status/2132615010811851148" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「我们让 Replit Missions 去优化我们自己的计费基础设施：对大客户的计费快了 9 倍，数据库写入减少 77%，还在 Lean 里形式化证明了计费算式是正确的。」同一天他还回答了那个被问最多的问题「Replit 是用 Replit 做的吗」：现在更激进——Replit 里几乎所有工作都在 Replit 里完成，他管这叫 mega-bootstrapping。 <a class="read-more" href="https://x.com/amasad/status/2132894608556486732" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -167,43 +149,61 @@
               <span class="voice-handle">@claudeai · Anthropic 官方</span>
               <span class="voice-tag">产品发布</span>
             </div>
-            <p class="voice-quote">「用 Claude 做你自己的主屏小组件：描述你想看的东西——下次会议的笔记、匹克球计分板——Claude 就把它做出来；小组件能从你连接的 App 拉数据并保持更新。现在 iOS 和 Android 都是 beta，iOS 26.4+、Android 12+，Pro / Max / Ultra 套餐可用。Android 上还能在小组件里滚动和输入。」 <a class="read-more" href="https://x.com/claudeai/status/2132534213522149429" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「Salesforce in Claude 正式 GA，除了 Sales，还新增了 Marketing、Revenue Cloud、B2B Commerce 三套技能。Team 与 Enterprise 套餐可用。」 <a class="read-more" href="https://x.com/claudeai/status/2132962348159676551" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">swyx</span>
-              <span class="voice-handle">@swyx · Latent Space</span>
-              <span class="voice-tag">时间尺度</span>
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic 官方</span>
+              <span class="voice-tag">产品整合</span>
             </div>
-            <p class="voice-quote">「6 个月前，computer use 还被认为『太慢』，慢到需要一整套新的训练范式。」今天同一批人在用 Skydive 打星际。 <a class="read-more" href="https://x.com/swyx/status/2132643502832169199" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「Claude Science 的入口搬进 Claude 了，研究者可以在同一个地方做科研、也做其他项目；核心功能不变（在自己集群上跑任务、迭代分析、可复现结果）。独立 App 明天起对 Pro / Max / Ultra / Team 停止访问（Enterprise 到 1 月 8 日），项目、对话、文件、项目记忆随时都能迁过来。」同一天另一条：Max 用户可以在支持区域认领 Claude 用户名和主页，晒自己做的 artifact。 <a class="read-more" href="https://x.com/claudeai/status/2132915468659052919" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Alex Albert</span>
-              <span class="voice-handle">@alexalbert__ · Anthropic 研究员</span>
-              <span class="voice-tag">产品想象</span>
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · 独立作者 · 游戏产品</span>
+              <span class="voice-tag">建造者建议</span>
             </div>
-            <p class="voice-quote">「这要是我小时候的梦想：一个 AI 看着你干活，像托尼·斯塔克那样一边讲一边带你把想做的做出来。很快，架个摄像头就实时得到任何事情的指导——从焊接到你的一杆高尔夫挥杆——会成为常态。」 <a class="read-more" href="https://x.com/alexalbert__/status/2132636504531046574" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「我在分析和工具上干了三年、看过最好的 Roblox 游戏，在你 vibe code 任何东西之前要先想两件事：1）核心循环是什么——RPG 就是探索→战斗→升级，没有好玩的循环就没有游戏；2）成长感从哪来——XP、金币、技能树、等级，没有它画面再好也无聊得要死。循环还没跑通时，别去反复优化画面，那只把游戏优化到最无聊的样子。xQc 和 poteto 的游戏我没玩，但我看到的 99% 的 AI 游戏垃圾两样都没有，只优化了画面和在 X 上的互动。」 <a class="read-more" href="https://x.com/petergyang/status/2132996647269605812" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@trq212 · Anthropic</span>
+              <span class="voice-tag">风向标</span>
+            </div>
+            <p class="voice-quote">「Twitch 上排名前二的两路直播都是在 vibe coding。」——直播平台的头两名被 AI 写代码占满了。 <a class="read-more" href="https://x.com/trq212/status/2133000468104413515" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Matt Turck</span>
               <span class="voice-handle">@mattturck · FirstMark Capital · MAD Podcast</span>
-              <span class="voice-tag">职场观察</span>
+              <span class="voice-tag">行业调侃</span>
             </div>
-            <p class="voice-quote">「观察到：在薪酬谈判里，候选人现在明显在用 AI『把我该争取的每一条都写进邮件』，导致条款（和金额）一起膨胀。资本可以肆无忌惮地占不知情劳工便宜的时候，确实比较好玩。」 <a class="read-more" href="https://x.com/mattturck/status/2132569245603045706" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「Enterprise sales（名词）：指这样一个过程——说服大公司相信，你要卖的那件事，Anthropic 不可能开箱就自带。」 <a class="read-more" href="https://x.com/mattturck/status/2132889776088817790" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI · Codex &amp; ChatGPT</span>
+              <span class="voice-tag">产品线索</span>
+            </div>
+            <p class="voice-quote">「Skydive + GPT-6.3 Astra in persistent mode」——四个词，没有图没有链接。这类账号的一句话通常就是上线前的最小提示，值得记一笔。 <a class="read-more" href="https://x.com/thsottiaux/status/2132943121143239029" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
 
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 18 位建造者 · 36 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 18 位建造者，36 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-15 06:35 UTC<br>
-      生成于 2026-12-16T02:00:00Z
+      数据来源 · <strong>follow-builders feed · 17 位建造者 · 30 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 17 位建造者，30 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-16 06:26 UTC<br>
+      生成于 2026-12-17T02:00:00Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
