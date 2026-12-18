@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月18日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026352</span><span>2026年12月18日 · 星期五</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Dyno 把 AAV 递送做成一门 GPU 生意 · Astra 6.3 持久模式让团队改口 · Replit 收下 Cline · Claude 进 Outlook</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>把蛋白壳做成 GPU：Dyno 用「几十万条条形码」删掉了一场耗时一年、烧掉一百万美元的灵长类发现实验</h1>
+      <p>今天的播客是 Latent Space 的生物学特辑，嘉宾是 Adrian Veres（Dyno Therapeutics 联合创始人、CSO）和 Sam Sinai（联合创始人、机器学习负责人）。Dyno 2018 年从哈佛 George Church 实验室分出来（CEO 是 Eric Kelsic），只专攻遗传药物里的一层基础设施——递送：把一个约 700 个氨基酸的病毒蛋白壳（AAV 衣壳）改造成能把「热补丁」精准送到大脑或肌肉的工具。「一个蛋白，七百个氨基酸，就是那条推文——七百个字母，能治好所有脑部疾病。」</p>
+          <p>他们最核心的实验是：把几十万个各带唯一 DNA 条形码的蛋白壳混在一起打进一只猴子，事后解剖每一个器官，再读条形码——就能知道每个壳最后去了脑、肝、肺还是肾。「这真的很像一个 GPU」，相比靠机器人一个个做实验的 CPU 路线，一位熟练的实验员用手就能跑出整个仓库机器人才能匹敌的数据带宽。代价是每只动物背后有上百万条假设，所以他们也说：这是目前每一只猴子生命能换到的信息量最高的用法之一。</p>
+          <p>由此长出来的 LEAP 系统让实验本身消失：过去要 20 万次测量、一年时间、约 100 万美元一轮的「发现实验」，现在模型直接在硅基里生成十亿级候选，跳过筛选漏斗直接提给验证实验，而且比人拿着同一批数据想出来的更好。「它做出来的东西大约有一半比我们见过的任何东西都好，而且只用了 20 次左右的尝试。」这条线的起点是 2017 年那个 VAE——第一个用隐空间模型做蛋白设计的例子；再早一点，他们的线性模型就已经有了出人意料的威力（那篇论文里的线性模型本来是应付编辑才加进去的）。</p>
+          <p>技术上他们从「黑盒」走到了「灰盒」：AlphaFold / ESM 这类工具让他们可以做机制性假设——这个衣壳结合哪个受体、能不能跨过血脑屏障——再拿试管里的高通量数据去微调结构模型。理由非常物理：在黑盒优化里，一个幻觉就是一场一百万美元的实验。另一条原则是条形码：每一步分子生物学操作都上一个 barcode，既能查出哪一步出了错（污染训练数据的噪音），也能顺手拿到反事实——那个「多出来的突变」到底让它更好还是更差。</p>
+          <p>商业上，2018 年成立三年内就签下 4 家大药企合作、横跨 3 个器官方向，已有伙伴拿授权把基因疗法推进临床；他们也做面向只有十几个患者罕见病的合作。对非人灵长类实验，Sam 用对齐的比喻：管子比小鼠更不对齐，小鼠比猴子更不对齐——所以标准最接近人的那只动物不能省，但盼头是「模块化」：壳决定去哪、与载荷解耦，一旦验证过就能复用，行业和监管都在往「可以跳过」走。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>「七百个字母治好脑病」：Dyno 的两条腿——多重化测量，和能对抗幻觉的模型</h2>
+      <div class="meta-line">Latent Space · Adrian Veres（CSO）&amp; Sam Sinai（ML 负责人），Dyno Therapeutics · 2026年12月17日</div>
+      <p>先讲多重化到底怎么做。他们做的是蛋白壳，壳里装一段 DNA，而 DNA 天生是信息载体——于是让每个壳里装的那段 DNA「说明自己是谁」。把几十万个不同壳的混合物打进动物，解剖取到像帕金森最关键的 substantia nigra 这一小块脑区，读出来的 DNA 就是「哪些壳到了这里」的物理测量。一次注射约一万亿个颗粒，分子技巧保证几乎每个颗粒都有唯一标识符（会有生日悖论式的碰撞，但可以接受）；每一道克隆步骤都再加一层条形码，所以不但知道结果，还能知道它走完了流程的哪几步。「如果能给某个东西加条形码，你就该加。」随机突变有 80% 第一步就直接把壳弄坏，所以候选必须由模型设计——他们一轮体外测 20 万条左右，而不是几十亿条，故意留 10%~20% 的失败率去顶模型的边界。</p>
+          <p>模型栈分三层：自家的生物模型、开源的 Psi（和 Nvidia 合作发布的开放权重 mini-protein 设计模型）、以及叫 Phi 的 agent 层。Phi 让以前碰都不碰机器学习的湿实验室生物学家，现在自己就能跑几百个实验——它替你算 GPU 配额、判断过滤器有没有生效、还会替你想 IP 冲突。「Anthropic 之前做过一次让 agent 跑各种模型设计 mini-protein 的评测，结论是没有哪个模型在所有蛋白上都最强。」DynoSci 是他们自研的 flow matching 蛋白设计模型：不做全原子（保留侧链的那点精度，但便宜得多、能采样到衣壳这个尺度的蛋白），架构里内置「改一部分、留一部分」的条件化，天然适合衣壳工程；新版本目标是一天内用客户给的数据微调出 SOTA。他们不信「先建一个通用大模型什么都解决」的路线——生物里的 scaling law 还没被真正证明。</p>
+          <p>免疫是两道坎。第一道：AAV 在自然界很温和，但大多数人都被暴露过，体内已有中和抗体——「我们四个人里有两个从统计上说已经被暴露过」，这种人打进去的基因疗法基本无效甚至可能有害；解法是改掉免疫系统认得的表面，同时不改变功能。Sam 管这叫「改写句子（paraphrase）」而不是「重新设计」，并吐槽很多论文把改写包装成设计——「这个用线性模型都做得到，你的 baseline 呢？」第二道是重复给药：同一个人以后想再打别的基因疗法，就得有第二个能去同一个器官、但免疫上不同的壳；也可辅以暂时压制 B 细胞的策略。他还特意说别轻视定向进化（它有诺贝尔奖、又便宜又有效）：「如果有人拿不出能打赢定向进化的证据，你应该认真质疑。」</p>
+          <p>和前沿模型的关系，是他们最意外的一块。Dyno 把招人时用的 RNA 设计挑战当成 eval 交给 Anthropic 和 OpenAI——那是一张隐藏的合成适应度地形，人类候选人（后来成了多家知名公司的创始人或 AI 负责人）有两小时。第一次在 2022/2023 年试 agent，它在人类里垫底；Anthropic 第一次试大概 70~80 分位；到现在「Opus 5.5 基本已经超过第 100 分位」。Adrian 的结论是：我们系统性地低估了能力，因此也低估了风险——「但还没到我觉得该停下来的地步，收益仍然明显大于风险」。他们也明确承认给神经设计病毒的请求会被模型拒绝，「而且拒得对」。</p>
+          <p>最后那个「如果能用行政命令删掉行业里一个瓶颈」的问题，Adrian 答的是观念：遗传药不该按「药」管，应该按「遗传外科手术」管——买药默认永远不该伤你，但外科从来没这么承诺过；以及制造要求：全世界只有十二个患者的病，「你要求我证明能造一百批，那我这就死在这儿了，你其实只该问能不能造三批、三批是不是安全的」。两人的收尾是同一种乐观：他们管这个时代叫「genetic agency」，未来几年会反复听到某个熟悉的重病「被治好了」，而罕见病会被彻底消灭——「因为生物学真的就是很酷」。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=2AP6Cdi0Csk">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · OpenAI CEO</span>
+              <span class="voice-tag">产品线索</span>
+            </div>
+            <p class="voice-quote">「我们被承诺过飞行汽车，于是我们做了 6.3 astra——它能从一个 140 字符的 prompt 给你造一辆迷你飞行车。」下一条他补了句：「（以及你信用卡上几百美元的消费授权，用来买零件、马达之类。）」——模型能力第一次直接连上了物理世界的采购单。 <a class="read-more" href="https://x.com/sama/status/2133338112294302061" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">一手体验</span>
+            </div>
+            <p class="voice-quote">「VIBE SHIFT：Astra 6.3 刚出的时候我们说它是好模型，但 @every 团队里没人换过去。现在 Astra 6.3 的 Persistent 模式开始融化我们冰冷的心——你能用它做真正新的事情，反过来会觉得『没法说一声「这个东西你去搞 6 小时」』有点怪。」这和 Thibault Sottiaux 那句「Skydive + GPT-6.3 Astra in persistent mode」是同一件事。 <a class="read-more" href="https://x.com/danshipper/status/2133336668480421945" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@bcherny · Anthropic · Claude Code</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">「模型变聪明之后，我注意到一个新现象：团队里的人开始把工作推给未来——不是今天把功能做出来，而是拖到一两个月后，等更强的模型能做得更快更好。因为产品 overhang 很大，现在花一小时把东西发出去，常常比花一小时在『将来模型一键搞定』的问题上慢慢磨更值钱。不那么客气的解释是：我们（工程师）变懒了，越来越受不了模型不能自主完成的工作。」他给这个现象起名 Tech Credit——tech debt 的反面。 <a class="read-more" href="https://x.com/bcherny/status/2133385146942529738" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@trq212 · Anthropic</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">「agent 的目标不该是把创造力自动化，而是开启全新的创作流程。从 Twitch 主播开始你能看到这一点，但不只是游戏：音乐、2D 美术、动画、视频都能这么干。它不必是 slop——把你自己的草图、动捕素材、psd、视频片段、beat 拿来往上搭，用你自己的工具，agent 会配合它们。Codex 会让人更快更好地做出真正原创的艺术。」 <a class="read-more" href="https://x.com/trq212/status/2133367730829152601" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">并购</span>
+            </div>
+            <p class="voice-quote">「我一直佩服 @sdrzn 和团队在 Cline 做的东西——他们是最早让世界看到 coding agent 能做什么的人，而且全程在开放状态下做。我们一直专注把软件开发生态带进企业，有了 Cline，我们把专业开发者带进同一个工作区。欢迎来到 Replit！」同一天他还发了「Code Reviews!」，加上前一天的 mega-bootstrapping，Replit 这周很密。 <a class="read-more" href="https://x.com/amasad/status/2133238550019653859" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@joshwoodward · Google / Google Labs 副总裁</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「昨天大家刚拿到 Gemini agent 的使用权，立刻就有人来问能不能把它设成默认，因为他们太喜欢了。不到 24 小时，愿望已送达！」——一个 agent 从「可选项」到「默认项」只隔了一天。 <a class="read-more" href="https://x.com/joshwoodward/status/2133435077417943283" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@joshwoodward · Google / Google Labs 副总裁</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「Now rolling out：Notebook 里的沉浸式 Audio Overviews——这是我们最初那个播客格式的最大一次升级：可以加配乐和音效；最多 10 位主持；可以定义他们的角色（联合主播、主持+嘉宾等）。Pro 和 Ultra 用户在手机和网页端可用，Free 用户未来几周陆续放开。」 <a class="read-more" href="https://x.com/joshwoodward/status/2133262953063534669" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic 官方</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「Claude for Outlook 正式 GA，与 Excel、PowerPoint、Word 一起覆盖所有付费套餐。同期还加了 Word 里的 redlining（修订批注）能力，以及 PowerPoint 里更快的 deck 生成。」Office 四件套至此全部到位。 <a class="read-more" href="https://x.com/claudeai/status/2133249367868092649" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">行业调侃</span>
+            </div>
+            <p class="voice-quote">「当前模型 meta（按我的看法）：Astra 6.3 = CEO 兼科学研究者；Gemini Neon = 软件工程师；Opus 5.5 = 暴躁的工程经理兼对抗型 neckbeard。」——一句话概括了这周的模型分工图。 <a class="read-more" href="https://x.com/garrytan/status/2133403410716312054" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · SPC</span>
+              <span class="voice-tag">创投风向</span>
+            </div>
+            <p class="voice-quote">「我不断听到团队说用 AI 快了 10 倍，可我见到的最聪明的人都在做同一个点子的不同版本。我更想知道你今天愿意去碰哪些两年前不敢碰的东西。」SPC 因此全面转向前沿技术与市场：已募 5.75 亿美元，给创始人的算力从 50 万美元 credits 起步、2027 年上专属集群，1 月 10 日前接受申请。他举 @banburismus_ 在 Goodfire 的早期 demo——把 Llama 3.3 里某个特征调大到让它像海盗说话——「在看似傻的实验底下是深刻的洞见；事后很容易认出野心，难的是它只表现为一个海盗」。 <a class="read-more" href="https://x.com/adityaag/status/2133263628061049275" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 15 位建造者 · 31 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 15 位建造者，31 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-17 06:27 UTC<br>
+      生成于 2026-12-18T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
