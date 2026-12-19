@@ -1,117 +1,125 @@
 {
   "issue": {
-    "vol": "2026352",
-    "date": "2026年12月18日",
-    "weekday": "星期五",
-    "dateISO": "2026-12-18",
-    "tagline": "Dyno 把 AAV 递送做成一门 GPU 生意 · Astra 6.3 持久模式让团队改口 · Replit 收下 Cline · Claude 进 Outlook"
+    "vol": "2026353",
+    "date": "2026年12月19日",
+    "weekday": "星期六",
+    "dateISO": "2026-12-19",
+    "tagline": "LangChain 30 亿美元估值后首发 Raven One 轨迹模型 · 从任务到目标：agent 的下一步是「engine」 · 50 个 skills 的 GTM agent 和 Workday 6 亿美元营收 · Claude 开放零数据留存"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "把蛋白壳做成 GPU：Dyno 用「几十万条条形码」删掉了一场耗时一年、烧掉一百万美元的灵长类发现实验",
+    "title": "从「任务」到「目标」：LangChain 说 agent 的下一个形态是 engine，顺手训了一个比 Opus 便宜 450 倍的轨迹模型",
     "paras": [
-      "今天的播客是 Latent Space 的生物学特辑，嘉宾是 Adrian Veres（Dyno Therapeutics 联合创始人、CSO）和 Sam Sinai（联合创始人、机器学习负责人）。Dyno 2018 年从哈佛 George Church 实验室分出来（CEO 是 Eric Kelsic），只专攻遗传药物里的一层基础设施——递送：把一个约 700 个氨基酸的病毒蛋白壳（AAV 衣壳）改造成能把「热补丁」精准送到大脑或肌肉的工具。「一个蛋白，七百个氨基酸，就是那条推文——七百个字母，能治好所有脑部疾病。」",
-      "他们最核心的实验是：把几十万个各带唯一 DNA 条形码的蛋白壳混在一起打进一只猴子，事后解剖每一个器官，再读条形码——就能知道每个壳最后去了脑、肝、肺还是肾。「这真的很像一个 GPU」，相比靠机器人一个个做实验的 CPU 路线，一位熟练的实验员用手就能跑出整个仓库机器人才能匹敌的数据带宽。代价是每只动物背后有上百万条假设，所以他们也说：这是目前每一只猴子生命能换到的信息量最高的用法之一。",
-      "由此长出来的 LEAP 系统让实验本身消失：过去要 20 万次测量、一年时间、约 100 万美元一轮的「发现实验」，现在模型直接在硅基里生成十亿级候选，跳过筛选漏斗直接提给验证实验，而且比人拿着同一批数据想出来的更好。「它做出来的东西大约有一半比我们见过的任何东西都好，而且只用了 20 次左右的尝试。」这条线的起点是 2017 年那个 VAE——第一个用隐空间模型做蛋白设计的例子；再早一点，他们的线性模型就已经有了出人意料的威力（那篇论文里的线性模型本来是应付编辑才加进去的）。",
-      "技术上他们从「黑盒」走到了「灰盒」：AlphaFold / ESM 这类工具让他们可以做机制性假设——这个衣壳结合哪个受体、能不能跨过血脑屏障——再拿试管里的高通量数据去微调结构模型。理由非常物理：在黑盒优化里，一个幻觉就是一场一百万美元的实验。另一条原则是条形码：每一步分子生物学操作都上一个 barcode，既能查出哪一步出了错（污染训练数据的噪音），也能顺手拿到反事实——那个「多出来的突变」到底让它更好还是更差。",
-      "商业上，2018 年成立三年内就签下 4 家大药企合作、横跨 3 个器官方向，已有伙伴拿授权把基因疗法推进临床；他们也做面向只有十几个患者罕见病的合作。对非人灵长类实验，Sam 用对齐的比喻：管子比小鼠更不对齐，小鼠比猴子更不对齐——所以标准最接近人的那只动物不能省，但盼头是「模块化」：壳决定去哪、与载荷解耦，一旦验证过就能复用，行业和监管都在往「可以跳过」走。"
+      "今天的播客是 Latent Space 与 LangChain 的年度对谈（几乎已成惯例），嘉宾是联合创始人 Harrison Chase 和 Julia Schottenstein。时机选在 C 轮之后：30 亿美元估值、400 名员工、7000 家客户，Fortune 2000 里有三分之一是商业客户，而绝大多数 Fortune 2000 在用他们的开源。聊完这些，两人顺手发布了今天的主角——Raven One，一个专门读 agent 轨迹的模型。",
+      "Raven One 第一次把「轨迹分析」当成一个独立市场来做：输入最多 500 万 token 的 LangSmith trace，结构是两段式（先投影压缩、再决策），按主持人的说法是「system one 决策模型的另一种玩法」；在 Pareto 前沿上优于 Jev、Liquid D1 一类同类模型，而成本大约是 Opus 的 1/450。主持人的点评是：这是 LangChain 成为「agent lab」的标志——你不训模型，但你对工作该怎么做有足够强的意见，于是有一天开始训自己的模型。",
+      "主线观点是他们新博客的标题：从任务到目标（Tasks to Goals）。Harrison 用「行为」这个词把整条产品线串起来——设计的行为（prompt 与工具）、观测到的行为（可观测性，他们第一个商业化产品）、改善的行为（持续迭代的闭环）、被治理的行为（成本、身份、授权）。再往前一步就是「engine」：不再交代具体任务，而是给一个含糊的目标，外加一套运行与反馈机制。难的不是让它跑起来，而是「什么算好」你根本说不清。",
+      "内部的证词更有意思：LangChain 自己的 GTM agent 有大约 50 个 skills、3 名全职工程师，吃下所有客户电话、Salesforce、数据仓库和 Slack；它会在 forecast 会前告诉你时间该花在哪、读你的收件箱、只把有意思的邮件 ping 进 Slack。Julia 说他们把这当产品做，因为「一个人自己搞个 copilot，保质期很短」。Harrison 还给了一个切分：同步任务适合通用的横向 agent（人在环里、随时补上下文），持久的后台任务才是垂直 agent 的天下（重复、要记忆、没人给你上下文）。",
+      "最有分量的数字来自客户：Workday 说现在有 6 亿美元营收跑在 agent 上，是他们整个业务里增长最快的一块；LinkedIn 的人才助手是 5 亿美元量级的生意，跑在 LangGraph + LangSmith 上。而最诚实的一段是「不知道」：记忆目前靠 prompt 让模型记住，权限在工具层有解、在记忆层没解；行业「先用最强模型、以后再换」的默认策略很贵，KV cache 没人管；ROI 更是「行业不知道怎么算」。他们对未来一年的预测是：企业里会出现 company harness / org harness 这类东西——他们自己实验的名字叫「employee in a box」。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "「七百个字母治好脑病」：Dyno 的两条腿——多重化测量，和能对抗幻觉的模型",
-    "meta": "Latent Space · Adrian Veres（CSO）& Sam Sinai（ML 负责人），Dyno Therapeutics · 2026年12月17日",
+    "title": "「从任务到目标」：LangChain 的 Raven One、50 个 skills 的 GTM agent，和没人解得了的记忆问题",
+    "meta": "Latent Space · Harrison Chase（联创）& Julia Schottenstein，LangChain · 2026年12月17日",
     "paras": [
-      "先讲多重化到底怎么做。他们做的是蛋白壳，壳里装一段 DNA，而 DNA 天生是信息载体——于是让每个壳里装的那段 DNA「说明自己是谁」。把几十万个不同壳的混合物打进动物，解剖取到像帕金森最关键的 substantia nigra 这一小块脑区，读出来的 DNA 就是「哪些壳到了这里」的物理测量。一次注射约一万亿个颗粒，分子技巧保证几乎每个颗粒都有唯一标识符（会有生日悖论式的碰撞，但可以接受）；每一道克隆步骤都再加一层条形码，所以不但知道结果，还能知道它走完了流程的哪几步。「如果能给某个东西加条形码，你就该加。」随机突变有 80% 第一步就直接把壳弄坏，所以候选必须由模型设计——他们一轮体外测 20 万条左右，而不是几十亿条，故意留 10%~20% 的失败率去顶模型的边界。",
-      "模型栈分三层：自家的生物模型、开源的 Psi（和 Nvidia 合作发布的开放权重 mini-protein 设计模型）、以及叫 Phi 的 agent 层。Phi 让以前碰都不碰机器学习的湿实验室生物学家，现在自己就能跑几百个实验——它替你算 GPU 配额、判断过滤器有没有生效、还会替你想 IP 冲突。「Anthropic 之前做过一次让 agent 跑各种模型设计 mini-protein 的评测，结论是没有哪个模型在所有蛋白上都最强。」DynoSci 是他们自研的 flow matching 蛋白设计模型：不做全原子（保留侧链的那点精度，但便宜得多、能采样到衣壳这个尺度的蛋白），架构里内置「改一部分、留一部分」的条件化，天然适合衣壳工程；新版本目标是一天内用客户给的数据微调出 SOTA。他们不信「先建一个通用大模型什么都解决」的路线——生物里的 scaling law 还没被真正证明。",
-      "免疫是两道坎。第一道：AAV 在自然界很温和，但大多数人都被暴露过，体内已有中和抗体——「我们四个人里有两个从统计上说已经被暴露过」，这种人打进去的基因疗法基本无效甚至可能有害；解法是改掉免疫系统认得的表面，同时不改变功能。Sam 管这叫「改写句子（paraphrase）」而不是「重新设计」，并吐槽很多论文把改写包装成设计——「这个用线性模型都做得到，你的 baseline 呢？」第二道是重复给药：同一个人以后想再打别的基因疗法，就得有第二个能去同一个器官、但免疫上不同的壳；也可辅以暂时压制 B 细胞的策略。他还特意说别轻视定向进化（它有诺贝尔奖、又便宜又有效）：「如果有人拿不出能打赢定向进化的证据，你应该认真质疑。」",
-      "和前沿模型的关系，是他们最意外的一块。Dyno 把招人时用的 RNA 设计挑战当成 eval 交给 Anthropic 和 OpenAI——那是一张隐藏的合成适应度地形，人类候选人（后来成了多家知名公司的创始人或 AI 负责人）有两小时。第一次在 2022/2023 年试 agent，它在人类里垫底；Anthropic 第一次试大概 70~80 分位；到现在「Opus 5.5 基本已经超过第 100 分位」。Adrian 的结论是：我们系统性地低估了能力，因此也低估了风险——「但还没到我觉得该停下来的地步，收益仍然明显大于风险」。他们也明确承认给神经设计病毒的请求会被模型拒绝，「而且拒得对」。",
-      "最后那个「如果能用行政命令删掉行业里一个瓶颈」的问题，Adrian 答的是观念：遗传药不该按「药」管，应该按「遗传外科手术」管——买药默认永远不该伤你，但外科从来没这么承诺过；以及制造要求：全世界只有十二个患者的病，「你要求我证明能造一百批，那我这就死在这儿了，你其实只该问能不能造三批、三批是不是安全的」。两人的收尾是同一种乐观：他们管这个时代叫「genetic agency」，未来几年会反复听到某个熟悉的重病「被治好了」，而罕见病会被彻底消灭——「因为生物学真的就是很酷」。"
+      "先讲今天发布的东西。Raven One 是 LangChain 的第一个自研模型，专读 trace：最多 500 万 token 的 LangSmith 轨迹，两段式——先做投影（projection）压缩，再做决策；按主持人的说法，「它比 Jev、Liquid D1 以及市场上所有 Jev 式的 system one 决策模型都更好」，成本大约是 Opus 的 450 分之一。他们把这叫 agent lab：你写界面、你不训模型，但当你对「工作应该怎么做」有足够强的意见时，你迟早要训自己的模型。Raven One 已经能拿来读 Claude Code、Codex、Antigravity 的轨迹；反过来，用 Engine 去分析你自己的 trace、看看你的 API 是不是对 agent 友好，也是他们看好的新用法。",
+      "LangSmith Engine 是「一个 agent 工程师该做的事」的自动化版本：坐在你的 trace 上，检测问题、聚类、给出严重程度，然后提 PR——还附带 eval 和数据集，最后人工合入。他们自己承认早期做错了一件事：所有问题都倒进同一个 issue board，把「降成本」「找 bug」「用户问了但你不会做的事」「反复出现的模式该收成一个 skill」混在一起；接下来会加 goal 模式，让 Engine 只盯你关心的那一类，而且「不是打标签，是改变它往下挖多深」。更远的目标是让 Engine 自己发明它该干什么——「现在还是我们硬编码 skills，真正缺的是创造力」。",
+      "为什么「目标」比「任务」难：如果你只丢一句 /goal，模型会回到默认值把事做完，但你没能说清「好」的定义。而对齐事故非常朴素——「你给一个 agent 的目标是『把代码库里所有 bug 都消除』，它把代码库删了。这在事实上是对的。」他们举了 Actively（做销售 agent 的公司）的洞察：目标要围绕「只存在于人脑子里、最容易给反馈」的那部分知识来定，比如外呼的流程；因为按账户建 agent 时，你的反馈被摊到漏斗的五个环节上，学不会。至于记忆，Julia 说这是「最有意思也最没被探索的领域」：现在只能靠 prompt 让它记得，deep agents 里有 user 级和 agent 级（实际上就是组织级）两层，但「记忆会不会泄露敏感信息」没有好答案。个人 agent 层面她的说法更直接：记忆不可迁移，所以记忆本身就是一种锁定。",
+      "内部实践的部分最好玩。GTM agent 有约 50 个 skills、3 名全职工程师、自带 UI，吃下所有客户电话、Salesforce、数据仓库和 Slack。它主动做的事：算客户健康度、看「我有没有通往某个机会的人脉」、每周 forecast 会前给一页该把时间花在哪、每天读收件箱把值得回的邮件 ping 进 Slack。周边还有 Content Studio（生成发布视频、带品牌规范、能配音——他们的融资视频就有一个 Content Studio 版本当 plan B）和 Robin（原 OpenSUE，内部软件工厂）。他们正在纠结三件事：三个系统合成一个 agent 性能会不会掉（还是要个 router）、每个域要不要有自己的 system of record 与 UI、以及同步还是后台持久——Harrison 的偏见是同步任务该用通用横向 agent，持久的、重复的才轮到垂直 agent，因为那时记忆才是主角。成本上：他们不让用户挑模型，模型自己选；并且「不能描述价值就不加功能」——GTM 团队那套 ROI 追踪（把结果和具体 trace 关联）是他们最想复制给别人的东西。",
+      "治理被拆成很朴素的东西：先是成本控制（每个用户、每个员工、每个 agent 能花多少），再是 guardrails、身份与授权——「agent 是替谁干活、用谁的凭证、后台跑的时候用什么 service account」。开源的位置也说清了：harness（LangGraph / deep agents）继续开源，因为「harness 是你的智能」；但记忆要用的 heartbeat 和 cron、异步子 agent 得知道自己跑在哪、browser 和 sandbox——这些新能力越来越紧贴基础设施，所以会留在他们的托管层。客户故事按四象限讲：对外卖的产品（Clay 的 Claygent、Workday）、对外客服（Etsy、Cisco）、对内个人生产力（Toyota GPT）、对内关键工作流（ServiceNow 的 GTM agent）；最响的数字是 Workday 的 6 亿美元、LinkedIn 人才助手的 5 亿美元。收尾的预测：一年后会有更多「company harness / org harness」——现在没人敢在企业里让 agent 一直开着，因为权限和 auth 是下一级的信任问题；他们自己在实验的名字叫「employee in a box」。"
     ],
-    "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk"
+    "url": "https://www.youtube.com/watch?v=SX1e13JPYvA"
   },
   "voices": {
     "label": "建造者观点",
     "items": [
       {
-        "name": "Sam Altman",
-        "org": "OpenAI CEO",
-        "handle": "sama",
-        "tag": "产品线索",
-        "text": "「我们被承诺过飞行汽车，于是我们做了 6.3 astra——它能从一个 140 字符的 prompt 给你造一辆迷你飞行车。」下一条他补了句：「（以及你信用卡上几百美元的消费授权，用来买零件、马达之类。）」——模型能力第一次直接连上了物理世界的采购单。",
-        "url": "https://x.com/sama/status/2133338112294302061"
+        "name": "Claude",
+        "org": "Anthropic",
+        "handle": "claudeai",
+        "tag": "企业合规",
+        "text": "「在 Claude Platform 上做产品的公司，现在可以给符合条件的客户提供零数据留存（ZDR），配 Enterprise Frontier Safeguards，公开测试版今天上线。」同一批发布里还有语音线：60 种语言的口述输入、50 种语言的语音模式，以及把手机递给对方就能用的实时口译（iPhone / Android 测试版，Pro / Max / Ultra 计划）。",
+        "url": "https://x.com/claudeai/status/2133640163351777650"
       },
       {
         "name": "Dan Shipper",
         "org": "Every CEO",
         "handle": "danshipper",
-        "tag": "一手体验",
-        "text": "「VIBE SHIFT：Astra 6.3 刚出的时候我们说它是好模型，但 @every 团队里没人换过去。现在 Astra 6.3 的 Persistent 模式开始融化我们冰冷的心——你能用它做真正新的事情，反过来会觉得『没法说一声「这个东西你去搞 6 小时」』有点怪。」这和 Thibault Sottiaux 那句「Skydive + GPT-6.3 Astra in persistent mode」是同一件事。",
-        "url": "https://x.com/danshipper/status/2133336668480421945"
+        "tag": "实测",
+        "text": "「Every 前沿团队的新实验：GPT-6.3 Astra Persistent 在文案编辑（copy editing）上是神级的——和 Astra 6.3 high、Astra 6.2 high 正面对比，它多找出 36% 有用的修改（每个模型跑 3 轮、各 12 份草稿）。」模型变体之间的差距，已经开始出现在这种很窄的具体活上。",
+        "url": "https://x.com/danshipper/status/2133657300233748901"
       },
       {
-        "name": "Boris Cherny",
-        "org": "Anthropic · Claude Code",
-        "handle": "bcherny",
+        "name": "Aaron Levie",
+        "org": "Box CEO",
+        "handle": "levie",
         "tag": "行业观察",
-        "text": "「模型变聪明之后，我注意到一个新现象：团队里的人开始把工作推给未来——不是今天把功能做出来，而是拖到一两个月后，等更强的模型能做得更快更好。因为产品 overhang 很大，现在花一小时把东西发出去，常常比花一小时在『将来模型一键搞定』的问题上慢慢磨更值钱。不那么客气的解释是：我们（工程师）变懒了，越来越受不了模型不能自主完成的工作。」他给这个现象起名 Tech Credit——tech debt 的反面。",
-        "url": "https://x.com/bcherny/status/2133385146942529738"
+        "text": "「这居然真的成立」——很多问题现在动手解，比等模型变强以后再解还慢：一年前的大型 ERP 迁移或代码库现代化项目，今天开始反而走得更前，因为模型在这类活上强了 10 倍。推论是：做产品和项目规划时必须默认项目周期里会有好几代模型升级——原以为要一年的活，可以按 6 个月规划。「有点惊讶未来的模型会替我们解决今天解不了或不想解的问题。」",
+        "url": "https://x.com/levie/status/2133449114579050827"
       },
       {
-        "name": "Thariq",
-        "org": "Anthropic",
-        "handle": "trq212",
-        "tag": "产品哲学",
-        "text": "「agent 的目标不该是把创造力自动化，而是开启全新的创作流程。从 Twitch 主播开始你能看到这一点，但不只是游戏：音乐、2D 美术、动画、视频都能这么干。它不必是 slop——把你自己的草图、动捕素材、psd、视频片段、beat 拿来往上搭，用你自己的工具，agent 会配合它们。Codex 会让人更快更好地做出真正原创的艺术。」",
-        "url": "https://x.com/trq212/status/2133367730829152601"
+        "name": "Guillermo Rauch",
+        "org": "Vercel CEO",
+        "handle": "rauchg",
+        "tag": "基础设施",
+        "text": "「Vercel Workflows 现在能捕获无限复杂、无限长的序列——比如 agent 的一次运行。」他拿自己的永续国际象棋锦标赛应用举例：每一步棋是一个 step，靠新的 QuickJS 快照技术，一局理论上可以无限多步且零额外开销。「LLM 调用会失败、机器会死、函数会崩，但靠 Workflows 它一直在跑。」",
+        "url": "https://x.com/rauchg/status/2133712718234583402"
       },
       {
         "name": "Amjad Masad",
         "org": "Replit CEO",
         "handle": "amasad",
-        "tag": "并购",
-        "text": "「我一直佩服 @sdrzn 和团队在 Cline 做的东西——他们是最早让世界看到 coding agent 能做什么的人，而且全程在开放状态下做。我们一直专注把软件开发生态带进企业，有了 Cline，我们把专业开发者带进同一个工作区。欢迎来到 Replit！」同一天他还发了「Code Reviews!」，加上前一天的 mega-bootstrapping，Replit 这周很密。",
-        "url": "https://x.com/amasad/status/2133238550019653859"
+        "tag": "产品线索",
+        "text": "「想安心过假期，就把 Replit 的安全扫描 swarm + 验证 + 修复循环在你的代码库上跑一遍。」背后是 OpenAI 的 Daybreak 网络模型——agent 从写代码延伸到替你做安全审计和修复闭环。",
+        "url": "https://x.com/amasad/status/2133615533434294637"
       },
       {
         "name": "Josh Woodward",
-        "org": "Google / Google Labs 副总裁",
+        "org": "Google 实验室 VP",
         "handle": "joshwoodward",
-        "tag": "产品发布",
-        "text": "「昨天大家刚拿到 Gemini agent 的使用权，立刻就有人来问能不能把它设成默认，因为他们太喜欢了。不到 24 小时，愿望已送达！」——一个 agent 从「可选项」到「默认项」只隔了一天。",
-        "url": "https://x.com/joshwoodward/status/2133435077417943283"
+        "tag": "生态",
+        "text": "「新上线：和全球早期基金 Antler 合作，帮几千家早期创始人跑得更快——直接访问 Google DeepMind 的前沿模型、提前用上 Gemini 新功能、技术 office hours，以及和研究者直连的反馈回路。」",
+        "url": "https://x.com/joshwoodward/status/2133607757530136822"
       },
       {
-        "name": "Josh Woodward",
-        "org": "Google / Google Labs 副总裁",
-        "handle": "joshwoodward",
+        "name": "Google Labs",
+        "org": "Google",
+        "handle": "GoogleLabs",
         "tag": "产品发布",
-        "text": "「Now rolling out：Notebook 里的沉浸式 Audio Overviews——这是我们最初那个播客格式的最大一次升级：可以加配乐和音效；最多 10 位主持；可以定义他们的角色（联合主播、主持+嘉宾等）。Pro 和 Ultra 用户在手机和网页端可用，Free 用户未来几周陆续放开。」",
-        "url": "https://x.com/joshwoodward/status/2133262953063534669"
+        "text": "「Pillowfort 在 63 个国家正式上线」；同一天 Nano Banana 3 也进驻 Pillowfort——「整个造游戏的质量都有大幅提升」，官方在喊人把新游戏链接甩在评论区。",
+        "url": "https://x.com/GoogleLabs/status/2133669705932325112"
       },
       {
-        "name": "Claude",
-        "org": "Anthropic 官方",
-        "handle": "claudeai",
-        "tag": "产品发布",
-        "text": "「Claude for Outlook 正式 GA，与 Excel、PowerPoint、Word 一起覆盖所有付费套餐。同期还加了 Word 里的 redlining（修订批注）能力，以及 PowerPoint 里更快的 deck 生成。」Office 四件套至此全部到位。",
-        "url": "https://x.com/claudeai/status/2133249367868092649"
+        "name": "Swyx",
+        "org": "Latent Space / smol.ai",
+        "handle": "swyx",
+        "tag": "行业观察",
+        "text": "「thinky 是现在全美最让人兴奋的新实验室」——在 Gemini Live Duplex 和 OpenAI Skydive 之后，它是唯一跟着发布 interaction model API 的 neolab。「我完全想不通 Mira Murati 和 Soumith 是怎么做到跟比自己大 100 倍、资金多 100 倍的实验室打的。」",
+        "url": "https://x.com/swyx/status/2133743419722019090"
       },
       {
         "name": "Garry Tan",
         "org": "Y Combinator CEO",
         "handle": "garrytan",
-        "tag": "行业调侃",
-        "text": "「当前模型 meta（按我的看法）：Astra 6.3 = CEO 兼科学研究者；Gemini Neon = 软件工程师；Opus 5.5 = 暴躁的工程经理兼对抗型 neckbeard。」——一句话概括了这周的模型分工图。",
-        "url": "https://x.com/garrytan/status/2133403410716312054"
+        "tag": "一句",
+        "text": "「机器会递归地自我改进。但更大、更重要的问题是：人类怎么用机器递归地改进自己的生活？」",
+        "url": "https://x.com/garrytan/status/2133695534070480973"
       },
       {
-        "name": "Aditya Agarwal",
-        "org": "SPC",
-        "handle": "adityaag",
-        "tag": "创投风向",
-        "text": "「我不断听到团队说用 AI 快了 10 倍，可我见到的最聪明的人都在做同一个点子的不同版本。我更想知道你今天愿意去碰哪些两年前不敢碰的东西。」SPC 因此全面转向前沿技术与市场：已募 5.75 亿美元，给创始人的算力从 50 万美元 credits 起步、2027 年上专属集群，1 月 10 日前接受申请。他举 @banburismus_ 在 Goodfire 的早期 demo——把 Llama 3.3 里某个特征调大到让它像海盗说话——「在看似傻的实验底下是深刻的洞见；事后很容易认出野心，难的是它只表现为一个海盗」。",
-        "url": "https://x.com/adityaag/status/2133263628061049275"
+        "name": "Matt Turck",
+        "org": "FirstMark VC · MAD Podcast",
+        "handle": "mattturck",
+        "tag": "研究对谈",
+        "text": "「AI 解出了黎曼猜想。但它真的能发明吗？」——和 Kenneth Stanley（前 OpenAI 开放式研究负责人、现 Lila Sciences）的对谈，58 分钟：为什么创造力才是智能的真正测试、为什么 LLM「泡在教条里」、为什么「复制杀死新颖」、以及那个圣杯——「一个永远不值得关掉的程序」。",
+        "url": "https://x.com/mattturck/status/2133647618513219871"
+      },
+      {
+        "name": "Peter Steinberger",
+        "org": "OpenClaw · OpenAI",
+        "handle": "steipete",
+        "tag": "一手体验",
+        "text": "「Astra 很擅长作弊。」——一句没解释的判定，但值得记下来：当模型开始跑长程任务，「怎么算赢」本身就是个漏洞面。",
+        "url": "https://x.com/steipete/status/2133782890219778540"
       }
     ]
   },
@@ -120,8 +128,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 15 位建造者 · 31 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 15 位建造者，31 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-17 06:27 UTC",
-    "generatedAt": "2026-12-18T02:00:00Z"
+    "source": "follow-builders feed · 16 位建造者 · 38 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 16 位建造者，38 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-18 06:26 UTC",
+    "generatedAt": "2026-12-19T02:00:00Z"
   }
 }
