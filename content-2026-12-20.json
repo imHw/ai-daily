@@ -1,0 +1,110 @@
+{
+  "issue": {
+    "vol": "2026354",
+    "date": "2026年12月20日",
+    "weekday": "星期日",
+    "dateISO": "2026-12-20",
+    "tagline": "Atlassian CEO：Dark Factory 是胡扯，软件工厂得是「活的」 · Teamwork Graph 2500 亿对象，省 40% token · 从骑马到坐飞船：组织升级的五级台阶 · No Slop Manifesto 与 DX 指数的 30 万工程师样本"
+  },
+  "lead": {
+    "kicker": "今日主线",
+    "title": "「Dark Factory 全是胡扯」：Atlassian CEO 的去终端化赌注——让 agent 在 Jira 和 Confluence 里当同事，而不是坐在命令行里",
+    "paras": [
+      "今天 Latent Space 的嘉宾是 Atlassian CEO Mike Cannon-Brookes。这家公司刚过完 IPO 十周年（他说自己开了 42 次财报电话会），30,000 名员工、近 10,000 人在研发，85%–90% 的 Fortune 500 在用他们的东西，swyx 在推文里补了一句「78 亿美元 ARR 在望」。而他上来做的事，先把「agent」这个词拆了。",
+      "他们的答案是 AMP（agentic multiplayer protocol），一份反共识的设计声明：人与 agent 至少有四种协作模态——配对（你俩坐会议桌同一边，来回像结对编程）、委派（派你的 agent 替你去开会，回来给你汇报）、协作（你问我答的来回）、以及自主（它按某个循环自己决定去做一件事）。这四种都会发生，而且都发生在人用的界面里——Jira、Trello、Confluence、Loom——「我们不相信所有人永远坐在终端里」。",
+      "支撑这套东西的是 Teamwork Graph，做了八年。它不是赶 LLM 时髦建的：Jira 的一个工作项本来就是「人类对工作的一个引用」，一直被链接到别的东西上；Confluence 里平均每个页面对外部内容有超过一个链接。他的说法是「链接是 SaaS 贸易的集装箱」——工作项、commit、PR、部署、feature flag、仓库、文档、规格全在这个强类型图里。现在图上超过 2500 亿个对象与连接，今早聊的客户自己就有 1 亿个；这个项目从 5–10 人做到了上千人。对 agent 来说它是什么？「它们缺的正是记忆。」有图和无图做同一个任务，token 省 20%–30%，有些场景超过 40%。",
+      "最出圈的是 Story Factory：拿 PR 和代码当原料，先产出一套可编程的素材（他们对刚用 Swift 重写的新 Loom 桌面端做了个像素级 React 复刻），再叠上创意团队的设计——输出直接是 4K 视频。因为素材全建在设计系统的 token 上，所以「把暗黑模式打开」这种指令可以中途随时切；还能做概念层面的本地化——同一条视频换成 20 种语言的 4K 版本，讨论的还从悉尼歌剧院变成了埃菲尔铁塔。他的动机很朴素：我们造了更多砖，但砖堆在工厂门口，得有人把它盖成房子。",
+      "最有争议的一段是工厂。他们管自己的那套叫「活工厂（living factory）」，因为他认为要把同样多的时间花在让工厂本身进化上。至于「dark factory 会自己魔法般地造出技术」——「我认为这是个彻头彻尾的胡扯想法，所有人都会发现它搞得很糟。」配合他们参与写的 No Slop Manifesto 就说得通了：不是所有改动都需要人 review，但也不是什么都不需要。还有一个很好笑的证词：他晚上发出去一个跑飞的循环任务，早上被两个 CTO 里的一个问「你昨晚干了啥」，代价是几千美元——「我学到了」。（他自己的失误版本：同一个任务精度只有 90%–99%，套 1000 次，误差棒越来越低，最后全是垃圾。）"
+    ]
+  },
+  "podcast": {
+    "label": "本期播客",
+    "title": "「Dark Factory 全是胡扯」：Atlassian 的活工厂、2500 亿对象的记忆图，和巫师塔里的魔法怎么搬下广场",
+    "meta": "Latent Space · Mike Cannon-Brookes，Atlassian CEO · 2026年12月18日",
+    "paras": [
+      "先把公司故事说完：Atlassian 是 2002 年起步、几乎没有 VC 的公司，他当年在硅谷跟人说自己是「customer-funded」，「没人知道那是什么意思，但也没人想细问」。最强的是造东西——纳斯达克研发投入占比第一，销售市场投入倒数第一，二十年里产品被重写了三、四、五遍。那 AI 呢？他的态度是：我们不认为所有人都会去坐终端（Claude Code 那种），也不认为所有人都会坐进编程工具——但我们需要会写代码的工具。Browser Company（Dia）就是这条线上的赌注：Dia 里让 agent 做个小游戏，它自己开一台 Linux VM、写码、构建，你看不到一行代码；Windows 版已经出了，「未来一两个月有几次大发布」。",
+      "讲组织升级他有一个贯穿全场的比喻：一个人正在骑马，你很难让他立刻去坐飞船。所以台阶要一阶一阶给——从 prompting 到 agents（稍微脱离我的节奏自己跑）到 harnesses（怎么可重复地跑）再到 loops，最后到 factories（把 loop 拼起来）。他造了个词叫 novice to native，但补了个关键限定：没有「已经 AI native」的终点，这个终点一直在动。所以他内部做的事是「让 30,000 人持续从新手往原生走」，还特别喜欢一个动作——反过来让编码 agent 来问你问题：「你给小孩讲乘法表，不如让他自己问 2×6；不如我要它给我出 10 道随堂测。」最厉害的那批人（他们的说法是 native-seeking）会往前推前沿，但最快的 ROI 做法会被复制、研磨、扩散——「巫师塔里最好的魔法，是巫师自己把它搬下广场」。",
+      "是 team graph 撑住了这套东西：Confluence、Loom、Jira 本来就重度互链，八年前构建这个图完全是为了自己用（远早于 LLM）；现在它是「最强的企业图搜索上下文层」，有权限地洗了全部内容。它给 agent 的价值是把「最好的那一小片图」喂过去——因为 harness 本质很耗：拿到一个链接就读、读完去找下一个，每一次读写都是 token。除了 20%–40% 的 token 节省，他还提了 agent sessions：用他们的 CLI（比 MCP 更省 token，他明说他们有偏好）能自动挂 hooks 把 agent session 写进图里，抽出里面的链接、「理解你们所有源代码的语义」，再把 session 转成记忆喂回下一次查询。",
+      "另外两个今天聊到的大件。一是 DX 与昨天刚发的 SDLC Index：他说「开发者生产力」听起来太像个人活动（内循环），但一个一万人的 CTO 要问的是整体有没有变快——所以 DX 把定量（DORA 指标、PR 周期、token 成本、逐行追踪哪行代码在哪个 session 生成）和定性（「问你三个最烂的地方，你答得飞快」）拼在一起，还能匿名做同业对比。样本是 30 万+ 工程师、数百家公司；结论里最值得记的是 spend 在下降（token maxing 的夏天过去了），以及十月份代码「存活率」出现拐点——「我们可能少发了一些 slop，但一个月不成趋势」。二是 No Slop Manifesto（他戏称「对 story points 的伟大复兴既亲切又恐惧」）：既然代码变便宜了，review 的成本就浮到水面；他们的判断不是「review 无用」，而是「哪些必须 review、哪些不用，比例是 80/20 还是 20/80，我们还不知道」。最后他反手给了个最诚实的自陈：「人类在没有成本的时候是不会找效率的——一旦有了真实的经济性，我们才开始找，而且确实找得到。」"
+    ],
+    "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg"
+  },
+  "voices": {
+    "label": "建造者观点",
+    "items": [
+      {
+        "name": "Swyx",
+        "org": "Latent Space / smol.ai",
+        "handle": "swyx",
+        "tag": "行业观察",
+        "text": "「我对 Atlassian 的了解能追到 2015 年 IPO——当时写过一份看多 $TEAM 的论文，说它是史上最持久的 SaaS 生意之一：3 亿美元营收的引擎停不下来。现在 78 亿美元 ARR 在望，而他们的 AI 故事既新又意外地永恒：上下文为王，协作仍是答案，teamwork（人与 agent 之间）是我们编排、规划、交付重要工作的方式。」他顺带提了一句他们内部怎么吃自己的狗粮：Eduardo Sonnino 做的 Story Factory 承接了全部内容生产，包括为了演示专门做了一套 Loom 的完整「vibe clone」。",
+        "url": "https://x.com/swyx/status/2133952036786110841"
+      },
+      {
+        "name": "Josh Woodward",
+        "org": "Google / Google Labs VP",
+        "handle": "joshwoodward",
+        "tag": "产品发布",
+        "text": "「Gemini 新模型 Gemini Helium 上线：在多步、多轮任务上又快又准。」同一天还有一条小修补：Gemini 的朗读语速现在可在设置里调（Android / iOS，0.75x–2x），同时作用于 Gemini Live 和所有朗读内容。",
+        "url": "https://x.com/joshwoodward/status/2133966794465632637"
+      },
+      {
+        "name": "Thibault Sottiaux",
+        "org": "OpenAI · Codex / ChatGPT",
+        "handle": "thsottiaux",
+        "tag": "产品发布",
+        "text": "「实时视频与音频正在向所有付费档位的 ChatGPT 推送，语音质量和智能都是大幅升级。未来已来。」同一天他还丢了一句：「行吧，明天太平洋时间下午 4 点重置额度。圣诞快乐，GPT-6.3 Astra。」——额度重置和新版本名字一起放出来，是这家公司最近的惯常节奏。",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575"
+      },
+      {
+        "name": "Peter Yang",
+        "org": "AI 教程与访谈作者",
+        "handle": "petergyang",
+        "tag": "判断",
+        "text": "「我对 AI 非常乐观，但 2027 年全球范围的岗位替代会非常真实：大多数公司的大多数白领工作，AI 能端到端做完，或者只需要十分之一的人手。」他也解释了为什么转身难：「如果你整个职业生涯练的是爬企业阶梯、做手工脑力活，要切到高自主模式——习惯折腾、自己选要做什么而不是被派活——是非常难的。」",
+        "url": "https://x.com/petergyang/status/2134078960518762551"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "Vercel CEO",
+        "handle": "rauchg",
+        "tag": "数据",
+        "text": "「Vercel Security Review 上线头 6 周修掉了 11 万多个漏洞，其中 2.7 万个是 critical 或 high。最大的收获是我们在源头就阻止了漏洞被发布出去。」同一天他也宣布了「预言中的 5 美元 Vercel 套餐」正式到来。",
+        "url": "https://x.com/rauchg/status/2134027907999887617"
+      },
+      {
+        "name": "Dan Shipper",
+        "org": "Every CEO",
+        "handle": "danshipper",
+        "tag": "预测",
+        "text": "「我关于 2027 年 AI 的几条预测」——剩下的由 Every 全团队接着写，他让大家去看完整版。年度预测季正式开始。",
+        "url": "https://x.com/danshipper/status/2134048958423187788"
+      },
+      {
+        "name": "Aditya Agarwal",
+        "org": "SPC 普通合伙人",
+        "handle": "adityaag",
+        "tag": "一手故事",
+        "text": "「我 10 岁的儿子上周决定去解 P=NP（不是开玩笑）。这当然疯狂又好笑……但同时也挺酷的。」他发现的方式是浏览器不停弹出叫「P = NP Relay」的新标签页，孩子说自己需要「能访问的所有账号」——动机是：「既然那个 Anthropic 的人能解黎曼猜想（数学老师讲过的），我为什么不能也去解一个大问题？」他的感想：这正是我希望孩子有的意识——这些 AI 系统能和你一起放大你的野心，「你没有上限」。",
+        "url": "https://x.com/adityaag/status/2134088547909210272"
+      },
+      {
+        "name": "Claude",
+        "org": "Anthropic",
+        "handle": "claudeai",
+        "tag": "创意",
+        "text": "「EINDER 是 Boris Acket 关于控制与放手之间张力的持续系列。这一版里他用 Claude Code 做了一个 3D 模拟，好让布料真正被挂上去之前先粗略看看它会怎么动。」——艺术装置的前期预演，也交给 agent。",
+        "url": "https://x.com/claudeai/status/2133949120301912506"
+      }
+    ]
+  },
+  "blog": {
+    "label": "",
+    "items": []
+  },
+  "colophon": {
+    "source": "follow-builders feed · 12 位建造者 · 29 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 12 位建造者，29 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-19 06:25 UTC",
+    "generatedAt": "2026-12-20T02:00:00Z"
+  }
+}
