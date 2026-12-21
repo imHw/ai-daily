@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月21日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026355</span><span>2026年12月21日 · 星期一</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Sail CEO：算力不是商品，瓦特也不可互换 · 2028 年推理大半跑在非 NVIDIA 芯片上 · 前沿模型流量占比从 70% 掉到 30%，收入却正好相反 · 架构又重要了：OpenAI 与 Anthropic 都在晒 loss 曲线</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「我们不去抢每兆瓦赚多少钱」：Sail CEO 拆解算力市场——五层中间商、200 家小云，和 20°C 与 45°C 冷却水的差别</h1>
+      <p>今天是 Unsupervised Learning 第 100 期，Redpoint 的 Jacob Effron 和 Renee Shah 一起请来了 Sail 的 CEO Neil Movva——他早年在 NVIDIA 做 GPU 和 kernel，自称最擅长回答「现在算力市场到底什么状况」这种问题。节目的起点很直白：中期选举之后，所有人都在问两件事——美国建数据中心还建得下去吗？算力价格是不是开始往下走了？</p>
+          <p>他的回答分两截。第一截是政治：在人口中心旁边盖大厂房已经很不受欢迎，2027 年之前拿过批的项目照旧推进，但任何新增供给都很悬。行业的反应是「变得不那么显眼」——模块化数据中心，把园区推到没人愿意住的土地边角去，因为「这比拿政治批文容易」。第二截是价格：最坏情况下，一夜之间 20% 的 NVIDIA 芯片需求会消失（某个不再能买的客户类别）；坊间传「马来西亚一夜之间多出一万张 GB300，没有买家，来紧急竞标吧」。但他看到的现实是：未来三年合约的报价没降，反而还在涨。</p>
+          <p>真正好笑也最真实的，是这个市场的交易方式：深夜的 WhatsApp 群、必须见面看对方眼睛建立信任，以及那句「基本上，在你把 3000 万美元打出去之前，什么都不是真的」。每被推来一个集群，他们默认命中率低于 20%；敢有最多五层中间商一层层抽 5% 的价差；判断对方真假的办法是问几个 InfiniBand 的技术问题，或者「直接上飞机去看机柜」。而且几乎所有集群都要在交付预期里加两三个月——新公司如果把这笔学费算错，就只能在应急市场被宰到每 GPU 小时 2–3 倍，「种子轮能被一口吃光」。</p>
+          <p>然后是全场最重要的那张财务表：他明确宣布自己不打「每兆瓦赚多少美元」这一仗——Anthropic 一兆瓦一年能做到 1 亿美元，Sail 做开源模型只有 3000 万，他不打算追，也不会追。他把力气放在「不一样的兆瓦」上：一个 1 吉瓦的园区盖不起来，那就把一千个 1 兆瓦的站点散到美国中西部的农场上，因为「瓦特不是可互换的」；芯片端则可以「把现代架构往回移植」到美国现有的 7 纳米级老工艺上，每瓦性能差两倍，但「如果你有翻倍的供给，那也行了」。公司的自我定位只有三个字：token 工厂——「我们不让任何一块 GPU 烂在盘子里」，效率就是道德上的善。</p>
+          <p>那这个市场靠什么没崩塌？他给 NVIDIA 记了一功：老黄打的是五年十年的仗，不愿让超大规模云和 labs 把全世界的供给吸干，所以「可能只有一半」的算力流向大玩家，剩下的散给上千家「夫妻黑店型」小云（一个千卡集群大致是 7500 万到 1 亿美元的票，对应 25% 的年化回报，对某类资金相当有吸引力）。他也承认这是有时限的：NVIDIA 完全可以把价格翻倍（中国买家其实已经付了将近两倍），它只是主动把时间买给了 AMD、Intel、Trainium、TPU 这些备用选项——「到 2028 年，推理的大头会跑在非 NVIDIA 芯片上」。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>算力的地形图：谁在卖、谁在买、谁会被洗掉——Sail CEO 的七个判断</h2>
+      <div class="meta-line">Unsupervised Learning · Neil Movva，Sail CEO · 2026年12月17日</div>
+      <p>先给这张地图分层。最上层是一张芯片的三个轴——FLOPS、显存带宽、scale-up 网络。「很难三者都做好，NVIDIA 做到了，它是一颗非常均衡的芯片」；挑战者通常只能在其中一两轴赢，而 Sail 的思路是用拼图（mosaic）让不同强项的芯片互相补位，因为推理本来就可以拆开跑。第二层是这些芯片自己：Cerebras 有最好的每 token 带宽，但代价是每片晶圆只有约 50GB 内存，一个 5 万亿参数的模型哪怕量化到 4 位也要五十片晶圆，只能走流水线并行——「没有任何一个 token 在体验每秒 exabyte，你只是在纸面上乘了个数」。而且它得用 20°C 的冷水，NVIDIA 最新机柜的进水温度是 45°C，改造成本的差距是实打实的。他对纯 SRAM 路线看空，因为「SRAM 不缩放了」。</p>
+          <p>第三层是新云（neocloud）。他点名说：CoreWeave 和 Nebius 被低估了，「认为这一行是大宗商品的人，根本不懂建数据中心有多难」；而小的那批，麻烦在买方信用——很多新云的客户本身够不上投资级，于是「对手方风险很高，其中很多可能就直接死掉」。他对推理服务的商业模式也有一条硬规矩：只按 token 卖，绝不卖「这个集群有多少张 B300 归你」——那等于把自己锁死，而「推理应该流向出价最低的地方」。</p>
+          <p>关于 OpenRouter 那一摊，他说得非常不客气：那是一片「黑暗森林」——同一个 DeepSeek 模型上有五十家供应商，有人根本不在乎毛利，「如果你的竞争对手成本是零，你没戏」；行业前几个月还出过「宣称 ZDR（零留存）其实不是」的信任危机，而字节跳动这类公司实际上是很多虚拟品牌的底层上游；于是路由器们开始搞带 KYC 的审计联盟。可靠性也不是随便能做：GPU 的故障率比任何 CPU 服务都高，机柜功率从五年前的 20 千瓦量级涨到 Rubin 时代的 200 千瓦，液冷在五年前还是「非要不可时才碰」的东西。他的结论是这行最后拼的还是人——「可靠的分布式系统，是软件工程最后的一块堡垒」，因为它在生产规模之前根本没法验证；他们自己已经把推理引擎做形式化验证，「有点像五年前问『你的测试覆盖率是多少』」。</p>
+          <p>几个反共识的观点值得单独记。一是关于「AI 自己设计芯片会让 NVIDIA 归零」（他说的是 Leopold 那封信）：他认为芯片设计从来不是瓶颈——NVIDIA 一年只流片一次，一次几亿美元，错了要等下一年，这不是一个能被自我改进 AI 快速迭代的「可验证领域」；而且架构高度收敛（systolic array + 显存加速器 + 矢量核），「真正的 IP 在于流片别出错、编程模型别疯、机架级设计，还有融资」；至于 OpenAI 的 Jalapeno，「Broadcom 的作用被低估了」。二是关于中国：华为一套 pod（约等于 NVIDIA 八排机柜、1 兆瓦）要 5 兆瓦，能效差一大截，连网络成本都是平方级——「但这些都是可以克服的问题」；GLM 5.4 已经在华为芯片上训练，下一版 DeepSeek 也是，「没有任何宇宙法则能阻止他们走到那一步」，所以 Jensen 的策略（让他们买 NVIDIA，把自研芯片的经济动机往后拖）是对的。三是关于算力交易市场：算力既不线性也不可物理交割，集群规模的连续性和 SLA 的形态都标准化不了，所以这还是个「婴儿期」的品类；而 Sail 的定位是做那个「极度流动的买方」——「我们是算力秃鹫，专捡别人吃不下的供给，给市场当地板价」。</p>
+          <p>最后是两个收尾的答案。问「过去三到六个月你改变了什么看法」，他说是 scale-up 网络的重要性：公司起步时认为世界早晚全部走向异步、低速、不需要高带宽，「现在我们放松了一点——速度区间的两端都要覆盖，先接住人现在的位置，再用经济性把他们拉去异步」。问「最让你兴奋的趋势」，他说是预训练又热闹起来了：OpenAI 和 Anthropic 都在公开自己的 loss 曲线，「架构重新变得重要了」，而一个工程师的梦想就是让模型和芯片协同设计——在给定的算力和能源里多榨出一点。至于模型现在最烦人的地方，他的说法很像《三体》：不是会不会撒谎，而是「太轻信、有确认偏误，你说什么它都信」——所以让它分拣收件箱时，一封来路不明的活动邀请，它也会劝你去。他顺带把「前沿模型正在拉开差距」的恐慌批了一顿：散布「RSA 已经被攻破」这种含糊传言的人对 AI 的公关没有任何帮助，而「我们建了上帝，而且只给我们自己用」这种叙事，「我们一直相当公开地反对」。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=1MBBvIXVrUQ">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">「一个 AI 味很足的团队从零设计 agent 工作流，和在一个复杂的老企业里改工作流，差距大得惊人。」他说两年前这种差距是 10–20% 的生产力，现在「大概是 10–20 倍」：大公司的流程必然跨部门，把 agent 嫁接上去往往只是把原来的步骤逐个加速，瓶颈本身不随模型变强而变强；而从零设计时可以决定「哪些环节由谁负责、甚至不需要人」。「后者可能带来 2 倍产出，但不太可能让流程变成 10 倍，更关键的是它没法跟 AI 的进步同速复利。」同一天他还另发一条：市场严重低估了「在企业里把 agent 跑起来」需要多少人——「现在确实是 FDE（前向部署工程师）的时代」。 <a class="read-more" href="https://x.com/levie/status/2134492217263935788" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · OpenAI CEO</span>
+              <span class="voice-tag">研究</span>
+            </div>
+            <p class="voice-quote">他只放了一条链接，指向 alphaXiv 上的论文《On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q》，摘要写的是：「我们证明对每条 Q 上的椭圆曲线，E(Q) 的秩等于 L(E,s) 在 1 处的零点阶数」——也就是千禧年七题之一 BSD 猜想里的秩等式部分。没有配文、没有解释是谁写的，这大概是这几天最安静也最重的一条推。（他另一条是「Skydive for Windows，以及假期给 Plus 用户放一些额度」。） <a class="read-more" href="https://x.com/sama/status/2134459705598894566" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「我们已在 19 个区域给 Vercel 上所有 Node.js 26.x Functions 打了补丁，不需要重新部署。」他同时感谢平台团队 7×24 守着，并放出了 Sandbox、Builds、Containers（Dockerfile）各自的缓解措施说明。（另一条是节日促销：Pro + Token Pass 十美元套餐。） <a class="read-more" href="https://x.com/rauchg/status/2134495279487549595" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">判断</span>
+            </div>
+            <p class="voice-quote">「这让我很生气：说我们造出了这么强的东西、只有我们能被信任去用它——在道德上是破产的，尤其是这同一个动作还顺手固化了你的商业位置。」他认为唯一自洽的立场是「用你怀疑别人的同等标准怀疑自己」，或者至少「让经过验证的开发者拿到和你同级的技术」。「如果你用全人类知识的总和造了一个东西，你就不能把它只留给自己，还管这叫道德。」——和今天播客里 Neil 那段「我们建了上帝但只给自己用」的批评正好互相呼应。 <a class="read-more" href="https://x.com/danshipper/status/2134325134206833023" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">判断</span>
+            </div>
+            <p class="voice-quote">「从字里行间读，AI 好像马上要让预训练变得显著更高效（更便宜），并降低进入门槛——这很让人兴奋，哪怕目前还被人把着门。」 <a class="read-more" href="https://x.com/amasad/status/2134173987920113918" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">判断</span>
+            </div>
+            <p class="voice-quote">「奇点只在私有圈子里发生，是一件非常糟糕的事。」同一天他还写了一句话：「想象一下，如果创始人和科学家们能用上 Model 7，世界会多棒。」——两条连起来读，就是对前沿能力只向少数人开放的担心。 <a class="read-more" href="https://x.com/garrytan/status/2134507027468845080" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
+              <span class="voice-tag">一手观察</span>
+            </div>
+            <p class="voice-quote">他在印度一场活动上被拉上台做快问快答，回来记了两个主题。一是恐惧：「一次次有人问怎么用 AI，可我追问他们有没有认真用过 ChatGPT／Claude，他们说用得很少。」——「有一部分是面子，有一部分是能动性。想自动化什么就问它，想让输出更好就给它看样例。别再把它当 copilot，要当 supervisor，一直推到它开始主动。」二是「AI 时代的育儿」：台下全是家长，问的是「大学还值不值、孩子该学什么」；他的答案很朴素——教他们爱学和好奇，「然后和孩子一起去学」。有位家长的家规是每晚要讲一件今天学到的事，并列出「今天问 ChatGPT 的那些问题」。 <a class="read-more" href="https://x.com/nikunj/status/2134288652058382737" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Ryo Lu</span>
+              <span class="voice-handle">@ryolu_ · Cursor 设计负责人</span>
+              <span class="voice-tag">创意</span>
+            </div>
+            <p class="voice-quote">「你现在可以走进我的屏幕保护程序了。」他做的日月潭（Sun Moon Lake）变成了一个浏览器里的开放世界多人游戏：有车、有船、真实天气、配音、支线任务、一个电台，还有装了九个应用的手机——「全部在浏览器里，用 gpt-6.3 astra 做的」。 <a class="read-more" href="https://x.com/ryolu_/status/2134499713105920390" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 14 位建造者 · 29 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 14 位建造者，29 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-20 06:25 UTC<br>
+      生成于 2026-12-21T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
