@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月23日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026357</span><span>2026年12月23日 · 星期三</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">YC 九个月写了四百万行代码 · 0 到 200 万 ARR 只要三个月 · 每个为人类做的产品都值得为 agent 重做一遍 · 「护城河」想得太多了</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「九个月写了四百万行代码」：Jared Friedman 谈 YC 如何把自己变成一家 AI 原生软件公司</h1>
+      <p>这期 Forward Deployed 请来的是 Jared Friedman——Y Combinator 合伙人、Scribd 联合创始人，也是 YC 软件团队实际的负责人。他一上来就抛了个外界几乎不知道的事实：YC 内部从来就把自己当软件公司（Paul Graham 2007 年写的第一行代码就是 Hacker News），但从 2007 到 2025 年总共只写了不到一百万行；而 2026 年这九个月，一口气冲过四百万行——「过去九个月写的代码，比前二十年加起来还多」。转折点他说得很具体：2025 年圣诞假期 Claude Code 突然变得极好，所有人放假在家写代码，一月复工「像进了一个新世界」，终于不用雇 500 个工程师也能实现「大量造软件、然后免费送人」的野心。当年他刚进 YC 时团队只有 Gary Tan 一个人，到 2025 年才涨到十来个。</p>
+          <p>那条「代码量曲线」的推文被全网嘲了一周，说都是 vibe code、不是真代码。他的回应很硬：几乎所有的软件未来都会由 AI 写出来，坚持「不是人手用胖手指敲的就不算软件」这种看法，几年后只会显得荒谬。</p>
+          <p>四百万行都在干什么？很大一块是把 YC 自己的法务与财务后台自动化——YC 是投了五千多家公司、投出去几十亿美元的投资者，每个 batch 250 家新公司要注册、分股、开户、走完公司治理和投资文件，「这是没人愿意谈、但对创始人极其头疼的事」，他们一年要干一千遍。另一块是把 Gary 早年手写的 Bookface 重做成「公司大脑」：销售 CRM、市场、招聘、法务后台一整套，最近几批公司每天拿来跑生意。指标很朴素：最新一批里有多少比例把它当成「做这件事的主要方式」。他还提到一个副产品——合伙人重新开始写代码了（Gary 今年一个人就写了几百万行）。Paul Graham 当年晚上写 Hacker News 是为了对创始人保持同理心，现在他们真的在和创始人做同一件事。</p>
+          <p>最反直觉的一组数字：pre-AI 时代，从 0 做到 100 万美元 ARR 用两年就是标准的 happy path，也就 15–20% 的 YC 公司能到；现在是「在 YC 的三个月里从 0 做到 200 万美元 ARR」，不是个例而是常态，今年夏天那批很多家都做到了，「历史上从来没有一家公司做到过，那时根本不可能」。原因有两条：一是能造得极快（大部分公司进 YC 时 V1 已经做好），二是 AI 让软件本身更值钱——agent 类公司签的合同比过去大十倍以上。</p>
+          <p>由此派生出一种心态变化：过去一次只能押一两个赌注，因为造什么东西都慢，钱烧完就没机会了；现在每个想法都可以「Yes, and」，一个 batch 里可以 pivot 很多次、ship 很多产品。他唯一没变的话还是那句老话：「做出人们想要的东西」永远是真理——AI 让「做」变容易了，但搞清楚人们到底想要什么、并且做出那个东西，依然难，依然需要很有才华的创始人。团队构成也在变：很多公司做到 1000 万美元 ARR、融完大 A 轮，团队只有四个人；而且从「两个工程师对一个 GTM」变成「两个销售对一个工程师」，因为工程师能当 100 倍用，但企业还不打算跟 AI 销售买软件。</p>
+          <p>近期 YC 压得很重的一个新方向是开源模型、后训练和自建推理。他说后训练这回真的回来了，和上一轮「Harvey 们砸钱后训练模型、结果底座涨太快钱白花」不同，这次变的是开源底座：GLM、DeepSeek 已经好到「拿一个接近前沿的模型做一点后训练，在你的场景里能超过前沿，还不用花大钱」；而且 Claude Code 或 Codex 自己就会做后训练，不用再请专家。他举的例子是给一个同人小说消费级 App 后训练「讲故事」——大厂只在乎写代码和推动递归自我改进，没人想把小说写到世界最好，这就得自己做。他顺带吐槽：现在的模型写作能力其实比一两年前退步了。至于「卖 RL 环境给实验室」这个赛道，他说每次以为要见顶都猜错了，过去两年 YC 有十来家公司一两年里做到年入几千万美元。</p>
+          <p>硬科技（hard tech）在最新一批里的占比从历史上的 5–10% 升到 20% 以上。两个例子：Boom Supersonic 用造超音速飞机引擎的本事去做天然气发电轮机卖给数据中心，用短期暴利反哺飞机，「先赚钱、顺手把引擎测试做了」；StarCloud 把 GPU 送上天——他起初觉得荒谬，后来想通：地球上空地看着很多，但都归政府管，而政府越来越不让建数据中心，「很快太空可能是唯一能建 AI 数据中心的地方」。还有一个新发现：数据中心热得要命、太空没有空气，散热反而最难。</p>
+          <p>最后是 agent 经济那段。AgentMail 给 agent 开邮箱，AgentPhone 给 agent 开手机号；Supabase 因为没给 bot 设路障，在 Claude Code 时代连着爆了两轮——「你让 agent 搭个网站，它几乎总是需要一个数据库，而 agent 能找到的最容易的数据库就是 Supabase」。他的判断是：任何为人类设计、对 agent 却不友好的产品，都值得做一个 AgentMail 版。「一旦你把 agent 当成有身份、有偏好、有自己经济的经济行为主体来想，一切会很快变得很怪。」至于「软件不值得投了」，他的反驳是：我们对护城河的执念过头了，真正起作用的护城河在早期往往根本看不见——Stripe 的产品文档全公开，理论上谁都能抄一个。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>YC 的 AI 原生转身：Jared Friedman 的六个判断</h2>
+      <div class="meta-line">Forward Deployed（Latent Space 频道）· Jared Friedman（Y Combinator 合伙人、Scribd 联合创始人）· 2026年12月21日</div>
+      <p>关于「软件公司第一次有了 COGS」那段值得单独记：他觉得 Instinct 这类消费级 agent 公司动辄融十亿，很大一部分是用来付推理费的。「几十年来软件公司第一次有了成本项」，传统 SaaS 服务用户的边际成本几乎为零，Dropbox 转卖存储都是十倍加价；但消费者 agent 要靠补贴免费用户撑着，就必须融大钱。反过来，B2B 公司像 Legora 这类单位经济很早就成立，看起来还是过去的 SaaS。</p>
+          <p>算力那段更现实：YC 和 Together AI 等伙伴搭了一个 GPU 集群给被投公司分算力，本来打算向外部创业公司开放，结果市场紧到「拿到手的容量瞬间被订光」，只好先给自家公司用。他说这不像钱的问题，「有时候你有钱也买不到」。瓶颈到处都是——台积电、ASML、数据中心用地（越来越难批，几乎每个国家都有政治阻力）、电网供电，还有变压器、电容、电池这些没人想到的高压设备全都排到很后面。他点名 Nat Friedman 和 Daniel Gross 的 Andromeda 集群是这条路线的先行者。</p>
+          <p>他关于「什么样的创始人最强」的观察也挺有料：现在的 AI 原生高手有两类，一类是从小打竞赛、20 岁上下、一上手就极其直觉的年轻人；另一类他叫「Garry Tan 型」——做了很多年工程师甚至工程经理，因为特别会管大团队，所以也特别会管大群 agent，是「千倍工程师」。他点名 Peter Steinberger（OpenClaw 作者）和 Boris Cherny（Claude Code 作者）都是这一型。他还承认自己已经不太知道 technical 怎么定义了：白板上写不出代码、但用 Claude Code 做产品极其厉害的人，算不算技术人？这类人目前「只见到零星几个」。</p>
+          <p>也有他明确不理解但放手做的事：面向 agent 的产品里，他觉得「agent 广告」大概也会出现——「agent 不看广告，那这个商业模式怎么办？」；以及被问到「AI 会怎么影响工作」，他的回答很乐观：有些事是不可化约地属于人类的，比如人就是更愿意从人那里买东西，所以 AI 销售再强，人类销售还要存在很久。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=Jb9useQG_TE">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer</span>
+              <span class="voice-tag">模型解读</span>
+            </div>
+            <p class="voice-quote">「圣诞提前到了！」他拆刚发的 Opus 5.6：内部代号是 model 6，而 model 7 离它已经不远，内部版并没有比公开模型强那么多；Sonnet 却被 Opus 的价格区间完全支配，没落在趋势线上——「TL;DR：Sonnet 是新的 Haiku，只在那种真的不太需要智力的任务（单任务成本 &lt; 1 美元）里用」。 <a class="read-more" href="https://x.com/swyx/status/2135134970553528709" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">官方宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 当天上线。同时放出的评测挺有意思：让 Sonnet 5.6 和 Sonnet 5.5 读同一批 60 张示意幻灯片上的红笔手写修改，5.6 把 1,048 处全对，5.5 错 44 处；另一条是用 Opus 5.6 建的一块 3D 机械表，用来看零件如何协同。 <a class="read-more" href="https://x.com/claudeai/status/2135145214217965960" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@bcherny · Claude Code 作者 · Anthropic</span>
+              <span class="voice-tag">一手消息</span>
+            </div>
+            <p class="voice-quote">两个实用信息：到 1 月 3 日为止 Claude Code 给到最多 2 倍用量，鼓励大家「假期用 Opus 5.6 和 Sonnet 5.6 做点好玩的东西」。另一条是他这几个月一直在想的：编程这件事、团队做事的方式、他们规划的时间尺度、敢于想的野心，都在变——「接下来是什么，由我们决定」。 <a class="read-more" href="https://x.com/bcherny/status/2135104183485501802" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 内容创作者</span>
+              <span class="voice-tag">一手评测</span>
+            </div>
+            <p class="voice-quote">三模型横评的私人结论：Opus 5.6 是他最喜欢的编码模型，写作、长任务也强，但性格有点评判感、偶尔直接拒绝做事；Astra-6.3 在 3D、动态图形、computer use 和设计上最好（自带视频与音频理解，harness 还会调 ChatGPT Images 出图）；Neon 的性格和写作最好，Gemini 多模态一如既往。如果只能选一个，他说年度模型是 Neon——因为性格和写作对他最重要。他也提醒了另一件事：个人做 App 变容易了，但纯软件从零做到生意对独立开发者比以往更难，他看到更多人靠开源当分发渠道去卖服务。 <a class="read-more" href="https://x.com/petergyang/status/2135156368684495254" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Alex Albert</span>
+              <span class="voice-handle">@alexalbert__ · Anthropic 研究员</span>
+              <span class="voice-tag">一手演示</span>
+            </div>
+            <p class="voice-quote">他给了个 Opus 5.6 一句话生成的例子：让模型做 30 秒「两辆虚构的开轮赛车在夜雨里争最后一圈、像转播镜头那样拍」——模型为了水滴在车身上的走向，自己写了一套气流仿真。他顺手公开了自己的提示词套路：给模型参考图或让它自己找参考；告诉它时间不限、可以花很多小时打磨；强调渲染、迭代、审阅要一丝不苟，最小细节都重要。警告是这很烧 token，一般挂在 xhigh 或 max effort 上过夜跑。 <a class="read-more" href="https://x.com/alexalbert__/status/2135109377476681749" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">「今年一个大的更新是：编程会变成大部分事情。」不是因为今天所有事都是代码，而是因为 AI 在代码及类代码任务上强太多，强劲的自动化激励会把别的工作一并吞掉。他列了会是 code-shaped 因此起飞更快的领域：网络安全、科研、医疗、制造、机器人、游戏、动画、影视、金融——并预测会出现一堆让这些场景更强的 agent 软件生态，甚至可能在 agent 用的软件上出现类似递归自我改进的提速曲线。 <a class="read-more" href="https://x.com/levie/status/2135220766698537062" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@trq212 · OpenAI（前 Claude Code 团队）</span>
+              <span class="voice-tag">反思</span>
+            </div>
+            <p class="voice-quote">他说自己很挣扎的一件事：以前「前 80% 容易、最后 20% 花掉全部时间但也给出全部奖赏」，高保真本身就是高意图的证明；现在他有个想法、做个原型，agent 照着走完却会在最后一公里加上自己的理解，永远不完全是他在想的那个——而且很难讲清哪部分是他的意图、哪部分只是模型自己加的。「解法当然是和 agent 一起往里收、把空白用我的意图填上，但模型和 harness 的人机工程都不支持这个，而且总有一种直接 ship 掉算了的冲动。」最后一句他留着：意图是能闻到的，人们要的其实还是那个。 <a class="read-more" href="https://x.com/trq212/status/2135125305446859146" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amanda Askell</span>
+              <span class="voice-handle">@AmandaAskell · Anthropic 哲学家 / 伦理学家</span>
+              <span class="voice-tag">产品更新</span>
+            </div>
+            <p class="voice-quote">Claude 的 constitution（宪法）更新了：新版更短，也更多覆盖了「自主行为」这类话题；她说明宪法会继续演进，并加了一个让公众提反馈的表单。 <a class="read-more" href="https://x.com/AmandaAskell/status/2135103250059989411" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@zarazhangrui · 独立开发者 · Pomelo</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">Pomelo 圣诞活动：评论区留网址加想要的改进方向，她免费帮你重做网站。也附了她总结的用法：丢一个想重做的东西（网址、HTML、PPT、PDF 都行）加一两句想要什么感觉；千万不要贴另一段 AI 写的长 prompt，Pomelo 靠视觉提示工作；至少选一个参考图（建议 2 到 5 个风格相近的）；第一次不满意就换一组参考开新会话。 <a class="read-more" href="https://x.com/zarazhangrui/status/2135148222243082495" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">判断</span>
+            </div>
+            <p class="voice-quote">「如果 ASI 让百万朵花开，而不是只开一朵呢？」他说在他看这不但可能而且很有可能——前提是我们去争开放权重、自由市场准入和竞争。 <a class="read-more" href="https://x.com/garrytan/status/2135212958137589999" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 18 位建造者 · 39 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 18 位建造者，39 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-22 06:28 UTC<br>
+      生成于 2026-12-23T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
