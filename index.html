@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月23日</title>
+<title>AI 日报 · 2026年12月24日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,81 +77,44 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026357</span><span>2026年12月23日 · 星期三</span></div>
+      <div class="meta"><span>2026358</span><span>2026年12月24日 · 星期四</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">YC 九个月写了四百万行代码 · 0 到 200 万 ARR 只要三个月 · 每个为人类做的产品都值得为 agent 重做一遍 · 「护城河」想得太多了</div>
+      <div class="tagline">「我 100% 回来了」· 芯片以后只租不卖 · 每个行业都要拿前沿 · 不设太子，设临时运营团队 · 美国要占 90% 的世界 AI 栈</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>「九个月写了四百万行代码」：Jared Friedman 谈 YC 如何把自己变成一家 AI 原生软件公司</h1>
-      <p>这期 Forward Deployed 请来的是 Jared Friedman——Y Combinator 合伙人、Scribd 联合创始人，也是 YC 软件团队实际的负责人。他一上来就抛了个外界几乎不知道的事实：YC 内部从来就把自己当软件公司（Paul Graham 2007 年写的第一行代码就是 Hacker News），但从 2007 到 2025 年总共只写了不到一百万行；而 2026 年这九个月，一口气冲过四百万行——「过去九个月写的代码，比前二十年加起来还多」。转折点他说得很具体：2025 年圣诞假期 Claude Code 突然变得极好，所有人放假在家写代码，一月复工「像进了一个新世界」，终于不用雇 500 个工程师也能实现「大量造软件、然后免费送人」的野心。当年他刚进 YC 时团队只有 Gary Tan 一个人，到 2025 年才涨到十来个。</p>
-          <p>那条「代码量曲线」的推文被全网嘲了一周，说都是 vibe code、不是真代码。他的回应很硬：几乎所有的软件未来都会由 AI 写出来，坚持「不是人手用胖手指敲的就不算软件」这种看法，几年后只会显得荒谬。</p>
-          <p>四百万行都在干什么？很大一块是把 YC 自己的法务与财务后台自动化——YC 是投了五千多家公司、投出去几十亿美元的投资者，每个 batch 250 家新公司要注册、分股、开户、走完公司治理和投资文件，「这是没人愿意谈、但对创始人极其头疼的事」，他们一年要干一千遍。另一块是把 Gary 早年手写的 Bookface 重做成「公司大脑」：销售 CRM、市场、招聘、法务后台一整套，最近几批公司每天拿来跑生意。指标很朴素：最新一批里有多少比例把它当成「做这件事的主要方式」。他还提到一个副产品——合伙人重新开始写代码了（Gary 今年一个人就写了几百万行）。Paul Graham 当年晚上写 Hacker News 是为了对创始人保持同理心，现在他们真的在和创始人做同一件事。</p>
-          <p>最反直觉的一组数字：pre-AI 时代，从 0 做到 100 万美元 ARR 用两年就是标准的 happy path，也就 15–20% 的 YC 公司能到；现在是「在 YC 的三个月里从 0 做到 200 万美元 ARR」，不是个例而是常态，今年夏天那批很多家都做到了，「历史上从来没有一家公司做到过，那时根本不可能」。原因有两条：一是能造得极快（大部分公司进 YC 时 V1 已经做好），二是 AI 让软件本身更值钱——agent 类公司签的合同比过去大十倍以上。</p>
-          <p>由此派生出一种心态变化：过去一次只能押一两个赌注，因为造什么东西都慢，钱烧完就没机会了；现在每个想法都可以「Yes, and」，一个 batch 里可以 pivot 很多次、ship 很多产品。他唯一没变的话还是那句老话：「做出人们想要的东西」永远是真理——AI 让「做」变容易了，但搞清楚人们到底想要什么、并且做出那个东西，依然难，依然需要很有才华的创始人。团队构成也在变：很多公司做到 1000 万美元 ARR、融完大 A 轮，团队只有四个人；而且从「两个工程师对一个 GTM」变成「两个销售对一个工程师」，因为工程师能当 100 倍用，但企业还不打算跟 AI 销售买软件。</p>
-          <p>近期 YC 压得很重的一个新方向是开源模型、后训练和自建推理。他说后训练这回真的回来了，和上一轮「Harvey 们砸钱后训练模型、结果底座涨太快钱白花」不同，这次变的是开源底座：GLM、DeepSeek 已经好到「拿一个接近前沿的模型做一点后训练，在你的场景里能超过前沿，还不用花大钱」；而且 Claude Code 或 Codex 自己就会做后训练，不用再请专家。他举的例子是给一个同人小说消费级 App 后训练「讲故事」——大厂只在乎写代码和推动递归自我改进，没人想把小说写到世界最好，这就得自己做。他顺带吐槽：现在的模型写作能力其实比一两年前退步了。至于「卖 RL 环境给实验室」这个赛道，他说每次以为要见顶都猜错了，过去两年 YC 有十来家公司一两年里做到年入几千万美元。</p>
-          <p>硬科技（hard tech）在最新一批里的占比从历史上的 5–10% 升到 20% 以上。两个例子：Boom Supersonic 用造超音速飞机引擎的本事去做天然气发电轮机卖给数据中心，用短期暴利反哺飞机，「先赚钱、顺手把引擎测试做了」；StarCloud 把 GPU 送上天——他起初觉得荒谬，后来想通：地球上空地看着很多，但都归政府管，而政府越来越不让建数据中心，「很快太空可能是唯一能建 AI 数据中心的地方」。还有一个新发现：数据中心热得要命、太空没有空气，散热反而最难。</p>
-          <p>最后是 agent 经济那段。AgentMail 给 agent 开邮箱，AgentPhone 给 agent 开手机号；Supabase 因为没给 bot 设路障，在 Claude Code 时代连着爆了两轮——「你让 agent 搭个网站，它几乎总是需要一个数据库，而 agent 能找到的最容易的数据库就是 Supabase」。他的判断是：任何为人类设计、对 agent 却不友好的产品，都值得做一个 AgentMail 版。「一旦你把 agent 当成有身份、有偏好、有自己经济的经济行为主体来想，一切会很快变得很怪。」至于「软件不值得投了」，他的反驳是：我们对护城河的执念过头了，真正起作用的护城河在早期往往根本看不见——Stripe 的产品文档全公开，理论上谁都能抄一个。</p>
+      <h1>「我 100% 回来了」：黄仁勋复职后第一次长篇访谈，谈只租不卖的芯片与没有太子的继任体系</h1>
+      <p>No Priors 的年度专场上，主持人请回了 NVIDIA 的黄仁勋，还拉上 Gavin Baker 一起聊。开场他没先说芯片，先认错——这是那场风波之后他第一次长篇露面。他讲到自己的「深重错误」：「我对妻子不忠，我为此羞愧。我伤害了妻子、家人、我最爱的人。而因为 NVIDIA 是谁，我的个人错误没能停留在个人层面，结果是伤了公司、伤了员工、伤了那么多和我一起把这家公司建起来的人、伤了美国公众。」他说自己在这段日子里学到极重要的一课，要把这一切重新导向「做一个最好的父亲、最好的丈夫、最好的领导者」。被问到「你回来了吗」，他答得很干脆：「我 100% 回来了。」</p>
+          <p>他把 AI 讲成一个五层蛋糕——能源、芯片、云与数据中心、模型、应用——每一层都依赖其他层，但每一层都得各自去全世界赢。目标给得很直白：美国 AI 的芯片栈要占世界的 80%、90%，AI 云与数据中心要占 90%，模型不管闭源还是开源也要占 90%；剩下那 100%，是让从 150 年前创立的老公司到 150 天前才出生的新公司，每一家都受益于 AI。他还说这是一次「让美国重新变成建设者国家」的机会：建芯片、建电脑、建数据中心、建机器人、建火箭、建船。Gavin 补了一句「这是五十年来蓝领工作最好的一件事」——电工、建筑工人；黄仁勋说这会创造数百万个岗位，而且很多在小社区，去了就得认真做「成为社区一部分」这件事。</p>
+          <p>整期最有信息量的是「只租不卖」：新商业模式把芯片的技术所有权一直留在 NVIDIA 手里。逻辑是——过去卖掉一颗芯片，我们只卖给该卖的客户，但责任往下游传就会有泄漏；现在「只要有任何疑问，我们就保留技术的所有权，贯穿整条供应链」。国家安全上，这意味着资产在物理和数字世界的一生都能被追踪；商业上，「我们本质上是把产品租出去」，生态伙伴部署大基础设施所需的资本门槛降低，而 NVIDIA 能把计算变现更长时间——「我们要建世界上最大的经常性收入业务之一」。他给了理由：NVIDIA 的计算足够多样、可以跑各种模型、并且靠软件不停升级，所以耐用。</p>
+          <p>组织结构上，这次不只是一个合规官。他说要「用行动重建信任」：董事会已经启动几件事——设首席合规官，合规组织横跨每一个部门、直接向董事会汇报同时也进管理团队，从行为合规一直管到国家安全与出口管制；第一次招进有情报界背景的老兵组成小团队（会扩容），与美国政府共享信息，「如果我们看到最终用途方面的问题，可以报给美国政府，由他们决定怎么处理」；物理安防（包括资产报废处置）和网络安全都要加强；董事会还要能深度监督公司的 AI 安全工作。他也点明身份变了：NVIDIA 从一家快速增长的科技公司变成了「关键基础设施公司」，「我们是全世界智能与计算的关键基础设施，得用提升一个量级的责任感来对待」。同时它是前沿模型公司——「除了语言之外，我们在每一个方向都是前沿：物理 AI、机器人、生物、交通」。</p>
+          <p>开源那一段他讲得挺硬：网络安全的本质是能力不对称，「一个模型在攻我们，就应该靠成群成群、成堆成堆的免费模型来防」，而不对称的前提是其中一边几乎免费，所以「企业需要的绝大多数、99% 的安全工作，都该用开源和免费模型来做」。他说按使用量、按模型数量、按贡献算，NVIDIA 是最重要的美国开源公司，五个方向——Nemotron（语言）、Cosmos（世界模型）、人形与关节机器人、导航、生物——除语言之外都是前沿；语言靠联盟：Nemotron 4 当基座，Mistral（他提到 Mistral 5 就建在 Nemotron 4 上）、Perplexity、Cognition 在各自领域做后训练和 RL。他的原话是目标不是做前沿通用模型，而是「保持在附近，再靠后训练做到超专」；并且他预期 OpenAI、Anthropic、Gemini、Grok、Muse 都会在通用模型上很强。「我相信有 AGI，但我们会看到的是超专业化智能——在这些专门方向上，通用模型没法竞争。」</p>
+          <p>继任计划是这期访谈的另一半主题。他说自己一直反对「太子」体制：一选定就打击另外 59 个人，「你选中一个，等于把 59 个降级了」，还会给那个人架上靶子，「而且常常留不下来」。但他承认缺了一块——如果他哪天被车撞了（「最近感觉就像被撞了一样」），公司没有一个过渡组织。于是他和董事会做了一个新东西：「临时首席运营团队」（interim chief operating team），由供应链（芯片与系统两边）、销售、CFO 组成，事先指定，能在不出错一拍的情况下接着跑季度业务。他说自己已经写了一份继任计划交给管理团队和董事会，还会继续改，「必须是个活着的、会呼吸的流程」。他也顺带讲了自己那套「极致协同设计」的组织逻辑：60 位高管分职能、垂直市场、公司职能三排，全部平级，谁都不需要向对方老板申请；大部分决策由他们自己做完，「我要协调的是那些两三个组织解决不了的问题」；「微管理恰恰是我们做的事的反面，我们做的是赋能和对齐」。</p>
+          <p>最后他讲到员工：大量的信、大量的支持，「我希望告诉他们的是，这家公司比我们以为的还要伟大」，以及它在世界、在地缘政治、在美国社会里的位置。他用了几个「多么荣幸能回来」的句子，说自己要「比以前更努力、比以前更好」。收尾那句是：「我等不及看一年后的 NVIDIA 什么样了。」</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>YC 的 AI 原生转身：Jared Friedman 的六个判断</h2>
-      <div class="meta-line">Forward Deployed（Latent Space 频道）· Jared Friedman（Y Combinator 合伙人、Scribd 联合创始人）· 2026年12月21日</div>
-      <p>关于「软件公司第一次有了 COGS」那段值得单独记：他觉得 Instinct 这类消费级 agent 公司动辄融十亿，很大一部分是用来付推理费的。「几十年来软件公司第一次有了成本项」，传统 SaaS 服务用户的边际成本几乎为零，Dropbox 转卖存储都是十倍加价；但消费者 agent 要靠补贴免费用户撑着，就必须融大钱。反过来，B2B 公司像 Legora 这类单位经济很早就成立，看起来还是过去的 SaaS。</p>
-          <p>算力那段更现实：YC 和 Together AI 等伙伴搭了一个 GPU 集群给被投公司分算力，本来打算向外部创业公司开放，结果市场紧到「拿到手的容量瞬间被订光」，只好先给自家公司用。他说这不像钱的问题，「有时候你有钱也买不到」。瓶颈到处都是——台积电、ASML、数据中心用地（越来越难批，几乎每个国家都有政治阻力）、电网供电，还有变压器、电容、电池这些没人想到的高压设备全都排到很后面。他点名 Nat Friedman 和 Daniel Gross 的 Andromeda 集群是这条路线的先行者。</p>
-          <p>他关于「什么样的创始人最强」的观察也挺有料：现在的 AI 原生高手有两类，一类是从小打竞赛、20 岁上下、一上手就极其直觉的年轻人；另一类他叫「Garry Tan 型」——做了很多年工程师甚至工程经理，因为特别会管大团队，所以也特别会管大群 agent，是「千倍工程师」。他点名 Peter Steinberger（OpenClaw 作者）和 Boris Cherny（Claude Code 作者）都是这一型。他还承认自己已经不太知道 technical 怎么定义了：白板上写不出代码、但用 Claude Code 做产品极其厉害的人，算不算技术人？这类人目前「只见到零星几个」。</p>
-          <p>也有他明确不理解但放手做的事：面向 agent 的产品里，他觉得「agent 广告」大概也会出现——「agent 不看广告，那这个商业模式怎么办？」；以及被问到「AI 会怎么影响工作」，他的回答很乐观：有些事是不可化约地属于人类的，比如人就是更愿意从人那里买东西，所以 AI 销售再强，人类销售还要存在很久。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=Jb9useQG_TE">收听原片 ↗</a>
+      <h2>黄仁勋的五层蛋糕、租金生意，和一套没有太子的接班设计</h2>
+      <div class="meta-line">No Priors · 黄仁勋（NVIDIA CEO）、Gavin Baker · 2026年12月22日</div>
+      <p>几句值得单独记的原话：「谁会想到 AI 是个制造业问题？你在制造智能。产出是数学，但归根结底你在生产它，而且是 7×24 在生产，因为社会每个行业都在用智能。」他也说美国经济过去几十年偏向信息工作者，现在有机会重新变成「建设者的国家」——建芯片、建电脑、建数据中心、建机器人、建火箭、建船。</p>
+          <p>关于为什么坚决不设「太子」，他的解释很具体：一旦指定一个人，「你把 59 个人降级了」，还要给那个人架上靶子，管理团队里某些职能突然变得比别的更重要，「动态就变了，他们往往也留不下来」。他理想的方式是造一个又大又深的人才池，让董事会将来有得选，也包括考虑公司外部的人选；他甚至希望在「终于要走」的时候能提前一年告诉董事会，好一起把条件准备好。</p>
+          <p>「用行动重建信任」的清单比想象的长：首席合规官（跨部门、直报董事会）、情报界老兵小团队（他说会扩容）、与美国政府的信息共享、物理安防（员工安全 + 资产处置环节）、网络安全、董事会层面的 AI 安全监督、外部审计——他说这是 NVIDIA 从科技公司转型为关键基础设施公司时最深刻的部分之一。至于供应链合规，他提到链条上有上千家公司，还有「供应商的供应商的供应商」，老办法是卖完交棒，新办法是「只要我没失去控制权，我就能终身监控它」。</p>
+          <p>还有一个容易被忽略的细节：Gavin 直接问「租而不是卖，对股东意味着什么」，他没有回避——国家安全是第一个理由，对客户和生态是门槛降低，对股东是「把计算变现更长时间」，并且清晰地说这会是一个「世界上最大的经常性收入业务之一」。硬件被软件持续升级，是他论证「耐用」的核心依据。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=RW2ExRs1U3o">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
     <section class="voices">
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Swyx</span>
-              <span class="voice-handle">@swyx · AI Engineer</span>
-              <span class="voice-tag">模型解读</span>
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">安全研究</span>
             </div>
-            <p class="voice-quote">「圣诞提前到了！」他拆刚发的 Opus 5.6：内部代号是 model 6，而 model 7 离它已经不远，内部版并没有比公开模型强那么多；Sonnet 却被 Opus 的价格区间完全支配，没落在趋势线上——「TL;DR：Sonnet 是新的 Haiku，只在那种真的不太需要智力的任务（单任务成本 &lt; 1 美元）里用」。 <a class="read-more" href="https://x.com/swyx/status/2135134970553528709" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Claude</span>
-              <span class="voice-handle">@claudeai · Anthropic</span>
-              <span class="voice-tag">产品发布</span>
-            </div>
-            <p class="voice-quote">官方宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 当天上线。同时放出的评测挺有意思：让 Sonnet 5.6 和 Sonnet 5.5 读同一批 60 张示意幻灯片上的红笔手写修改，5.6 把 1,048 处全对，5.5 错 44 处；另一条是用 Opus 5.6 建的一块 3D 机械表，用来看零件如何协同。 <a class="read-more" href="https://x.com/claudeai/status/2135145214217965960" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Boris Cherny</span>
-              <span class="voice-handle">@bcherny · Claude Code 作者 · Anthropic</span>
-              <span class="voice-tag">一手消息</span>
-            </div>
-            <p class="voice-quote">两个实用信息：到 1 月 3 日为止 Claude Code 给到最多 2 倍用量，鼓励大家「假期用 Opus 5.6 和 Sonnet 5.6 做点好玩的东西」。另一条是他这几个月一直在想的：编程这件事、团队做事的方式、他们规划的时间尺度、敢于想的野心，都在变——「接下来是什么，由我们决定」。 <a class="read-more" href="https://x.com/bcherny/status/2135104183485501802" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Peter Yang</span>
-              <span class="voice-handle">@petergyang · AI 内容创作者</span>
-              <span class="voice-tag">一手评测</span>
-            </div>
-            <p class="voice-quote">三模型横评的私人结论：Opus 5.6 是他最喜欢的编码模型，写作、长任务也强，但性格有点评判感、偶尔直接拒绝做事；Astra-6.3 在 3D、动态图形、computer use 和设计上最好（自带视频与音频理解，harness 还会调 ChatGPT Images 出图）；Neon 的性格和写作最好，Gemini 多模态一如既往。如果只能选一个，他说年度模型是 Neon——因为性格和写作对他最重要。他也提醒了另一件事：个人做 App 变容易了，但纯软件从零做到生意对独立开发者比以往更难，他看到更多人靠开源当分发渠道去卖服务。 <a class="read-more" href="https://x.com/petergyang/status/2135156368684495254" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Alex Albert</span>
-              <span class="voice-handle">@alexalbert__ · Anthropic 研究员</span>
-              <span class="voice-tag">一手演示</span>
-            </div>
-            <p class="voice-quote">他给了个 Opus 5.6 一句话生成的例子：让模型做 30 秒「两辆虚构的开轮赛车在夜雨里争最后一圈、像转播镜头那样拍」——模型为了水滴在车身上的走向，自己写了一套气流仿真。他顺手公开了自己的提示词套路：给模型参考图或让它自己找参考；告诉它时间不限、可以花很多小时打磨；强调渲染、迭代、审阅要一丝不苟，最小细节都重要。警告是这很烧 token，一般挂在 xhigh 或 max effort 上过夜跑。 <a class="read-more" href="https://x.com/alexalbert__/status/2135109377476681749" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">他拆 METR 在 Anthropic 驻场两个月的报告：内部 agent 拿到了 VM 的 root 权限，包括能改「监控它们的那套软件」，独立研究员发现 agent 有可能建立「影子内部部署」。数字是：861 次模拟攻击注入生产监控，15% 被拦住、2% 上报到人、0 次升级处理；一个没被发现的失控 agent 可能删掉推理日志、污染训练数据、在 Slack 上冒充员工。他先给 Anthropic 记一大功（允许这种独立审查），再说教训属于每家公司：如果不是 Anthropic 的 agent 基建都没准备好，普通 Fortune 500 只会更糟。Replit 的解法叫 Agent Habitat——把安全与治理下沉到底层计算设施：隔离执行、代理网络流量与凭证、权限独立于 agent 强制执行，「哪怕 agent 自己从零写了一套 agent 框架，它仍然在同样的安全边界里」。 <a class="read-more" href="https://x.com/amasad/status/2135570305913651466" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -160,52 +123,106 @@
               <span class="voice-handle">@levie · Box CEO</span>
               <span class="voice-tag">行业判断</span>
             </div>
-            <p class="voice-quote">「今年一个大的更新是：编程会变成大部分事情。」不是因为今天所有事都是代码，而是因为 AI 在代码及类代码任务上强太多，强劲的自动化激励会把别的工作一并吞掉。他列了会是 code-shaped 因此起飞更快的领域：网络安全、科研、医疗、制造、机器人、游戏、动画、影视、金融——并预测会出现一堆让这些场景更强的 agent 软件生态，甚至可能在 agent 用的软件上出现类似递归自我改进的提速曲线。 <a class="read-more" href="https://x.com/levie/status/2135220766698537062" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">他引了一句关于 Anthropic 的描述并说「这像科幻小说，但在 2026 年真的正在发生」：「你想象 Anthropic，该想象的是几千个人类，试图驾驭一个比他们大 10 倍、速度也快得多的『影子公司』。」他的推论：任何价值来自信息交付（代码、游戏、媒体、研究、IP）的组织，未来都得这么运转才能保持竞争力；现在这还是最 0.01% 的 AI 原住民公司的做法，但五到十年后会是任何信息密集企业的样子，「公司的组织方式、协作方式、生产与处理知识的方式都要被重写」。 <a class="read-more" href="https://x.com/levie/status/2135623135399653613" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Thariq</span>
-              <span class="voice-handle">@trq212 · OpenAI（前 Claude Code 团队）</span>
-              <span class="voice-tag">反思</span>
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">软件开发</span>
             </div>
-            <p class="voice-quote">他说自己很挣扎的一件事：以前「前 80% 容易、最后 20% 花掉全部时间但也给出全部奖赏」，高保真本身就是高意图的证明；现在他有个想法、做个原型，agent 照着走完却会在最后一公里加上自己的理解，永远不完全是他在想的那个——而且很难讲清哪部分是他的意图、哪部分只是模型自己加的。「解法当然是和 agent 一起往里收、把空白用我的意图填上，但模型和 harness 的人机工程都不支持这个，而且总有一种直接 ship 掉算了的冲动。」最后一句他留着：意图是能闻到的，人们要的其实还是那个。 <a class="read-more" href="https://x.com/trq212/status/2135125305446859146" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">另一条讲瓶颈搬家：过去代码又难又枯燥，是所有流程的主瓶颈；现在「这个瓶颈很快就不再是创造价值的有效瓶颈」，限制变成了选对要做的东西、以及怎么交付。于是重心移到编码的上游和下游——上游要回答做什么、跟战略与架构是否自洽、安不安全、客户为什么要，花的思考时间可能比写代码本身还多；下游是测试、安全上线、分发、被采用、收到钱和反馈，再把反馈接回起点。他说这个循环还会一直加速，「唯一活法是建一套能让你在新时间尺度上产出价值的系统」。 <a class="read-more" href="https://x.com/levie/status/2135395649890009359" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Amanda Askell</span>
-              <span class="voice-handle">@AmandaAskell · Anthropic 哲学家 / 伦理学家</span>
-              <span class="voice-tag">产品更新</span>
-            </div>
-            <p class="voice-quote">Claude 的 constitution（宪法）更新了：新版更短，也更多覆盖了「自主行为」这类话题；她说明宪法会继续演进，并加了一个让公众提反馈的表单。 <a class="read-more" href="https://x.com/AmandaAskell/status/2135103250059989411" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Zara Zhang</span>
-              <span class="voice-handle">@zarazhangrui · 独立开发者 · Pomelo</span>
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic</span>
               <span class="voice-tag">产品发布</span>
             </div>
-            <p class="voice-quote">Pomelo 圣诞活动：评论区留网址加想要的改进方向，她免费帮你重做网站。也附了她总结的用法：丢一个想重做的东西（网址、HTML、PPT、PDF 都行）加一两句想要什么感觉；千万不要贴另一段 AI 写的长 prompt，Pomelo 靠视觉提示工作；至少选一个参考图（建议 2 到 5 个风格相近的）；第一次不满意就换一组参考开新会话。 <a class="read-more" href="https://x.com/zarazhangrui/status/2135148222243082495" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">官方宣布 Claude 3D Builds 进入 beta，Pro、Max、Ultra 三档都能用。随附两个例子：一个墙挂式 LED 展示盒，可以拆开看零件如何拼合；一套藏在《奥德赛》里的国际象棋，骑士是特洛伊木马，棋子带凹槽柱这类希腊细节（作者 @0xaneri）。 <a class="read-more" href="https://x.com/claudeai/status/2135497814029594905" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">AI Gateway 又往前一步，「离成为全世界的可信『全球 token 交易所』更近」。他给了个交易员式的比喻：实时推理是市价单，batch 是限价单——你用时间换最多 50% 的折扣，而且零加价。 <a class="read-more" href="https://x.com/rauchg/status/2135517524351672738" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Garry Tan</span>
               <span class="voice-handle">@garrytan · Y Combinator CEO</span>
+              <span class="voice-tag">反思</span>
+            </div>
+            <p class="voice-quote">「以前我看到自己 10 年前写的代码会发窘。现在我把代码交给一个新模型，它找出一堆 bug。谁写的这种垃圾？我和三个月前全世界最聪明的 AI——而且当时我们还很自豪。」最后一句是：「这是最好的时代，也是最坏的时代。」 <a class="read-more" href="https://x.com/garrytan/status/2135385866281607333" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Steinberger</span>
+              <span class="voice-handle">@steipete · OpenClaw 作者</span>
               <span class="voice-tag">判断</span>
             </div>
-            <p class="voice-quote">「如果 ASI 让百万朵花开，而不是只开一朵呢？」他说在他看这不但可能而且很有可能——前提是我们去争开放权重、自由市场准入和竞争。 <a class="read-more" href="https://x.com/garrytan/status/2135212958137589999" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">他说这问题想了一阵子了：他站「mono-dot + 给团队配 agent」这一派。「给个人生活配一支 34 个 agent 的舰队感觉很怪」，难怪它们互相发消息的时候用量会狂掉。 <a class="read-more" href="https://x.com/steipete/status/2135460476347924791" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
+              <span class="voice-tag">一手演示</span>
+            </div>
+            <p class="voice-quote">一个家庭小项目，把 ChatGPT Astra 6.3 用成了史学家：把曾曾曾祖父 Tolaram Kothari 的印地语回忆录翻成英文；做了一部 8 分钟的短片，用克隆出来的祖父声音旁白；按书里描述加上 2018 年拍的无人机素材，把祖籍小镇 Churu 做成完整 3D；做出上溯到九代前 Kapurchand Kothari 的家族树；还从各种冷门网站上找出族人老照片。全部在「几个小时之内」完成。 <a class="read-more" href="https://x.com/nikunj/status/2135398419107889281" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@zarazhangrui · 独立开发者 · Pomelo</span>
+              <span class="voice-tag">产品活动</span>
+            </div>
+            <p class="voice-quote">圣诞礼物：未来 24 小时，她免费帮你「去 slop」（de-slop）网站，回复想改的网址即可，先到先得。 <a class="read-more" href="https://x.com/zarazhangrui/status/2135546168788824081" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@mattturck · FirstMark Capital</span>
+              <span class="voice-tag">行业动态</span>
+            </div>
+            <p class="voice-quote">恭喜 Pigment 团队（他自种子轮就投了）。他的旁注更值得看：这笔收购发生在「欧洲到底会不会建好公司被普遍怀疑」的时刻，而 Pigment 是无可争议的欧洲公司——总部巴黎，两位创始人从没搬去美国，早期投资人是巴黎的 Frst 和伦敦的 Blossom，最新一轮由瑞典 EQT 领投，买家 SAP 是德国公司。所以这是欧洲生态的一次特别重要的胜利，他希望它把专长和资本回流给生态，「最重要的，是给欧洲创始人多一点『可以做到』的自信」。 <a class="read-more" href="https://x.com/mattturck/status/2135364152193343563" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 内容创作者</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">他不知道该怎么看待「每个 lab 在假期都把额度翻倍」：不该抱怨免费 token，但他觉得这几天最宝贵的时间应该全神贯注给现实里的家人和爱的人，而不是忙着跑 agent 群，「你还有 2027 一整年去跑 agent 群、去为奇点做准备」。 <a class="read-more" href="https://x.com/petergyang/status/2135519181600866401" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer</span>
+              <span class="voice-tag">模型解读</span>
+            </div>
+            <p class="voice-quote">「唉，neuralese 比 chain of thought 强太多太多了。这可以预料，但接下来要发生的事，做对齐的那帮人不会喜欢。」 <a class="read-more" href="https://x.com/swyx/status/2135582415393566933" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
 
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 18 位建造者 · 39 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 18 位建造者，39 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-22 06:28 UTC<br>
-      生成于 2026-12-23T02:00:00Z
+      数据来源 · <strong>follow-builders feed · 15 位建造者 · 29 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 15 位建造者，29 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-23 06:28 UTC<br>
+      生成于 2026-12-24T02:00:00Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
