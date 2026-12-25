@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月25日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026359</span><span>2026年12月25日 · 星期五</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">「写代码变无聊了，所以去了国税局」· 三个月重建官方 App · 烧掉 50 亿 token · 难的不是写代码，是记住该先给哪九个人发邮件</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「写代码变无聊了，所以我去了 IRS」：Gumroad 创始人在国税局三个月重建官方 App，烧掉 50 亿 token</h1>
+      <p>Every 的 AI &amp; I 在年度线下活动上请来了 Sahil Lavingia——Gumroad 的创始人，现在的头衔是「IT 专员」（他解释：只要你在想怎么把软件做出来，就都算 IT 专员，有点像「设计工程师」，说白了就是一个软件通才）。他说自己三个月里重写了整个国税局手机 App：Claude 干的，他按了 3,000 次 squash and merge。节目里最好笑的一组对话是同事的反应——「你说做完了是什么意思？我们昨天才在聊这个。我们现在正在聊这个。」「别把话说完，你还没说我就已经把你的反馈实现了。」</p>
+          <p>IRS 有大约 7.5 万名员工、其中约 5,000 人做 IT；支撑整个税收的个体主档案（IMF）是 1959 年在肯尼迪任上建的。他做的活包括：把手机 App 用 Expo 重写（React Native），同一套代码同时供网页和 App 用，这样就不必多一份开发成本，旧的 IRS2Go 准备下线；把纸质表格数字化、用邮件替代寄信、用电子传真替代传真、用消息替代电话；登录接上 ID.me，一周前还刚上了 login.gov。他说 IRS.gov 在这个报税季会「看起来很不一样」，而 App 会开源，因为「它必须对盲人可用，必须对所有人可用」——这是联邦政府产品的硬约束，你没法挑用户，也没法站队。他也顺口求了个功能：「我们需要深色模式。」</p>
+          <p>为什么三年的事三个月做完了？他的解释里没多少英雄叙事：过去国税局这类系统靠大量第三方承包商，网站上的在线支付功能当初做了六七年；新团队进来、DOGE 那类事情把交付这件事的分量提上来，外部承包的钱被重新审视。他也讲了更底层的原因——一个社会里如果软件工程师在政府拿的薪水拼不过市场，人才就会被吸走（他拿日本举例：拿的薪水差不多，那就干脆去做最有影响力的事）。他自己是先在退伍军人事务部 DOGE 待了两个月、给幕僚长当特别顾问，看了一个 42 万人的组织「为什么做不到」，才明白了症结：不是没人想干，「他们只是高度依赖外部供应商」。顺带一个数字：这段时间该机构走了 25,000 人，只补了一个——就是他。</p>
+          <p>成本也很直白：做成这几版「大约烧了 50 亿 token」。他还能通过 Claude 直接接进 JIRA——里面有五万张工单、十年的历史，「比如 2023 年 7 月网站为什么挂了？我不知道，我是 2025 年才来的，但我是最快能给你答案的人」。他还说了句很解构官僚制的话：要你去给九个人发邮件，这不难；「难的是记住这九个人该按什么顺序发」。</p>
+          <p>他给的「三个简单办法」也适用于任何大组织：一，先假设他们想要的和你想要的一样——「他们不是拦你，他们比你还早在乎纳税人」；二，别去 pitch 想法，直接把活干完，干到「批准即可上线」的程度——他回忆跟 CEO 的最后一次 go/no-go 会议：「要多少工作量才能上线？已经做完了，我按个按钮就行，其实我连按钮都不用按——有个 kill switch 会在会议结束时触发，你说不发布，我们就不发布。」三，难的不是建，是定位与结构；「建是容易的」。</p>
+          <p>那为什么放着 Gumroad 不做？现在的 Gumroad 年收入约 1 亿美元，团队 1.5 个人——一位全职同事、一位兼职运维，他自己「被允许每周为 Gumroad 工作一小时」。他的理由很私人：「AI 让软件工程对我来说变得非常无聊，什么都不难了。爬山是因为有难度，没人愿意坐电梯上乞力马扎罗。」IRS 是他眼里最难的一团复杂度，是「我的乞力马扎罗」。他还讲了资本主义管不了的地方：IRS 是美国的应收账款，经手 5 万多亿美元、上亿纳税人，「你没法给 IRS 的一个人开 70 万美元年薪，哪怕他一年创造 7000 万美元的价值」——这不是技术问题，是要立法的政治问题。</p>
+          <p>他也承认阻力是真实的：因为身上贴着 DOGE 这个标签，「很多同事一开始怕得要死」，见面聊过才会变。他给自己的解法是「we can't 里的 we 现在包括我了，所以我们得重新看看」，并且把这话讲成协作而不是对抗。收尾很实在：IRS 正在招 AI 工程师，申请材料有三个小时的审查表格——「让 Claude 填」。另外，Michael Lewis 一个月前出版的新书《Blockers》里就写了他这段经历。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>IRS 里那个用 Claude 的人：三个月重写一个联邦 App，50 亿 token，和三条通关办法</h2>
+      <div class="meta-line">AI &amp; I by Every · Sahil Lavingia（Gumroad 创始人，现 IRS IT 专员）× Brandon（Every COO）· 2026年12月23日</div>
+      <p>他讲了几段很适合拿来做「AI 时代怎么在大组织里干活」的教学片段。比如为什么答案是 AI：「一年前同样的组织、同样的输入、同样的决定，现在会得到不同的输出——那唯一的变化是什么？只能是 AI。」又比如他怎么理解自己的角色：「我曾经是个 ChatGPT wrapper，现在我是个 IMF wrapper。我是个 wrapper。我是设计师——设计师就是把极其复杂的系统包起来，让人能用。」</p>
+          <p>关于「快」这件事他有一套很实用的算法：报税季每年一次，如果一件事要一年半才能上线，那它永远上不了线；从一年半压到九个月，它就从「不可交付」变成了「可交付」。这就是为什么周期的改变比绝对速度更重要。他也承认整个系统有多难，「谁都没法跟你解释 6 万亿美元是怎么处理的，一个人脑子里装不下」；「这个系统从林肯那时候开始长起来，一路没坏，所以它一直在跑——像线粒体是细胞的能量工厂，很复杂，但它能用」。</p>
+          <p>关于 AI 该放在哪：他明确说 App 里不放 AI 问答是最现实的选择——给 1 亿人跑模型「token 会很贵」；更好的做法是把申报记录（transcript）交给你，配几段示例提示词，你自己拿去问 ChatGPT「我 2024 年的税都花到哪了」。他觉得把「政府的钱去哪了」做成产品是个政策问题，不由他定，但「不是坏主意，本质是公民教育」。他也提醒，联邦产品的可达性标准比商业产品高一档：这个 App 必须对盲人可用，必须对所有人可用，开源正是想给别人留一个「可访问性怎么做」的样本。</p>
+          <p>还聊了申请政府工作的现实摩擦：一道三小时的背景审查表，「现在可以让 Claude 填了」；职位标题叫 IT 专员，「你申请的是 usa jobs 那个网站，讨厌它？那就别讨厌，用 AI 帮你申请」。他自己当年申请过 USDS，「从来没收到回音，那就是个黑箱」；现在他说的是：IRS 在招 AI 工程师，而「如果这事儿好用到你宁愿刷它也不愿刷 TikTok，那才算成功」。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=VjnX5qfQXdk">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · OpenAI CEO</span>
+              <span class="voice-tag">政策</span>
+            </div>
+            <p class="voice-quote">他发了一篇长帖，主张联邦政府给 AI 设一个专门的机构，而且是「双授权」：既保护人免于 AI 可能造成的严重伤害，也保证各地的人能充足地用到它的好处。五条原则：这个机构只该盯住那几家做最先进系统的公司，且只管「有可能造成灾难性伤害」的系统；给最强的模型设共同的能力上限，越线要交安全案例（可以包括模型智能的总体度量、具体能力的测量、对齐的置信度、数据中心的安全），并且有权到被监管的公司里看研发过程；「最终我们相信这个机构得限制 AI 能比人聪明多少，以保证人还控制着未来」（上限可随人类能力提升而上调）；全国统一框架好过州自为政，若联邦不动，他们仍会继续和加州等州合作；最终该由它牵头做国际标准。开头他写道：「模型现在在某些重要方面已经比人聪明了，这是一个质的变化，需要联邦政府的关注。」并且说 OpenAI 已经「主动大幅放慢了能力提升的速度」来专注安全。 <a class="read-more" href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">「在只有人干活的年代，把知识管理做好是重要、有用的，但谈不上生死攸关」——有人按错的计划做，会被同事马上纠正；缺信息，扭头问旁边的人。这也正是多数知识管理项目失败的原因：维护成本常常大于收益。来了 agent，一切变了：agent 要在工作流里有效，就得有上下文——计划、过去的决定、已有的产出物；而且「它们用我们数据的频率会比我们自己高 100 倍、1000 倍」，于是「把对上下文交给 agent」这个价值等式被彻底改写：上下文太多或给错，agent 会跑偏；太少，它干不了活。他把这称为企业 agent 战略里最重要的部件之一。 <a class="read-more" href="https://x.com/levie/status/2135889424432922678" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">另一条：「我们在模型能力上已经过了卢比孔河，对前沿的监管是不可避免的。」理由是——agent 会参与大多数金融决策、运行世界上每一个重大工业系统，会被用在网络安全、医疗、生物制药、法律等各个领域，而「这些显然是我们生活与经济中最重要的部分」。所以共同的安全承诺、模型评估和安全协议，是让这项技术在大规模下达到工业级的必要条件。他说接下来唯一要做的：不管监管以什么形式落地，都别拖慢 AI 有用的一面和它的进步，同时保证仍有竞争、有新入场者、有开源选项。 <a class="read-more" href="https://x.com/levie/status/2135847534958682299" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">他说人类正在经历的变化「怎么描述都不过分」：智力以前是你生下来带着、再用多年苦读练出来的东西；你可以通过与人合作、办公司来延伸智力——靠委派、带人、协作、顾问、合伙来聚合放大，但这条路昂贵、有限、耗时、偶尔还很戏剧化，而且可及性远远不够。他的预言：「2027 会看到 agentic organization 的崛起」——人们说「agent ensembles（agent 集群）」时那不是科幻，人类获得更多智力和杠杆的方式，是让海量 agent 去跑每一项业务和每一次科学探索的各个环节。他引了 1909 年马克斯·韦伯的「工具理性」（Zweckrationalität）、官僚制与「Akten」（一切行政行为的永久书面记录），说像 Vercel Board 这样的东西正在铺的正是「agent 协作与组织」的地基，「有点让人发怵，也让人无比兴奋」。 <a class="read-more" href="https://x.com/rauchg/status/2135878253055508813" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Madhu Guru</span>
+              <span class="voice-handle">@realmadhuguru · Meta 高级 AI 总监（前 Google，主导 Gemini / Veo / Nano Banana）</span>
+              <span class="voice-tag">行业判断</span>
+            </div>
+            <p class="voice-quote">他逐条拆「AI 之后 SaaS 就死了」那套论证：①「迭代要有耐心和集体聚焦」——大多数 SaaS 的历史恰恰是盯着下一个目标客群做迭代、同时留住存量，结果是所有人的 UX 都糟糕、客户只是被产品粘住；有了 AI，小得多的内部团队反而能耐心、聚焦、高速地迭代自家软件。②「用 AI 建出来的东西是静态的，SaaS 会飞快迭代」——恰恰相反，因为「带极少人类监督的自我改进软件」会变得很容易；SaaS 公司也能这么做，但包袱太重，「我不认为现有玩家转得过去」。③「个性化软件的安全会是问题」——他认这是今天的事实，但相信会很快被解决。结论：SaaS 不会突然死掉，专门化仍有空间；先是弱者掉队，然后出现 AI 原生的专门软件和 agent。 <a class="read-more" href="https://x.com/realmadhuguru/status/2135985067834876224" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@bcherny · Claude @ Anthropic</span>
+              <span class="voice-tag">方法论</span>
+            </div>
+            <p class="voice-quote">他 12 条 Claude Code 用法连载的最后一条，也是他认为「最多人搞错」的一条：「让 Claude 去做你觉得太难的事」。很多人还用着刚开始用 LLM 时的方式，但 Claude 每隔几个月就聪明一档——「你能让 Opus 5.6 干的活，和 Opus 4 能干的小任务完全不是一回事」。下次提示时试着要一个更大的版本：不是修一个测试，是修好所有测试并让它们一直保持修好；不是修一个 bug，是让它盯着你的反馈队列逐个修、逐个验证；不是建系统的一小块，是让它设计并建出整个系统，关键架构决策把你留在环里。他说：「如果 Claude 现在还做不到，过一两个月再试一次，你可能会惊喜。」（前一条 11/12 讲他爱让 Claude 生成讲解视频和交互 artifact，用来快速看懂新代码库，也会塞进 code review 和同事讨论设计。） <a class="read-more" href="https://x.com/bcherny/status/2135821804933611812" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · Codex &amp; ChatGPT @ OpenAI</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">「开声音。」他宣布现在动画、游戏开发、播客、视频……或者纯粹为了好玩，都能生成音效了——「之前安静得有点奇怪」。同团队的 Thariq 补了个实用技巧：如果想要对声音更有控制，可以给 Codex 一段节拍或音效的录音当参考，「哪怕只是你用嘴发出的怪声音」。 <a class="read-more" href="https://x.com/thsottiaux/status/2135894450614550969" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@claudeai · Anthropic</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">Claude 手机小组件更新（iPhone 与 Android）：跟 Claude Opus 5.6 说一个你想要的风格，就能拿回一个匹配风格的 widget；iPhone 上可加进锁屏、控制中心或 Action 按钮；设置还能改，比如城市、℉/℃。更新 App 即可试。 <a class="read-more" href="https://x.com/claudeai/status/2135828725987987575" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@mattturck · FirstMark Capital</span>
+              <span class="voice-tag">行业动态</span>
+            </div>
+            <p class="voice-quote">他给风险清单加了一条「*天鹅绒绳* 风险」：GPT-Ada，OpenAI 的「门控推理模型」，邀请制才能用。他的结论是：2027 必须成为开放权重、本地 AI、托管式后训练、小模型和多供应商策略的大年。 <a class="read-more" href="https://x.com/mattturck/status/2135847386505150970" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer</span>
+              <span class="voice-tag">模型解读</span>
+            </div>
+            <p class="voice-quote">他说自己可能是世界上最后一个知道「skydive 是用 gpt 6.1 terra 模型跑的，而不是某个花哨的新『jalapeño astra』协同设计产物」的人（他补了一句：不是贬低它，有它世界好得多）。jev 被怀疑是 35B 激活 3B 的 MoE——他说这不意外（「AI 工程里 50% 的活是：嘿笨蛋，这事不需要前沿模型」），但每次还是有点失落，因为所谓 fast AI 常常只是各种写法、让人别意识到它其实是个小模型（现在「小」模型都 100B+ 了）。他觉得 thinky 家的 inky 至少是 410B 激活 12B。他的态度：「真正的 fast AI 是不带妥协的快」——点了一串名字（Etched、Cerebras、MatX，他披露自己投了；还有 Groq、NVIDIA、Taalas、AMD），说大家都在为 2027 年真正的 fast ai 之战加注。 <a class="read-more" href="https://x.com/swyx/status/2135818653023256763" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 内容创作者</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">他觉得这事很有意思：我们当初是怎么训练模型把思维链（chain of thought）显示给我们看的？将来它们会把它藏起来，或者用一种我们听不懂的语言、我们接不住的体量来交流吗？（另一条他问得更宏观：在造出一个会让「各个实验室、各个国家之间的竞争都显得微不足道」的超级智能之前，我们像是卡在囚徒困境里；并且问「有没有人把 AI 安全和对齐到底怎么做讲清楚过——还是有人因为竞争的原因不愿意说？」） <a class="read-more" href="https://x.com/petergyang/status/2135678227997950192" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · FPV Ventures 合伙人</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">一篇「2027 年如何速通一家千亿美金公司（也就是不从 neolab 起步的那种）」的讽刺剧本：先做一个干点有用活的 agent wrapper，对外叫 swarm（因为每个 CIO 都听过 agent 了）；其实它只是个拿到 PMF 的 AI 同事；再拿下时髦的 AI 原生客户 logo，最好有几家大企业；做一套 benchmark 证明自己品类最佳；用同一套 benchmark 后训练一个在成本效率上处于帕累托前沿的模型；再秀一堆大厂算力合作；用同一个平台去做「新品类」（注：得改叫 civilization，swarm 过时了）；同时开一个 labs division，因为你突然开始讨厌大 lab，而 neolab 已经变成推理供应商；再进邻近垂直行业证明 TAM 无穷大——中间做两笔大收购更好。中间还得招几个很能写的人、一位 Lulu 那样的公关、最好一笔 ZF 式种子投资、几篇 NeurIPS/ICML 论文、一次彻底的个人形象重塑、一位前 Palantir 的 FDE 负责人，以及「own your intelligence」的持续鼓点。「你可能觉得这是讽刺或夸张。我保证这会成功，因为这是大多数人会一口吃下的那种公司。」他补了一句：如果真有人带着改变世界的使命感来做（而不是蹭热度），他很想认识。 <a class="read-more" href="https://x.com/nikunj/status/2135740963196678213" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">行业动态</span>
+            </div>
+            <p class="voice-quote">他转了一句话配图：「平均每位员工有 440 个 agent 在为他工作 🤯」。同一天他还贴了「想把公司 agent 化？」的链接，以及一句「我更偏阿西莫夫的机器人三定律」。 <a class="read-more" href="https://x.com/amasad/status/2135860101206716477" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 17 位建造者 · 34 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 17 位建造者，34 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-24 06:28 UTC<br>
+      生成于 2026-12-25T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
