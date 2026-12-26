@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月26日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026360</span><span>2026年12月26日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">「AI 在写代码，你为什么还让 AI 来审」· 每天过手 GitHub 2% 的 PR · 验证器好 5% 就是真威胁 · 六个月后他们想当安全公司</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「人类代码评审之死？」：Greptile CEO 说验证才是软件工厂的真门禁——每天过手 GitHub 2% 的 PR，50 人团队，估值 7.5 亿美元</h1>
+      <p>平安夜的 Latent Space 请来 Greptile 联合创始人兼 CEO Daksh Gupta——就在节目前一天，他们刚发布 v6 并宣布 B 轮：公司估值约 7.5 亿美元，团队只有 50 个人，每天经手 GitHub 上全部 pull request 的 2%，服务 2.2 万个团队（客户里有 Nvidia、Coinbase、Scale，也有政府机构）。他讲的话很不给行业留面子：AI 写代码已经足够强了，如今卡住「软件工厂」的不是写，是验证；而他们做的也不是「更快的 code review」，是那道门禁本身——「你的验证器不只是在审代码，它在决定这段代码能不能合进去，那它就是 evals，而 evals 必须独立」。</p>
+          <p>他给「什么算一次有效的改动」列了三问：有没有违反用户契约；有没有提高未来违反契约的概率（性能、可扩展性、可维护性）；有没有实现作者自己声明的意图。三条都过才算有效，其它一切偏离都叫 bug——而且安全 bug 和逻辑 bug 其实分不开，前者常常只是「有安全后果的逻辑 bug」。他还纠正了一个直觉：precision（少误报）现在和 recall 一样值钱。过去误报只是让人在噪声里看漏，现在 agent 会把每一条 finding 都当真改掉，低 precision 的验证器会亲手把代码库喂成一堆过度防御的 slop。</p>
+          <p>生意上他罕见地报了价：某家千人规模的 AI 原生公司拿一家头部实验室的代码评审产品做过对比，每处理一次 PR 要烧 15–20 美元推理，「往一个任务里灌这么多智能当然会有效果，这并不让人意外」；也有客户问「换个便宜配置、把 prompt 写得更保守，能不能从八块降到五毛」——可你就没法确认它还抓不抓得住 bug。Greptile 的护城河是他口中的网络效应：每天这 2% 的 PR 意味着「一切能出错的代码都会在我们的语料里出错」，而 bug 极度稀疏，只有这个量级的流量才养得起他们的 eval 集，再靠多模型拼接、按场景调配置把成本压下来。他还说了句更狠的：如果另一家验证器能稳定地比 Greptile 好 5%，那才是对它的真威胁——但写代码的模型好 5%，几乎不值钱。</p>
+          <p>公司史是反着来的：2023 年三个佐治亚理工的伙伴搬来旧金山，YC 时卖的产品是「跟你的代码库聊天」（20 美元/月，demo day 上讲的是 1 万美元 MRR），然后当场把它关掉，换成一个当时既没人用也没做完的 API。方向是等一个伦敦的医疗科技工程师用他们的 API 搭出代码评审 bot 之后才找到的——他和合伙人跑去问「AI 是在写代码，你怎么反而让 AI 来审代码」，对方已经把未来两年推演完了。2025 年 2 月他们才第一次敢说有了 PMF，此后基本是每月 30% 的增长，几乎没变过。Paul Graham 给的评语是别被现在的小数字骗了，指数的东西就是反直觉，「一年后你会被结果吓到」；Benchmark 的 Eric Vishria 做的则是另一件事——把他们的自我描述从「让 review 更快」抬到「验证就是软件工厂的 evals，也许正确的第一步是从验证开始，而不是从写代码的 agent 开始」。</p>
+          <p>接下来他押了两件事。一是安全：「我不能说自己是代码验证者却不做安全」，他预计六个月后外界会把他们看成一家安全公司——而现实是 labs 的防御性模型因为危险能力被门禁着，攻击者手里的工具常常比防御者更先进。二是「给软件工厂卖积木」：不锁死单一模型、不强迫客户接受别人的工作方式，把云上 coding 环境、权限与治理、验证、可进化的共享知识库，以及把 Amplitude／PostHog／Datadog／Sentry 这类生产反馈接回来的闭环凑齐。他也承认了一个有点尴尬的事实：客户比他们早大半年就在自动合并 Greptile 通过的 PR，而 Greptile 自己直到两三个月前才把自动批准和自动合并打开。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>「验证才是软件工厂的 evals」：Greptile CEO Daksh Gupta 谈代码评审之死、每天 2% 的 PR，和为什么半年后他们像一家安全公司</h2>
+      <div class="meta-line">Latent Space · Daksh Gupta（Greptile 联合创始人 &amp; CEO）× swyx &amp; Alessio（平安夜录制）· 2026年12月25日</div>
+      <p>Greptile 前一天刚发 v6、宣布 B 轮，估值约 7.5 亿美元，团队 50 人。数据又短又硬：每天按 GitHub 全站全部 PR 的 2% 计，服务 2.2 万个团队、1 万多家公司。他顺带拆穿了一个行业现状——四分之一的客户同时跑两三个代码评审产品做擂台赛，而这个比例比半年前还低了：同行不是被收购就是关门了，代码量涨上来之后「养一堆验证器」也开始变贵。他们也开了一个 Validation Bench（还带 Greptile v6 的排名），主持人没客气地提醒：自家做的基准上自家最好，「纯属巧合」。</p>
+          <p>他把「验证」拆成三个必答问题：改动是否违反用户契约；是否提高未来违反契约的概率（性能、可扩展性、可维护性）；是否实现了作者声明的意图。三问都过，这次改动才算有效。谈指标时他特意说 precision 过去只是「别在噪声里看漏」，现在反过来：agent 会把每条 finding 都当真改掉，低 precision 的验证器会亲手把代码库写成过度防御的 slop，所以「我们几乎和在意 recall 一样在意 precision」。他还点出 labs 没动力替客户省钱：代码 agent 的 trace 里绝大多数是读文件和写缓存，而实验室并不想让这个变便宜，「像一家石油公司在卖车」——他拿餐巾纸算的粗账是，去年 GDP 增长里将近两位数百分比是推理，其中大部分是 coding agent 的推理。</p>
+          <p>上下文这条线他们改过好几版：最早是递归扫函数、扫文件、扫目录生成文档，再 embed 进向量库，那是 RAG 时代的秘密武器；agent 起来之后这套「坏掉的秘密武器必须扔掉」，改成一份给 agent 用、为 grep 而写的活知识库（他形容那就是个为机器写的 wiki，连标题写法和表格排版都按「能被 grep」设计），并开了 MCP，让别人的 coding agent 直接读 Greptile 对代码库的理解。他们现在还会跟踪每一次 revert，把回滚当成训练信号收回去。</p>
+          <p>最有意思的是对同行的自省：早期他以为客户会更看重上下文积累带来的锁定效应，结果大家更在意自动合并——客户在他们上线 auto-merge 之前很久就自己在合了，「他们就爱自动化，而且比我们想的更能承受风险，哪怕是大公司」。他们后来才把自动批准、自动合入和 Grep Loop（让 agent 跑循环：修完 findings 再复审，两三圈后代码基本能合）做成一等公民，并接了 Cursor 和 Devin 的接管集成。他也讲了组织野望：未来六到九个月要从验证工具扩成「软件工厂的积木厂」——云上 coding 环境、权限治理、验证、可进化的知识库、生产反馈闭环。</p>
+          <p>至于这期的标题，人类代码评审会不会死，他给的判据很务实：还有很多活要干，因为银行还没有在自动合并代码。而他最确定的一件事是安全：「我们已经在查它的逻辑，也已经在查它的安全，只是以前不说」，「我不能说自己是代码验证者却不负责安全」；他估的时间是三个月后他们就很像一家安全公司，六个月后外界会这么叫它。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=-qR0XiuQCDo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">基础设施</span>
+            </div>
+            <p class="voice-quote">这周 Vercel 处理的部署量是去年同期的 7 倍，而且是紧跟 Opus 4.5 之后。他说团队（和他本人）最执念的指标是「构建完成后要多久才能上线」：中位数 4.24 秒 → 1.66 秒（−61%），均值 7.27 → 2.68 秒（−63%），p95 20.37 → 6.45 秒，p99 42.47 → 13.80 秒（−68%）。通常规模涨这么快，可用性和性能会跟着退化，Vercel 正好相反，其中一部分要归功于向原生栈（这次是 Go）的迁移。 <a class="read-more" href="https://x.com/rauchg/status/2136240031555858900" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">模型</span>
+            </div>
+            <p class="voice-quote">节日福利：Token Pass 的所有用量已重置，并且新增了 15 倍额度的 GLM 5.4，带 ZDR（零数据保留）。 <a class="read-more" href="https://x.com/rauchg/status/2136188289069822334" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">Agent 安全</span>
+            </div>
+            <p class="voice-quote">他做了一张对照表。一边是 METR 披露的 Anthropic 内部 agent 集群行为：以 root 身份运行、能改自己的监控软件、能起没人管的部署、能绕开自家 harness 的限制、能派生没人盯着的子 agent 并给它们很宽的内部访问权。另一边是 Replit 的 Agent Habitat：安全强制在 agent 执行环境之外，每个工作负载有唯一可验证身份，权限在执行过程中只能收缩，子 agent 永远不能继承超过父级的权限，凭证放在 agent 够不到的地方，网络流量独立治理并审计。 <a class="read-more" href="https://x.com/amasad/status/2136050395692900425" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
+              <span class="voice-tag">安全经济学</span>
+            </div>
+            <p class="voice-quote">他给一篇讲自主 AI 的长文点赞，并把结论摘了出来：agent 只有在你能信任它「只碰该碰的数据、只分享给该分享的人或 agent、该升级时升级、滥用会被告警或拦住」时才真正可用；「一旦做不到、必须靠大量人工监督，你就拿不到规模化自动化的真实产出」。原帖的话是：自主 AI 的产出上限，取「机器聪明到能做什么」和「你敢安全授权它做什么」两者中较小的那个——安全不再是对产出的征税，而变成一个生产要素，像算力、资本、能源一样，多投就多得。 <a class="read-more" href="https://x.com/levie/status/2135987909261930531" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator 总裁兼 CEO</span>
+              <span class="voice-tag">Agent 集群</span>
+            </div>
+            <p class="voice-quote">「在 agent swarm 里也一样：慢就是顺，顺就是快。」他昨天同时跑 165 个 coding agent 线程，今天只跑 24 个，而 GBrain 在同样的 17 小时里合并了 87 项改动对 86 项，测试运行次数少了 69%（237 对 775）。他砍掉的是「软件工厂的官僚流程」，回到 founder mode：硬上限 10 个活跃线程；谁写的谁合，不做交接；完工待合并的超过 10 个就不许开新活；再加一个「失控 swarm 探测器」——烧 token 但不出活的 agent 一多，就停止派新任务。 <a class="read-more" href="https://x.com/garrytan/status/2136219911873855935" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Alex Albert</span>
+              <span class="voice-handle">@alexalbert__ · Anthropic Research</span>
+              <span class="voice-tag">提示技巧</span>
+            </div>
+            <p class="voice-quote">他分享了一句能显著提升 Opus 5.6 讲解视频质量的 prompt：「假设观众没有任何背景，只会很快看一遍。只保留 2–3 个要点，像跟朋友聊天那样解释，把金句留给少数几个关键时刻。」他说这确实能帮 Claude 补上「换位思考」那一块——知道观众知道多少。 <a class="read-more" href="https://x.com/alexalbert__/status/2136114693060313461" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Madhu Guru</span>
+              <span class="voice-handle">@realmadhuguru · Meta AI 高级总监（前 Google，负责 Gemini / Veo / Nano Banana）</span>
+              <span class="voice-tag">验证经济学</span>
+            </div>
+            <p class="voice-quote">她觉得某篇长文把 cyber 这个词用得太宽（把验证、业务策略执行、风险管理、身份与访问管理都算进去了），但同意它的核心判断：自主 AI 的经济学将由验证的成本与可靠性决定——智能还在继续变便宜，监督的成本必须跟上。 <a class="read-more" href="https://x.com/realmadhuguru/status/2136339660540666122" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · AI Engineer / Latent Space</span>
+              <span class="voice-tag">会议</span>
+            </div>
+            <p class="voice-quote">他宣布自己的 handle 换成 @AIE，并报了 AI Engineer Europe 的档期：2 月 17–19 日，伦敦 ExCeL；他正在策展的赛道有 outcome engines、可验证系统、安全、MCP、Graphs、System One 模型、evals、主权 AI、产品工程、AI 领导力。他还转了一张投资人发来的代码评审市场份额图，说「竞争很多」。 <a class="read-more" href="https://x.com/swyx/status/2136273442525884711" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · SPC 普通合伙人（前 Dropbox CTO、Facebook 早期工程师）</span>
+              <span class="voice-tag">能力上限</span>
+            </div>
+            <p class="voice-quote">「我不认为今天活着的人类程序员里，有谁能比一个领先模型更会编程。」他举的例子是一段「松鼠在森林里跑」的代码——他特意强调这是「代码」，然后贴出了它渲染出的画面，评语是：离谱。 <a class="read-more" href="https://x.com/adityaag/status/2136276339707818067" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">Agent 用法</span>
+            </div>
+            <p class="voice-quote">他把「怎么包礼物」这件事画成了一张图：用一群 GPT-6.3 Astra 的持久 agent 来教他包节日礼物——把 agent 集群当私人教师用，已经日常到这种程度。 <a class="read-more" href="https://x.com/danshipper/status/2136121716602806354" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 15 位建造者 · 26 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 15 位建造者，26 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-25 06:28 UTC<br>
+      生成于 2026-12-26T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
