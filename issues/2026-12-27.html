@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月27日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026361</span><span>2026年12月27日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">「99% 的人明年感觉不到 AI」· agent 群别叫 swarm · 真 RSI 要同时满足四件事 · 一场躲不掉的 DevSecOps 大升级</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「99% 的人明年不会有感觉，1% 会被指数级加速」：No Priors 年终盘点 2027——真 RSI 缺哪四件事、该把 swarm 改叫 agent 团队，和一场迟早要做的安全大升级</h1>
+      <p>No Priors 的年终特辑，Sarah Guo 和 Elad Gil 端着一杯热巧克力（开场先聊了半天科幻小说）给 2027 划重点。他们没聊下一版模型，盯的是三件事：递归自我改进（RSI）到底算不算开始了、agent 群会怎么改写组织形态、以及网络安全会在一年内撞上必须全行业补课的那堵墙。起点是数学：上个月 Navier-Stokes 之后，黎曼猜想一类的重大定理接连被解决，「我们在一个月里推进了几十年、甚至上百年的进度，正常情况下这是不可想象的」——Elad 的说法是，这类事从来是「慢很久，然后一下子全部发生」，接下来几年硬件和生物会走上同一条曲线。</p>
+          <p>他给了 RSI 一个别人很少给的硬约束：「大多数人其实没有清晰定义，只会说『它能自己造自己』——可如果造出下一个自己要用 5 倍算力、10 倍时间，那就不算加速。」他引用 Databricks 的 Ali 提出的四条件：每次迭代用的算力更少、耗时更短、精度更高，而且这套循环能一轮接一轮重复。四条都满足才叫真 RSI，那时指数才会自我兑现。当下的状态只是「弱形式」：约九成代码已经由 AI 写、大量实验由 AI 提出，但还没到那个能自己踩油门的程度。</p>
+          <p>然后是这次访谈最扎人的预测：未来一两年，99% 的人对 AI 的感受会是「挺有用、挺好玩、有个会替你办事的助手，但生活没有根本变化——甚至有点无聊」；真正被指数级加速的是那 1%。「距离会被拉得更开，因为 AI 某种程度上是个人的胜利，但必须自己选进来（select in），它不会自动属于所有人。」Sarah 举了个例子：她们投的一家公司从 Anthropic 挖来一个人，他和他的小团队做出的产出是别人的三个数量级。Elad 补上一句对称的结论：这种 99/1 的分化同样会发生在公司之间，而且不只是大厂对创业公司——「有一些公司是骑在指数上，同行的其他人还在爬斜坡，总有一天会崩」。</p>
+          <p>具体到物理世界，机器人这条他说「已经不用争会不会成，剩下的都是实现细节」——西方出现真实规模部署也就是最近半年的事。他举了个自己团队的实验：八九个月前同事把开源模型接上他们买来玩的两只机械臂，Claude 在半小时里自学学会了用这只手臂。生物更快也更有意思：如果有一个模型能同时预测分子与蛋白的结合、毒性、吸收代谢（ADME），那你就能一口气生成海量候选分子，配上中国那条「上传一张分子结构图、两周后高纯度送到」的产业链，「如果是不治之症、换我自己，我会直接给自己造候选药」。挡住这一切的不是技术而是监管：药企五十年里读数几乎全是变差的——投入变多、模态变多、论文变多，每年获批的新药数量却是平的——「如果临床试验无论如何要十五年，那监管机器就是唯一能限制颠覆速度的东西」。所以他认为最早落地的会是 biohacking（肽类这两年的爆发已经证明了需求）。他的判断更狠：十年后全球最大的生物制药公司会是垂直整合的 AI 公司，市值几万亿——问题只是有没有传统药企能跳过去。</p>
+          <p>唯一让他们皱眉的是安全。现在的模型（不分开源闭源）能以「群的速度」横扫漏洞，而大公司从「发现了漏洞」到「验证 → 打补丁」的工程流程根本跟不上，「你今天就能用很好的模型找到漏洞，但把它测出来、补上，不在大多数公司的能力范围内」。Sarah 的答案不是买更多安全产品，而是「一场巨大的 DevSecOps 升级」；另一半机会是「谁来看住这些 agent」——当 agent 互相派活，监督本身就成了产品。有意思的是她对形式化验证的态度变了：「五年前你跟我说要形式化验证所有软件，我会说这是胡扯；现在我觉得有办法做成。」Elad 的底牌是九十年代：那时候的蠕虫事故比今天更严重，医院一整栋楼被锁死，人类也过来了，所以他的希望是「有点颠簸的一两年，然后学会持续监控和给自己内部的 agent 修护栏」。最后一句很现实：几家最有钱的实验室现在除了还在非上市的那一家，其余大多已经上市，「从财务上参与这个趋势，普通人现在也能做到」。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>「会慢很久，然后一下子」：No Priors 年终盘点——RSI 的四个条件、agent 团队与 swarm 的用词之争、为什么 biohacking 会先于新药落地</h2>
+      <div class="meta-line">No Priors · Sarah Guo × Elad Gil 年终盘点 · 2026年12月17日</div>
+      <p>一期没有嘉宾的年终双人对谈，但信息密度比多数访谈高。Elad 上来就给了年度最反直觉的判断：真正会改变你生活的 AI 不是 2027 年的事，2027 年他会是个「有点无聊」的年份——「99% 的人基本不受影响，它会有用、会好玩、会有个助理替你做点事，但不是生活方式的根本改变；另外 1% 会被大幅加速」。Sarah 的版本是：这两拨人之间的距离只会越来越大，而这需要主动选择才能站到左边，「它不会把全民都拽进去」。</p>
+          <p>关于 RSI 他们拆得最细。Elad 认为「弱形式」已经发生——九成代码由 AI 写、实验方案由 AI 提；但强形式要同时满足四条：更少算力、更快、更准、能无限重复，缺一条就只是「你在用更多算力换更多智能」，不叫加速。他还顺带贡献了一个所有人都忽略的用词问题：agent swarm 这个词是公关灾难，「swarm 听起来像蝗虫或马蜂在扑你；如果你说『我们的 agent 团队来帮你』，大家会说『太好了』——AI 一直在给自己制造公关问题」。</p>
+          <p>机器人：他说这件事的判断阶段已经过去了，「剩下的不是会不会成，是系统一还是系统二、精细操作、多少算力要放在设备上这些实现细节」。他甚至提了个早期实验：八九个月前，团队里的工程师把开源模型接到买来玩的机械臂上，Claude 半小时内自学把手臂用会了。接下来是供应链那条线——「未来四五年我们会绕着瓶颈去发明」：晶圆、封装、HBM 都是别人在囤的产能，而硬件设计一旦足够快（Sarah 说自己第一次零样本就让模型出能直接 3D 打印的 CAD 件，准入门槛直接降到零），替代供应链就会从别处长出来。</p>
+          <p>生物学是整期节目最兴奋也最不安的部分。他们的推演是：一个能同时算结合、毒性、ADME 的模型，加上可以「传图下单」的中国分子供应链，会让个人自制药变成现实；真正挡住它的是监管与临床周期（「十五年是硬底线」），所以最先落地的形态会是孤儿药和 biohacking 社区——这些人群对风险的接受度高于药企和监管体系，九十年代 HIV 药物之所以能加速，靠的就是患者团体的公开施压。他也直说了风险面：病原体这类东西必须被约束，但「真正要紧的设备就那么一小类，其实很容易卡住」。他们顺带拆了药企的老底：五十年来投入、模态、论文全在涨，每年获批的新药数量几乎不动，卡住的是审批机器而不是科学。</p>
+          <p>安全那一段火药味最足。Sarah 承认传统安全那一半（纵深防御 + 服务）都会被掀翻：模型找漏洞的速度是「群」的速度而不是团队的速度，而企业内部把漏洞变成补丁的流程要动的是人，不是买工具就能解决，「核心那件事是一场 DevSecOps 的大升级」；再往上是 agent 之间的互相监督（watch the watchers，看住你的队友）。形式化验证的回归是他们共同最意外的预测——Elad 把功劳给了数学那一侧（Lean 一类的工具真在证明定理），Sarah 承认自己立场翻转了。风险预期上他们都不信末日叙事：Elad 翻出九十年代的记录——当时的蠕虫让医院整栋楼锁死、关键基础设施瘫痪，比今天被反复引用的案例更严重，社会最终也熬过来了，他愿意赌「有点颠簸的一两年」加上持续监控与内部 agent 护栏。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=mWmSEsssR9Y">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI · Codex / ChatGPT</span>
+              <span class="voice-tag">产品</span>
+            </div>
+            <p class="voice-quote">「大部分已经推下去了。第二次重置将在明天太平洋时间下午 4 点落地，节日愉快。」节前那次额度重置还有后续，他这条拿到一万五千多赞，是本日互动最高的一条。同一天他还发了个更受欢迎的：「把圣诞晚餐做成 mega 级」（两千五百多赞）——产品负责人在假期发厨房照片，互动比发更新日志还高。 <a class="read-more" href="https://x.com/thsottiaux/status/2136595292728484104" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@bcherny · Claude · Anthropic</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「现在做东西从没这么容易过——那些你一直希望存在的小东西，全都可以做了。」圣诞夜发的这条有一千二百赞，刚好呼应年终盘点里的那句：对愿意把智能用深的那一小部分人，门槛已经低到可以直接动手做了。 <a class="read-more" href="https://x.com/bcherny/status/2136513920458514691" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · Practical AI · 免费 Claude Code 课程作者</span>
+              <span class="voice-tag">方法</span>
+            </div>
+            <p class="voice-quote">他把自己免费的 Claude Code 视频课压缩成 35 条技巧，「最大的领悟是：验证工作、以及明确说清楚什么叫『做完了』，是最重要的两步——它们能省掉无休止的反复 prompt」。同期他还放了个生活用法：把手机用线连到电脑、解锁，然后贴一段 prompt 让 ChatGPT 整理 iPhone 相册。跨年这几天他给自己写的决心是：比起开 50 个活不过一周的一次性项目，不如把少数几个项目持续打磨。 <a class="read-more" href="https://x.com/petergyang/status/2136628100087882236" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · Y Combinator 总裁兼 CEO</span>
+              <span class="voice-tag">方法</span>
+            </div>
+            <p class="voice-quote">他给管 agent 群的人丢了一个很便宜的自我诊断 prompt：「按 1 到 10 给我们这个群打分，10 是世界上最好、最快的创业公司，0 是最官僚、几万名员工却什么都做不对的大厂。如果不到 10，为什么不到、我们能做什么？」他随后说看过的答案是「用对 prompt，agent 群确实能自己修自己」——典型的 YC 式做法：先让 agent 自己指出组织病，再改流程。 <a class="read-more" href="https://x.com/garrytan/status/2136540370943246390" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · Vercel CEO</span>
+              <span class="voice-tag">观察</span>
+            </div>
+            <p class="voice-quote">圣诞日他在旧金山跑步，说又被这座城美到，同时被另一件事惊到：「圣诞当天自动驾驶车对普通车的比例。我爱这个未来。」（880+ 赞）——把自动驾驶当成一座城市的新年味指标，和 No Priors 里「自动驾驶在美国已经让人懒得惊讶」的判断撞上了同一个事实。 <a class="read-more" href="https://x.com/rauchg/status/2136559869088117084" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@adityaag · SPC 普通合伙人（前 Dropbox CTO）</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「这是面对『AI 推进数学』时非常了不起的一种态度，希望所有顶尖科学家都这么想。」他转发的那类态度，是数学家把 AI 当合作者而不是对手——正好对应 No Priors 那句：一个领域几十年甚至上百年的进度被压缩进一个月，被冲击最深的那批人反而最先接受它。 <a class="read-more" href="https://x.com/adityaag/status/2136624967940997292" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 9 位建造者 · 18 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 9 位建造者，18 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-26 06:26 UTC<br>
+      生成于 2026-12-27T02:00:00Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
