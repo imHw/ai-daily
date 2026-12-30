@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月29日</title>
+<title>AI 日报 · 2026年12月30日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,69 +77,77 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026363</span><span>2026年12月29日 · 星期二</span></div>
+      <div class="meta"><span>2026364</span><span>2026年12月30日 · 星期三</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">「我永远赚不到 Anthropic 的每兆瓦美元」· 2028 年多数推理将跑在非 NVIDIA 芯片上 · 紧急算力只有一家在卖，叫 SpaceX · Codex 又按了一次按钮</div>
+      <div class="tagline">「LLM 是个泡在教条里的老人」· 给模型喂伟大作品，它会越来越不 creative · 亚马逊最高 1 亿美元押注 AI 科学工厂找材料</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>「我永远赚不到 Anthropic 的每兆瓦美元——因为我买的压根不是同一种兆瓦」：Sail CEO 谈算力市场：需求一夜少了 20%、中间商五层、紧急算力只有 SpaceX，以及推理终将流向最低出价者</h1>
-      <p>节后第一期的分量落在 Unsupervised Learning 第 100 期：Redpoint 的 Jacob Effron 拉上同事 Renee Shah，把当下算力市场最要紧的问题一次性丢给 Sail 的 CEO Neil Movva——中期选举之后的算力市场、一场 NVIDIA 风波、对 Leopold 公开信的回应，以及「NVIDIA 被更好的芯片挑战」。Sail 给自己的定位很直白：不做谁的模型，不当谁的实验室，只做「世界的 token 工厂」，只按 token 收费、从不卖独占算力——因为「我要保留把工作负载挪到我认为最好的芯片上的权利，而且现在越来越觉得那可以不是 B300」。</p>
-          <p>先聊政治。在人口中心旁边盖巨大机房已经极不受欢迎，「2027 年已经批下来的项目照走，但任何净新增供给都悬，尤其是大尺寸的」；行业给出的答案之一是模块化数据中心——把机房推到地广人稀的边上。他说「一夜之间，好像对 NVIDIA 芯片的需求少了 20%」：某一类客户从此买不到了。市场在传马来西亚突然多出一万张没有买家的 GB300，但三年期新合同的报价没有降，「反而还在涨」——因为那些人的成本三两个月前就锁定了，而且更值得担心的是「从本来不该拿到芯片的人手里甩出来的受损供给」。</p>
-          <p>生意是怎么做的：「深夜 WhatsApp 的对话多到惊人」，因为「基本上不把钱打过去 3000 万美元，任何东西都不算真的」。一个集群他们默认成交概率低于 20%——卖方同时在谈五到十家；中间商见过最多五层，「一问 InfiniBand 还是 RoCE 就露馅」，所以团队会直接飞去看机柜。几乎所有集群都要往交付期里加两三个月的延期；真要救急，市场上只有一家很大的紧急算力卖家——SpaceX，价格是两三倍，「能把一整笔种子轮烧掉」。</p>
-          <p>他真正想讲的账本只有一句话：兆瓦不是同一种兆瓦。「我不会做到 Anthropic 的每兆瓦美元，我也不打算做到。」人口中心的一瓦极贵、新建电厂极慢，但美国中西部农田上散着的瓦很多，只是不会挤在一个站点——「一个 1 吉瓦的站很难，但如果可以把它拆成千个 1 兆瓦的站撒在美国各地，我觉得相当可行」。芯片同理：如果老工艺节点只差两倍性能每瓦，那就去找两倍的供给，把现代设计回迁到旧节点上。所以他给 2028 年的判断是：推理的大部分会跑在非 NVIDIA 芯片上，因为「推理就是一场经济学」；而训练会留在 NVIDIA——那里不只是性能优势，还有文化惯性，没人愿意把结果非 0 即 1 的训练 run 押在便宜两三倍的芯片上。</p>
+      <h1>「AI 能证明黎曼猜想了，但它还算不上会发明」：OpenAI 开放-endedness 前负责人 Kenneth Stanley 谈创造力的两道悖论——为什么喂给模型越多伟大作品它越不 creative，以及为什么设定了目标反而更难达成目标</h1>
+      <p>今天的 MAD Podcast，Matt Turck 请来 Kenneth Stanley——open-endedness（开放式）研究的开创者，曾在 OpenAI 带队做这个方向，现在在 Lila Sciences 负责同一块，也是《Why Greatness Cannot Be Planned》的作者。对话的由头是过去几周 AI 在数学上接连拿下 Stokes 和黎曼猜想级别的结果：这算不算创造力？Stanley 的第一句话就是把问题拆掉——创造力不是二元的，是连续谱；AI 确实能做出有影响力的新东西（这些数学成果显然算），真正的问题是「以和人类最好的时候一样的效率、一样的穿透力，稳定地在多个领域做到」，他判断目前还不行。</p>
+          <p>他把创造力拆成两笔账：洞见的效率，和你有多少机会去验证。AI 的洞见效率低——「它会产出很多垃圾（slob），一百万个想法里可能只有几个真有意思，而人类大概几百到几千个就够」；但算力可以补效率。所以验证近乎免费的数学会先被攻下，验证昂贵的领域不行；而如果一个天才碰巧是穷举蒙中的，我们通常只看结果、不管过程，这也是「AI 有没有创造力」永远吵不出结论的原因。</p>
+          <p>他不认为 scaling 一定错，只是说这是「万亿美元的问题」，值得去戳漏洞。第一个漏洞来自 Lila 研究组的新论文《naive neural networks》：新鲜的眼光本身就是创造优势——创新统计上大量来自刚入行的人，「这不是数据量的问题，恰恰是没数据的问题」。而今天的 LLM 是一个「又老又见多识广的人」，「没人有那么多经验，它完全泡在教条里」，你问它要想法，它总把话题拉回当下的假设和现状。</p>
+          <p>第二个漏洞是「创造力悖论」，也是 11 月 10 日那篇论文的核心：机器学习的习惯是强化过去成功的行为，但在创造力上这是反的——「我给你喂越多伟大的作品、哪怕是你自己的作品，你越是在强化对过去创造行为的模仿」，而创造力恰恰是偏离过去。解法只能是间接的：别强化那个想法，去强化产生它的过程与语境（他们叫 creative primer）；但这类因素都是「斜的」——你没法训练一个人变年轻，也没法预先定义那个还没出现的表征。</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>「推理应该流向最低出价者」：Sail CEO Neil Movva 的算力地图——neocloud 的成本账、最多五层中间商、晶圆厂像央行</h2>
-      <div class="meta-line">Unsupervised Learning · Neil Movva（Sail CEO）· 2026年12月17日</div>
-      <p>中间那段是他对 neocloud 的评级：CoreWeave 和 Nebius 「被低估了」——「谁觉得他们干的是大宗商品，谁就不懂建数据中心有多难」；小的则不然，买家的信用等级在恶化，违约和对手方风险是真实的。他还解释了为什么市场上有一堆「夫妻店 neocloud」：NVIDIA 有意把大约一半的算力分给长尾，因为大厂和模型实验室会把所有供给吃光，而 NVIDIA 打的是五到十年的仗，要一个多元的买家生态——一个千卡集群对某些资金池来说，是 7500 万到 1 亿美元、五年 25% IRR 的资产。他补了一刀：NVIDIA 完全可以把价格翻倍（中国公司实际付的价就是两倍），暂时没这么做的原因是「也许 Jensen 只是给我们买了点时间，让 AMD、Intel、TPU 这些备选变得可用」。</p>
-          <p>芯片地图按三个轴看：算力（FLOPS）、内存带宽、scale-up 网络，「三样都做好的很难，NVIDIA 做成了，是很均衡的芯片」。Cerebras 被他当成反面教材细讲：片上带宽无可争议，但总内存只有约 50GB，离片带宽受几何限制（最大面积的芯片，周长/面积比最差），服务大模型只能走流水线并行，一个 token 一次只吃一张晶圆的带宽；冷却也更难——它的进水温度约 20℃，而 NVIDIA 最新机架是 45℃，后者改造老机房容易得多。OpenAI 的 Jalapeno 他把功劳更多归给 Broadcom 的定制硅团队；「AI 加速芯片设计」被他判为被夸大：真正的瓶颈是每年只能 tape out 一次、一次几亿美元，错了要等下一年。TSMC 则被他形容成「像央行」——主动稳住晶圆供给，防止过度建设。</p>
-          <p>中国的部分他也给了具体数字：华为一个 pod 要大约 5 兆瓦才顶 NVIDIA 的 1 兆瓦，连接开销随芯片数平方增长，但「这些都可解」；GLM 5.4 已经训在华为芯片上，下一代 DeepSeek 也是——「没有哪条宇宙定律阻止他们追上」，所以延期只是经济安排，不是物理定律。他还提醒：模型和后训练服务是「2~3 个月寿命的东西」，「你要签的是一个不断重训的跑步机」，所以他不做后训练服务——不想为他人的预训练负责；他只做推理这一侧，并且只按 token 卖，「推理应该流向最低出价者」。</p>
-          <p>最后是他改主意的地方：scale-up 网络比他原先想的重要——公司刚成立时他的假设是「全世界都该转向异步流量，延迟根本不重要，那 scale-up 就无所谓」；现在承认需要覆盖一整个速度区间，「要先在顾客所在的地方接住他，再用价格把他引向异步」。他说自己绝不会去做最快的 token 提供商，但那是一个 10% 的对冲，「我不想被落在后面」。看行业信号，他引 OpenRouter 的年度报告：平台上累计 3 quadrillion（约 3000 万亿）token，前沿实验室的 token 份额从七成掉到三成，但收入份额还是前沿七成、开源三成——「我们不赢收入战，也赢不了每兆瓦收入，目标是使用不同的兆瓦」。他也顺手批了圈内的「前沿恐慌」和 PR 问题，自称站在「民粹 AI」一边：为所有人造丰裕，而不是「我们造了神，只给我们用」；最兴奋的是预训练重新变热、架构重新重要、模型和芯片可以协同设计；而模型此刻最烦人的毛病是太轻信——「它们几乎相信你说的每一句话，所以做收件箱分诊很糟」。</p>
-          <p>播客最后的标准问题他答得最短：最喜欢的书是《三体》——他有一群从神经科学转去做 AI 的朋友，常用「我们接触到的是一种异质智能，它想的和你完全不同，得花很久去探查」来形容现在的工作；他说书里那个「外星人不会说谎、甚至没有说谎的概念」的设定，让他觉得很熟悉。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=1MBBvIXVrUQ">收听原片 ↗</a>
+      <h2>「垫脚石不会长得像终点」：Kenneth Stanley 的开放-endedness 讲义——目标悖论、创造力悖论、科学之轮，以及为什么 RSI 可能卡在自己身上</h2>
+      <div class="meta-line">The MAD Podcast with Matt Turck · Kenneth Stanley（ex-OpenAI，现 Lila Sciences）· 2026年12月17日</div>
+      <p>第三条线索来自他那本《Why Greatness Cannot Be Planned》里的「目标悖论」：对足够宏大的目标，设目标本身会削弱你达成它的能力，还会掐掉眼前的机会。道理不难懂——「如果那些垫脚石长得像目标，那它就不是难题了」。他举真空管：真空管比 ENIAC 早了一百多年，发明者完全没在想计算机；如果 1844 年把一批真空管专家叫过来说「别搞这些没用的了，直接造计算机」，结果大概是既没有真空管，也没有 1944 年的计算机。欺骗性是现实的固有属性而非例外，所以人类那种「跟着有趣的东西走、不知道它通向哪」的直觉，才是创造力真正的引擎——只是社会一直在把这种直觉从我们身上打掉。</p>
+          <p>由此他才谈 open-endedness：他给的定义是「打了兴奋剂的创造力」，不是单个念头，而是一长串想法在漫长时间里的发散式接续——生物进化、文明、科学本身都是这种过程。它最特别的性质是「越跑越有意思」：普通系统（包括今天最强的 AI）训练到某个点就不值得再跑，而开放系统一百年后再回来看几乎一定更有意思，那是计算机科学意义上的圣杯，一个永远不会不值得继续跑的程序。强弱之分在于会不会中途停滞。对这种系统要给的是「约束」而不是「目标」（给爱因斯坦下指令去造吸尘器就是反面教材），同时必须接受有些东西要被砍掉——有些基金不批、有些物种灭绝，因为约束来自算力有限、而无法全都试：开放系统的力量在「收集垫脚石」，而一旦出现能把一切清零的「王牌」（比如核弹），收集过程就被短路了。</p>
+          <p>他现在的落地场景是 Lila Sciences 的「科学之轮」：假设生成 → 实验设计 → 机器人工厂执行 → 结果分析 → 新假设，目标是自动化整圈科学。「注意到异常也是一种创造」——实验数据往往只回答了原来的假设，真正有意思的是那个奇怪的地方。对话里提到亚马逊几天前宣布最高 1 亿美元、用 Lila 的实验室找新材料，具体目标包括更好的数据中心冷却。Stanley 说这两件事不冲突：交付目标能挣钱，而发散式的收集在背后抬高整条水位线。</p>
+          <p>至于递归自我改进（RSI），他不认为这不可能，但不确定它一定会发生，理由是 RSI 面对的是类似局部最优的处境：一个不断研究、改进自己的系统会变成「当前这个范式——也就是它自己——的超级专家」，这未必导向颠覆性的跳跃。他还说那些「外部路线」（世界模型等）本质上都是在提高效率，「即使算力已经大到无法想象，100 倍的效率提升仍会从根本上改变事情」。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=iCjXAZuK9Zk">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
     <section class="voices">
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Thibault Sottiaux</span>
-              <span class="voice-handle">@thsottiaux · OpenAI · Codex / ChatGPT</span>
-              <span class="voice-tag">产品</span>
-            </div>
-            <p class="voice-quote">「太平洋时间今天下午 4 点，某个东西被按了下去。全世界要 10~15 分钟才会注意到。」这条拿到 2.27 万赞，是本周互动最高的一条。他照例没说被按下的是什么，延续了这几天他连续预告额度调整的节奏。产品负责人发一句没有信息量的话就能拿两万多赞——订阅者对「Codex 额度」的敏感程度可见一斑。 <a class="read-more" href="https://x.com/thsottiaux/status/2137338978378641753" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
               <span class="voice-name">Aaron Levie</span>
               <span class="voice-handle">@levie · Box CEO</span>
               <span class="voice-tag">观点</span>
             </div>
-            <p class="voice-quote">「agent 的 bitter lesson 是真的：你为了让 agent 好用搭出来的脚手架，半衰期在我们见过的技术里前所未有。」他的判断是 agent 架构每隔 3~6 个月就会被模型新能力掀掉一次——两年前大家的时间都花在把 agent 限制到只做规定动作，现在正相反，「安全地扩大 agent 能做的事」才是主要工程。所以他要的是高度灵活、对旧设计毫无感情的架构：一旦某个东西被模型能力变得没有必要，第二天就该丢掉。337 赞。 <a class="read-more" href="https://x.com/levie/status/2137398295471509893" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「在软件行业 25 年，不到一年整个行业就翻了个面。」他说过去所有约束都在「写代码有多难」，所以交付永远追不上设计和规划；现在反过来了，写代码会成为整件事里最快的一段，规划、然后交付要拼命追。两个瓶颈正在出现：(1) 在写代码之前几步就知道该给客户做什么正确且连贯的东西；(2) 以安全、可靠的方式把产品送到客户手里。他的推论是：产品管理要快 10 倍、设计系统会变成金矿（不能被 UX 卡住）、测试/代码审查/安全基建必须大幅升级、连产品营销和发布节奏都失效了。「下一年科技公司会完全变样，基本上该重新想一遍所有事。」 <a class="read-more" href="https://x.com/levie/status/2137792466636152922" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · Latent Space · AI Engineer</span>
+              <span class="voice-tag">观察</span>
+            </div>
+            <p class="voice-quote">「Anthropic 2025 vs 2026 的 vibe shift，值得进哈佛商学院案例附录、供未来十年研究。」他补了一句自己的判断：有些反应是过度了，但「情绪就是情绪，而且其中一些确实是自摆乌龙」（引 @lulumeservey）。背景是 Anthropic 12 月中收紧研究用途护栏、下一代 Opus 会拦下预训练相关研究之后持续发酵的开发者反弹。 <a class="read-more" href="https://x.com/swyx/status/2137692204474978510" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Peter Yang</span>
               <span class="voice-handle">@petergyang · Practical AI · 教程作者</span>
-              <span class="voice-tag">工具</span>
+              <span class="voice-tag">观点</span>
             </div>
-            <p class="voice-quote">他觉得 Claude Projects 写应用和游戏很好用，因为可以并行推进多个功能；但做知识工作就不太合适，「我经常想在单条线索上深挖」。同一天他还怼了 Reddit 上那批「AI 做不出好东西」的玩家论调：「你得有多排斥新东西才会这么否认」（172 赞，比他讲 Claude Projects 那条高）。 <a class="read-more" href="https://x.com/petergyang/status/2137339572547883505" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">就 Anthropic 这次改动：负责上线的负责人应该去听听 @addyosmani、@edwinarbus 这类人——他们的整个职业生涯都押在 developer-first 上。「我希望他们明白，他们已经失去了很多开发者的信任（不只是 X 上的开发者），再发会进一步损伤信任的东西要当心。品牌是很重要的资产，保护它从谦逊开始，从倾听和回应开始——不管你觉得你有多聪明。」 <a class="read-more" href="https://x.com/petergyang/status/2137716606306504907" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Amjad Masad</span>
-              <span class="voice-handle">@amasad · Replit CEO</span>
-              <span class="voice-tag">观察</span>
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · OpenAI · Codex / ChatGPT</span>
+              <span class="voice-tag">产品</span>
             </div>
-            <p class="voice-quote">他在转引一条帖子时只写了一句：「兄弟做出了一个虚拟的 H-1B 劳务外包公司 😭」——1,653 赞，是今日除 Sottiaux 之外互动最高的一条。没有上下文，但「屏幕那一端的劳动力到底是谁」这个问题，在 agent 越来越多地扮演同事的一周里，被这条玩笑顶上了时间线。 <a class="read-more" href="https://x.com/amasad/status/2137255081410220336" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「我们考虑过发一点 spyware，但最后还是按剧本走：太平洋时间下午 4 点前发一次重置。玩得开心。」前半句接的是这两天大厂「监控」话题的梗，后半句仍是 Codex 额度重置的预告——延续他这几天用一句话吊着订阅者的节奏。 <a class="read-more" href="https://x.com/thsottiaux/status/2137685978311720999" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@trq212 · OpenAI · 前 Claude Code / Anthropic</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">「它用的是 iOS 兼容的浏览器运行时，所以不需要 Xcode——有点离谱。」另一条是他在试的用法：「我一直很喜欢喊我的 Dot，在城市里一边走一边聊想法，聊完让它去派生工作或者写笔记。」 <a class="read-more" href="https://x.com/trq212/status/2137766204886409402" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -148,25 +156,34 @@
               <span class="voice-handle">@rauchg · Vercel CEO</span>
               <span class="voice-tag">产品</span>
             </div>
-            <p class="voice-quote">「Vercel 的 2027 产品线让人流口水——有些是你们盼了很久的，有些会让你吃惊。让我们发布 ▲」（107 赞）。同一天他更受欢迎的是段子：「Mountain Dew 解决了 P vs NP。这一定是他们那个 Lean 证明的 zk-SNARK」（689 赞）。产品预热帖和玩笑帖差 6 倍互动，也是当下发布节奏的常态。 <a class="read-more" href="https://x.com/rauchg/status/2137359316642562251" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「把你 2026 年最好的 ship 拿出来看看」（Show me your best ship of 2026）；同日一条产品向的更具体：「真的能跑起来的 auto routing 😎」。年末晒作品加路由能力，是 Vercel 最近的两条主线。 <a class="read-more" href="https://x.com/rauchg/status/2137739150040383817" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Swyx</span>
-              <span class="voice-handle">@swyx · Latent Space · AI Engineer</span>
-              <span class="voice-tag">基建</span>
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">观点</span>
             </div>
-            <p class="voice-quote">「Hacker News 的单机架构十年完全没变，现在每天要服务 7000 万次访问——人加上 agent。」他贴出的配置是 Intel Xeon E5-2637 v4、FreeBSD、双路四核双超线程，数据用镜像 SSD、日志用镜像磁盘。153 赞。在所有人都在谈推理要上分布式的一周，这条是个安静的对照：一个日请求量千万级的站，核心仍是一台机器。 <a class="read-more" href="https://x.com/swyx/status/2137315027711643712" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「至少上一代大厂是偷看你、但把产品免费给你；这一代大厂要偷看你，还让你为它付钱。你居然能接受这种交易，那得是一点自尊都没有。」 <a class="read-more" href="https://x.com/amasad/status/2137584473013453165" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@zarazhangrui · Follow Builders · 作者</span>
+              <span class="voice-tag">产品</span>
+            </div>
+            <p class="voice-quote">「@catherineee_md 做了个漂亮的小网站，能把你 2026 年的 Wrapped 打成一张小票收据——它在 Instagram 上已经 18 万播放了（用 Pomelo 做的）。」她自己也在用同一工具快速改版自己的作品页面。 <a class="read-more" href="https://x.com/zarazhangrui/status/2137782433961726059" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
 
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 8 位建造者 · 15 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 8 位建造者，15 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-28 06:37 UTC<br>
-      生成于 2026-12-29T02:00:00Z
+      数据来源 · <strong>follow-builders feed · 11 位建造者 · 24 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 11 位建造者，24 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-29 06:28 UTC<br>
+      生成于 2026-12-30T02:00:00Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
