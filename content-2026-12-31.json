@@ -1,0 +1,101 @@
+{
+  "issue": {
+    "vol": "2026365",
+    "date": "2026年12月31日",
+    "weekday": "星期四",
+    "dateISO": "2026-12-31",
+    "tagline": "「计算的未来是一场对话」· 企业语音是仅次于 coding agents 的第二快增长用例 · 五个原语：语音优先 / sub-agents / 无限记忆 / 持续学习 / 生成式 UI"
+  },
+  "lead": {
+    "kicker": "今日主线",
+    "title": "「计算的未来是一场对话」：Daily 创始人 Kwindla 谈被 Deepgram 收购、Pipecat 与语音 AI——为什么推理模型反而拖慢了语音，以及他押注的未来软件五个原语",
+    "paras": [
+      "本期 Latent Space 的年末特辑请到 Kwindla Hultman Kramer——Daily 联合创始人兼 CEO、开源实时 AI 编排框架 Pipecat 的创造者。节目录制就在收购消息宣布当天：Daily 被 Deepgram 收购，他成了 Deepgram 的开源负责人。两家其实同龄，2016 年 YC 同一批；swyx 开场也提醒了时机：三周之内 Google 的 Gemini Live Duplex、Thinking Machines 的 interaction models、OpenAI 的 GPT Live 1.2（Skydive 的 API 版本）接连上线，实时多模态这条线重新烧了起来——而且 Skydive 背后跑的其实是个更小的模型，「盯着屏幕说话，本来就不需要超级聪明的模型」。",
+      "故事线很长也很典型：Daily 做的是全球低延迟 WebRTC 与电话基础设施（Epic 的远程医疗、Adobe 的播客、Indeed 的视频面试、Mercor 这类数据标注公司都跑在上面），2016 年融种子轮时他谈了 15 家 VC，12 家说「视频通话？我不信，我只打电话」。转折点是 2024 年的 GPT-4——那不是语音模型，是语言模型终于能好好对话了，Daily 于是全押 human-to-LLM 通信，把内部工具开源成 Pipecat。大约 9 个月前企业语音客服的需求突然垂直起飞（「编码代理之后第二快增长的用例」），Pipecat 顺势成了事实标准：200 多个插件、400 多名贡献者，AWS、NVIDIA、ServiceNow、Cisco、Salesforce 都标准化在它上面；他估摸现在每个 YC 批次里约三分之一的公司带语音 AI 组件。",
+      "技术上有三件事决定成败：延迟、长多轮对话的准确与可靠、以及「自然度」（恐怖谷那一套，打断处理、语气、让用户觉得你听懂了）。他直说 GPT-4.1 至今仍是生产环境语音用得最多的模型——因为它是最后一个非推理旗舰，明年 2 月才退役；推理模型多吐一堆 token 就把延迟吃光了，所以他们大量转向开源权重模型做后训练（Nemotron 3、Gemma，产出 Phone-LLM），甚至用开源模型做语音的比任何其他用例都多。端到端 speech-to-speech 模型在指令遵循、工具调用、延迟、成本、可观测性、灵活性上今天全面输给工程化拼装的多模型流水线；他公开的 AIEWF-Evals 基准（AI Engineer 大会礼宾语音智能体）里，目标「首个回答 token P95 低于 1500 毫秒」，很多最准的模型根本达不到。他还有个热观点：公开的通用 benchmark 弊大于利，因为测来测去测的是你自己的模拟器。",
+      "他对未来软件列了五个原语：一是语音无处不在，所有带人类界面的软件都要重构为语音优先输入；二是 sub-agents，也就是一堆并行推理循环（「把推理调用当函数调用看」，「我们再也写不出一个正则表达式了」）；三是超长上下文、几乎是无限记忆；四是持续学习；五是生成式 UI，界面由模型现场生成，他甚至觉得编程语言最终会消失。落到收购本身：条件很明确——Pipecat 必须继续开源、保持厂商中立，同时借力 Deepgram 约 150 人的 GTM 团队（累计约 600 亿次转录推理请求）；并且正在成立独立的 Pipecat Foundation，技术指导委员会里坐着 Deepgram 的竞争对手，管合并治理、生态运营和标准制定。"
+    ]
+  },
+  "podcast": {
+    "label": "本期播客",
+    "title": "「别把它当成客服功能」：Kwindla 讲实时 AI 的工程现实——thinker-talker 只是十步里的第一步，而语音一直在替别人提前踩坑",
+    "meta": "Latent Space · Kwindla Hultman Kramer（Daily 联创 / Deepgram 开源负责人）· 2026年12月30日",
+    "paras": [
+      "开场 swyx 回顾这三周：Gemini Live Duplex 1、Thinking Machines 的 interaction models、OpenAI GPT Live 1.2 同周落地，多模态「回归」；他的判断是语音的价值不在语音本身，而在实时交互——「我们说话比打字快三倍」，带宽也高，情绪、停顿、打断都在里面。Kwindla 则给了当天最直接的一句：语音绝对没有被解决，只是最难的活先落在了这里。",
+      "架构观点：不让语音循环被任何东西阻塞。无论是语音到语音、还是转写+LLM+TTS 的流水线，主循环都要快；慢的活（Jev 这类 System 1 模型、带思考预算的大模型、遗留企业系统、小分类器护栏）全部放到并行的异步循环里——他明确说「cascade」这个词已经不够用，真正难的是这些模型之间怎么共享上下文，所以他们开源了 Real-Time Context Standard（RCS）。thinker-talker 只是通往真正模块化的十步中的第一步，「还要挤掉那种每个回答都先说的『嗯让我查一下』」——「这种东西一行代码也能做，做不到就是你训练数据不够」。",
+      "为什么实验室不出语音模型：产业现在把全部注意力给了 coding agents（「Fireworks、Together 这些都说没余力想别的」），多轮对话数据一直不够，而语音交互积累的轮次比打字多得多、输入还更脏。他拿 Claude Code 现身说法：在 Anthropic 发布会现场用 Claude Code，撞到「Compacting」就不让你打字了——「语音这边做异步非阻塞压缩已经一年半了」。",
+      "本地与硬件：他在 DGX Spark 上做交互式语音编程环境，瓶颈是统一内存带宽，于是搞调度——同一时刻哪些 token 要、哪些不要；把语音合成（Gradium 的 CPU 语音模型 Phonon）挪到 CPU，只为把 GPU 的带宽和 prefill 时间腾给「第一句话」。音乐方向他自嘲是「Karaoke Bench 的唯一负责人」：早期访问的语音到语音模型能听懂音乐、唱得很好，一上线全被削掉。最后给外行的建议：训小模型其实很便宜——2B 级别，一张消费级或租的 RTX 6000 加上 Claude/Codex 就能认真做音频模型研究。"
+    ],
+    "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick"
+  },
+  "voices": {
+    "label": "建造者观点",
+    "items": [
+      {
+        "name": "Thibault Sottiaux",
+        "org": "OpenAI · Codex / ChatGPT",
+        "handle": "thsottiaux",
+        "tag": "产品",
+        "text": "年末的第三条：先是「早上好。明年第一件该改什么？任何不够复杂、或者还没完全跑顺的地方」——收了 1.4 万赞、1.1 万条回复；隔了一小时一句「什么时候合适？」；再一小时「OK，我们开始推了，太平洋时间下午 6 点前会陆续生效。短期最后一次，好好利用，节日快乐」。和前几轮一样，他没说清推的到底是什么，继续用一句话吊着订阅者。",
+        "url": "https://x.com/thsottiaux/status/2138086935554113935"
+      },
+      {
+        "name": "Swyx",
+        "org": "Latent Space · AI Engineer",
+        "handle": "swyx",
+        "tag": "观点",
+        "text": "三条论断：AGI 的必要且充分条件是「人类级别的实时智能」；输入阻塞式 compaction 是反模式，「2027 年必须死掉，Codex/Claude Code 至今还带着它简直是丢脸」；CoT/循环推理每一代都在变高效，但对大众和需要深度同步协作的场景是死路，本月 SkyDive、Thinky Interaction、Gemini Live 是往正确方向的一次大摆动（「bot/dot/duet 这些模式能解，但没人愿意把它当主路径」）。",
+        "url": "https://x.com/swyx/status/2138042198377803999"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "Vercel CEO",
+        "handle": "rauchg",
+        "tag": "观点",
+        "text": "「二十多年前我换到 Gentoo，一个让你显得超酷的 Linux 发行版——不用装 .deb/.rpm 的『简单模式』，而是用 Portage 从源码把一切编一遍。」它没成为主流，因为编译整个系统太费时间；但他觉得个人计算正走进一个「Gentoo 时代」：这一次所有软件都为你个人生成、加固、构建并验证，由编码代理完成。「基础积木来自开源，不是每个轮子都要重造，但最后那一公里组合会持续让你的电脑更快、更定制、也更安全——胜过信任不透明的第三方二进制。」",
+        "url": "https://x.com/rauchg/status/2138091180613398757"
+      },
+      {
+        "name": "Garry Tan",
+        "org": "Y Combinator CEO",
+        "handle": "garrytan",
+        "tag": "观点",
+        "text": "「AI 会在建公司这件事的很多工作上比我们强，所以创始人会变多——这是好消息。」他的理由是稀缺性：过去挡住大多数人的是把足够多的资源和智力凑到一起，也正因为此很多问题长期存在；「只要你足够在意一个问题、开始做了，你就离它被修好那么近」。同一天他还替 Alex Wang 澄清：NYT 标题把「我们都是蠢货」里的『我们』（含他自己）删掉了，明显是断章取义，而「我不认为 AI 让创始人变得多余，我倒认为它造出更多创始人」。",
+        "url": "https://x.com/garrytan/status/2138039505995419876"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "Vercel CEO",
+        "handle": "rauchg",
+        "tag": "观察",
+        "text": "「我心里有一张『让我真的服气的 AI 战绩』清单，也会记下背后是谁。我发现百分之百的时候，都是那些每天日夜都在想软件的、资深的老工程师——从系统工程突破到网络安全发现。」他给了个例外：游戏里艺术成分会让非专家也出彩；但最后那一公里（性能、产品可用性）非专家普遍过不去。「也许一句话总结：AI 对专家有『富者愈富』效应，值得让自己变得很强。」",
+        "url": "https://x.com/rauchg/status/2138007487752372594"
+      },
+      {
+        "name": "Dan Shipper",
+        "org": "Every CEO",
+        "handle": "danshipper",
+        "tag": "观点",
+        "text": "「这个时代要搞懂的一件重要事：品味不是一个『东西』。一旦它变成了一个东西，它就不再是品味了。」——在人人都在讨论「怎么训练品味」「品味能不能被 prompt」的年末，这句话挺煞风景。",
+        "url": "https://x.com/danshipper/status/2137837529751494941"
+      },
+      {
+        "name": "Amjad Masad",
+        "org": "Replit CEO",
+        "handle": "amasad",
+        "tag": "观察",
+        "text": "一条只有四个词的吐槽：「3D slop 时代。」同一天他还发了句哲学味的问题：「如果黎曼猜想被证明了，但周围没人能看懂，它还算被解决了吗？」——年末的 AI 圈，一边是证明级成果，一边是生成内容泛滥，两条推刚好并排。",
+        "url": "https://x.com/amasad/status/2138050687787221395"
+      }
+    ]
+  },
+  "blog": {
+    "label": "",
+    "items": []
+  },
+  "colophon": {
+    "source": "follow-builders feed · 11 位建造者 · 23 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 11 位建造者，23 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-30 06:28 UTC",
+    "generatedAt": "2026-12-31T02:00:00Z"
+  }
+}
