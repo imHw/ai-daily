@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 日报 · 2026年12月31日</title>
+<title>AI 日报 · 2027年1月1日</title>
 <style>
   :root{
     --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
@@ -77,30 +77,29 @@
 <body>
   <div class="wrap">
     <header class="masthead">
-      <div class="meta"><span>2026365</span><span>2026年12月31日 · 星期四</span></div>
+      <div class="meta"><span>2027001</span><span>2027年1月1日 · 星期五</span></div>
       <div class="wordmark">AI 日报<small>Builders Digest</small></div>
-      <div class="tagline">「计算的未来是一场对话」· 企业语音是仅次于 coding agents 的第二快增长用例 · 五个原语：语音优先 / sub-agents / 无限记忆 / 持续学习 / 生成式 UI</div>
+      <div class="tagline">「一半的个人破产来自医疗账单」· Commure CTO：70% 申诉由 agent 写好发出、90% 门户判定由 agent 完成 · 医院买的不是一个工具，是下一个采购周期的话事权</div>
     </header>
 
     <section class="lead">
       <div class="kicker">今日主线</div>
-      <h1>「计算的未来是一场对话」：Daily 创始人 Kwindla 谈被 Deepgram 收购、Pipecat 与语音 AI——为什么推理模型反而拖慢了语音，以及他押注的未来软件五个原语</h1>
-      <p>本期 Latent Space 的年末特辑请到 Kwindla Hultman Kramer——Daily 联合创始人兼 CEO、开源实时 AI 编排框架 Pipecat 的创造者。节目录制就在收购消息宣布当天：Daily 被 Deepgram 收购，他成了 Deepgram 的开源负责人。两家其实同龄，2016 年 YC 同一批；swyx 开场也提醒了时机：三周之内 Google 的 Gemini Live Duplex、Thinking Machines 的 interaction models、OpenAI 的 GPT Live 1.2（Skydive 的 API 版本）接连上线，实时多模态这条线重新烧了起来——而且 Skydive 背后跑的其实是个更小的模型，「盯着屏幕说话，本来就不需要超级聪明的模型」。</p>
-          <p>故事线很长也很典型：Daily 做的是全球低延迟 WebRTC 与电话基础设施（Epic 的远程医疗、Adobe 的播客、Indeed 的视频面试、Mercor 这类数据标注公司都跑在上面），2016 年融种子轮时他谈了 15 家 VC，12 家说「视频通话？我不信，我只打电话」。转折点是 2024 年的 GPT-4——那不是语音模型，是语言模型终于能好好对话了，Daily 于是全押 human-to-LLM 通信，把内部工具开源成 Pipecat。大约 9 个月前企业语音客服的需求突然垂直起飞（「编码代理之后第二快增长的用例」），Pipecat 顺势成了事实标准：200 多个插件、400 多名贡献者，AWS、NVIDIA、ServiceNow、Cisco、Salesforce 都标准化在它上面；他估摸现在每个 YC 批次里约三分之一的公司带语音 AI 组件。</p>
-          <p>技术上有三件事决定成败：延迟、长多轮对话的准确与可靠、以及「自然度」（恐怖谷那一套，打断处理、语气、让用户觉得你听懂了）。他直说 GPT-4.1 至今仍是生产环境语音用得最多的模型——因为它是最后一个非推理旗舰，明年 2 月才退役；推理模型多吐一堆 token 就把延迟吃光了，所以他们大量转向开源权重模型做后训练（Nemotron 3、Gemma，产出 Phone-LLM），甚至用开源模型做语音的比任何其他用例都多。端到端 speech-to-speech 模型在指令遵循、工具调用、延迟、成本、可观测性、灵活性上今天全面输给工程化拼装的多模型流水线；他公开的 AIEWF-Evals 基准（AI Engineer 大会礼宾语音智能体）里，目标「首个回答 token P95 低于 1500 毫秒」，很多最准的模型根本达不到。他还有个热观点：公开的通用 benchmark 弊大于利，因为测来测去测的是你自己的模拟器。</p>
-          <p>他对未来软件列了五个原语：一是语音无处不在，所有带人类界面的软件都要重构为语音优先输入；二是 sub-agents，也就是一堆并行推理循环（「把推理调用当函数调用看」，「我们再也写不出一个正则表达式了」）；三是超长上下文、几乎是无限记忆；四是持续学习；五是生成式 UI，界面由模型现场生成，他甚至觉得编程语言最终会消失。落到收购本身：条件很明确——Pipecat 必须继续开源、保持厂商中立，同时借力 Deepgram 约 150 人的 GTM 团队（累计约 600 亿次转录推理请求）；并且正在成立独立的 Pipecat Foundation，技术指导委员会里坐着 Deepgram 的竞争对手，管合并治理、生态运营和标准制定。</p>
+      <h1>「美国人不信你，他只信钱」：Commure CTO Dhruv Parthasarathy 讲 AI Agent 怎么啃下医疗里最脏的那段——从抽血显微镜到 3000 亿美元的账单战争</h1>
+      <p>本期 Latent Space 请到 Dhruv Parthasarathy，Commure 的联合创始人兼 CTO。这家公司现在卖的是「跑一家诊所所需的一切」：接诊（AI 呼叫中心 + 传真转介识别）、排班、保险核验与事前授权、问诊与病历（ambient AI 记录）、编码、递单、对账、催收申诉——一套 AI 原生、自动化优先的整机平台。但他讲得很实：这不是一次性的大设计，是一条被钱逼出来的路。</p>
+          <p>起点是 CNN 刚火那几年做的一台抽血显微镜：采一滴血做血涂片，拍片、分类、计数，跑出 CBC 面板（白细胞、中性粒、淋巴、嗜酸……），拿到了 FDA 许可，如今还有数千名肿瘤患者在家用它测血常规——因为化疗把中性粒细胞打到太低（neutropenia），一个小感染就要命，他们等不起实验室。做下去才发现真问题不在设备：医生要能对这项服务开票才划得来，于是他们去接了 Remote Patient Monitoring 的计费，结果撞上一堵墙——「完成服务」到「可靠收到钱」之间，在美国医疗里根本没有一条现成的路。于是他们先给自己的产品写计费系统，再写成整个诊所的计费平台，再补上病历、EHR、接诊，最后 2023 年 10 月和 General Catalyst 孵化的 Commure（客户是 HCA、Jefferson 这类巨无霸）合并：一边是 200 人以内的独立诊所，一边是最大的医院集团，两家体量相当。——这个行业最脏的那一段，就是这么一层层被揭开的。</p>
+          <p>他先花了一半时间给外行讲清美国医疗的支付结构，因为不这样的话后面的一切都听不懂：付钱的人不是接受服务的人；CMS（Medicare/Medicaid）的 fee schedule 是全国的锚，约 22% 的支出是 Medicare，私人保险通常按 Medicare 的 1.3 倍签；同一个 United 名下有五千种子保单，每种都可能是另一个申诉地址；「首过通过率」经营得好的诊所也就 80% 上下，意味着每五到六单就有一单被拒；更别提多头保单、次级保险、少付检测（underpayment detection）、EOB/ERA 对账、银行流水逐笔匹配。「超过一半的个人破产来自医疗账单」——他说这是他最没法接受的一条：在美国，医疗是绑在雇佣关系上的。</p>
     </section>
 
 
     <div class="section-label"><span>本期播客</span></div>
     <section class="article">
-      <h2>「别把它当成客服功能」：Kwindla 讲实时 AI 的工程现实——thinker-talker 只是十步里的第一步，而语音一直在替别人提前踩坑</h2>
-      <div class="meta-line">Latent Space · Kwindla Hultman Kramer（Daily 联创 / Deepgram 开源负责人）· 2026年12月30日</div>
-      <p>开场 swyx 回顾这三周：Gemini Live Duplex 1、Thinking Machines 的 interaction models、OpenAI GPT Live 1.2 同周落地，多模态「回归」；他的判断是语音的价值不在语音本身，而在实时交互——「我们说话比打字快三倍」，带宽也高，情绪、停顿、打断都在里面。Kwindla 则给了当天最直接的一句：语音绝对没有被解决，只是最难的活先落在了这里。</p>
-          <p>架构观点：不让语音循环被任何东西阻塞。无论是语音到语音、还是转写+LLM+TTS 的流水线，主循环都要快；慢的活（Jev 这类 System 1 模型、带思考预算的大模型、遗留企业系统、小分类器护栏）全部放到并行的异步循环里——他明确说「cascade」这个词已经不够用，真正难的是这些模型之间怎么共享上下文，所以他们开源了 Real-Time Context Standard（RCS）。thinker-talker 只是通往真正模块化的十步中的第一步，「还要挤掉那种每个回答都先说的『嗯让我查一下』」——「这种东西一行代码也能做，做不到就是你训练数据不够」。</p>
-          <p>为什么实验室不出语音模型：产业现在把全部注意力给了 coding agents（「Fireworks、Together 这些都说没余力想别的」），多轮对话数据一直不够，而语音交互积累的轮次比打字多得多、输入还更脏。他拿 Claude Code 现身说法：在 Anthropic 发布会现场用 Claude Code，撞到「Compacting」就不让你打字了——「语音这边做异步非阻塞压缩已经一年半了」。</p>
-          <p>本地与硬件：他在 DGX Spark 上做交互式语音编程环境，瓶颈是统一内存带宽，于是搞调度——同一时刻哪些 token 要、哪些不要；把语音合成（Gradium 的 CPU 语音模型 Phonon）挪到 CPU，只为把 GPU 的带宽和 prefill 时间腾给「第一句话」。音乐方向他自嘲是「Karaoke Bench 的唯一负责人」：早期访问的语音到语音模型能听懂音乐、唱得很好，一上线全被削掉。最后给外行的建议：训小模型其实很便宜——2B 级别，一张消费级或租的 RTX 6000 加上 Claude/Codex 就能认真做音频模型研究。</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=Qsw8ZwEOick">收听原片 ↗</a>
+      <h2>「你在和对方打一场双边的战争」：agent 写申诉、agent 去门户查判定，对面也是 agent——医疗里最赚钱的位置是让每一单第一次就发干净</h2>
+      <div class="meta-line">Latent Space · Dhruv Parthasarathy（Commure 联合创始人 / CTO）· 2026年12月31日</div>
+      <p>AI 在这行的位置，他用几个数字给出来了：Commure 的 agent 现在承担了大部分计费工作——70% 的申诉由 agent 撰写并发出，进门户拿判定这个动作约 90% 由 agent 完成。但他明确说电话是最没杠杆的一环：各家保险的合约里本来就写着不许 bot 打电话，一旦被识别出来对方可以直接停你这条线；而且你对着的是离决策十万八千里的外包坐席。「大家总想着把电话自动化，钱根本不在那儿。钱在你第一次就把单子发干净。」一旦被拒进入来回拉锯，这笔应收的期望值就已经掉下来了——像新车落地贬值。</p>
+          <p>对面也在上 agent。他形容这是一场「双边的战争」：保险公司有策略性地超额拒付，赌你不会为了几百块去耗时间（你的时间成本远高于他们的），所以少付检测、逐笔对账这些活必须做；一些大诊所每月把欠款打包去本地仲裁庭告保险公司，这很常见。电话、门户、清账所各用一套文件格式，没有一个统一的邮箱。真正能改命的是前段：接诊（AI 语音接电话 + 读转介传真）本质是线索转化——谁先摸到那份转诊单，病人就归谁，大医院靠人多和系统压过小诊所，这就是「泄漏率（leakage）」那套逻辑：膝盖问题有 100 美元的全周期花费，医院想的是怎么让 99 美元留在自己网络里。</p>
+          <p>采购周期是他给的最硬的一块地图：2022–2024 年所有 CIO 都被顾问告知「你必须买一个 ambient scribe」——那个窗口已被吃干榨尽，点状方案的三年前还行，今天没戏了，EHR 自己也开始做；语音 agent 大概一年半前才真的可用，医院采购大概走了半年；眼下的热档是 AI 原生计费（CEO 都在问「AI 不是该让账单部门更高效吗」）和转介管理。他押的下一个 18 个月：采购会从点状方案回归平台、回归 EHR 本身（「管不了这么多零散方案，我要对整个系统有控制权」）；计费工具要让账单员产能涨 10 倍；以及工具从「效率」转向「增长」——获客、复购、留存都会被塞进 system of record。他还补了一刀：Epic 只盯学术医学中心和超大医院，市场上还有一半的人挂在旧 EHR 上。</p>
+          <p>最后两段落回组织。工程上他们现在是「更多时间花在设计上」——产品设计和技术设计都要提前做完，因为「AI 让每一支箭都变粗了」：方向不对时会以更快的速度、更猛的力度冲出去，做错的代价大幅上升；原型的质量好到可以跳过 MVP 阶段，产品押注的确定性更高；角色也在变模糊，前端要碰设计系统和后端。forward deployed engineer 他们做了三年多——医院 CEO 说「AI 已经来了，你们想办法」，中层不知道怎么下手，所以得有个人去把「我要效率」翻译成产品方向；招的是通才、爱见到客户、能同时想短期和长期（否则就成了咨询公司），和 Palantir 当年那套数据仓库 + 应用生成器的逻辑同源。他举了 General Catalyst 自己买下俄亥俄的 Summa Health 当例子：不是拿它当实验室，是「把钱押在自己嘴上」，像 Anthropic 用自家模型写代码然后报出 10 倍效率那样，得有人示范。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=RlczppXDDs8">收听原片 ↗</a>
     </section>
 
     <div class="section-label"><span>建造者观点</span></div>
@@ -111,7 +110,7 @@
               <span class="voice-handle">@thsottiaux · OpenAI · Codex / ChatGPT</span>
               <span class="voice-tag">产品</span>
             </div>
-            <p class="voice-quote">年末的第三条：先是「早上好。明年第一件该改什么？任何不够复杂、或者还没完全跑顺的地方」——收了 1.4 万赞、1.1 万条回复；隔了一小时一句「什么时候合适？」；再一小时「OK，我们开始推了，太平洋时间下午 6 点前会陆续生效。短期最后一次，好好利用，节日快乐」。和前几轮一样，他没说清推的到底是什么，继续用一句话吊着订阅者。 <a class="read-more" href="https://x.com/thsottiaux/status/2138086935554113935" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">年末一条道歉：十二月两周里一起发了 GPT-6.3 Astra、原生音视频理解、Codex 的 Persistent mode、Skydive、GPT-Live-1.2、GPT-Ada，「数量上我们本应更透明」——Astra 给了 3 倍额度，他自己看着这个数字在往下掉、几次出手干预。「你不该为了知道今晚睡不睡得着觉，去把 X 的通知打开。这不合适。」他还自认：额度什么时候重置是人决定的，这一次那个决定的人是我；而在宣布「今年最后一次重置」的时候，下一个重置已经排好了。「明天见。」 <a class="read-more" href="https://x.com/thsottiaux/status/2138488687654748540" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -120,25 +119,7 @@
               <span class="voice-handle">@swyx · Latent Space · AI Engineer</span>
               <span class="voice-tag">观点</span>
             </div>
-            <p class="voice-quote">三条论断：AGI 的必要且充分条件是「人类级别的实时智能」；输入阻塞式 compaction 是反模式，「2027 年必须死掉，Codex/Claude Code 至今还带着它简直是丢脸」；CoT/循环推理每一代都在变高效，但对大众和需要深度同步协作的场景是死路，本月 SkyDive、Thinky Interaction、Gemini Live 是往正确方向的一次大摆动（「bot/dot/duet 这些模式能解，但没人愿意把它当主路径」）。 <a class="read-more" href="https://x.com/swyx/status/2138042198377803999" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Guillermo Rauch</span>
-              <span class="voice-handle">@rauchg · Vercel CEO</span>
-              <span class="voice-tag">观点</span>
-            </div>
-            <p class="voice-quote">「二十多年前我换到 Gentoo，一个让你显得超酷的 Linux 发行版——不用装 .deb/.rpm 的『简单模式』，而是用 Portage 从源码把一切编一遍。」它没成为主流，因为编译整个系统太费时间；但他觉得个人计算正走进一个「Gentoo 时代」：这一次所有软件都为你个人生成、加固、构建并验证，由编码代理完成。「基础积木来自开源，不是每个轮子都要重造，但最后那一公里组合会持续让你的电脑更快、更定制、也更安全——胜过信任不透明的第三方二进制。」 <a class="read-more" href="https://x.com/rauchg/status/2138091180613398757" target="_blank" rel="noopener">原推 →</a></p>
-          </article>
-
-          <article class="voice">
-            <div class="voice-head">
-              <span class="voice-name">Garry Tan</span>
-              <span class="voice-handle">@garrytan · Y Combinator CEO</span>
-              <span class="voice-tag">观点</span>
-            </div>
-            <p class="voice-quote">「AI 会在建公司这件事的很多工作上比我们强，所以创始人会变多——这是好消息。」他的理由是稀缺性：过去挡住大多数人的是把足够多的资源和智力凑到一起，也正因为此很多问题长期存在；「只要你足够在意一个问题、开始做了，你就离它被修好那么近」。同一天他还替 Alex Wang 澄清：NYT 标题把「我们都是蠢货」里的『我们』（含他自己）删掉了，明显是断章取义，而「我不认为 AI 让创始人变得多余，我倒认为它造出更多创始人」。 <a class="read-more" href="https://x.com/garrytan/status/2138039505995419876" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">开火 AI 检测工具：Pangram 的假阳性率高到离谱，「他们还在宣传句子级检测？？你要累积多少熵才能对『100% 是 AI 写的』有把握——前提还是你知道模型是哪一个」。他说有人被一个坏工具围攻到服软，提醒另一面：「有些人写得多，所以是 AI 写得像他，而不是他写得像 AI。」同一天他还把 2027 年首届 AI Engineer 的议题清单定了：Evals、Graphs、Security、Frontier AI、Sovereign AI、Context(MCP)、Outcome Engines、Verifiable Systems、System One models、Product Engineering、Technical Leadership——伦敦，投稿明天截止。 <a class="read-more" href="https://x.com/swyx/status/2138456364330443216" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
@@ -147,34 +128,61 @@
               <span class="voice-handle">@rauchg · Vercel CEO</span>
               <span class="voice-tag">观察</span>
             </div>
-            <p class="voice-quote">「我心里有一张『让我真的服气的 AI 战绩』清单，也会记下背后是谁。我发现百分之百的时候，都是那些每天日夜都在想软件的、资深的老工程师——从系统工程突破到网络安全发现。」他给了个例外：游戏里艺术成分会让非专家也出彩；但最后那一公里（性能、产品可用性）非专家普遍过不去。「也许一句话总结：AI 对专家有『富者愈富』效应，值得让自己变得很强。」 <a class="read-more" href="https://x.com/rauchg/status/2138007487752372594" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">一条把 2026 过完了的比喻：「每一粒沙都是一个被合并的 PR。2026 年是一次巨大的加速。2027 年还会更快。」同一天他还更新了一份技术指南，把 P-256 / Ed25519 正式标为弃用——一年的速度与一年的清理，两条推并排。 <a class="read-more" href="https://x.com/rauchg/status/2138451554386813098" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
-              <span class="voice-name">Dan Shipper</span>
-              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · Box CEO</span>
               <span class="voice-tag">观点</span>
             </div>
-            <p class="voice-quote">「这个时代要搞懂的一件重要事：品味不是一个『东西』。一旦它变成了一个东西，它就不再是品味了。」——在人人都在讨论「怎么训练品味」「品味能不能被 prompt」的年末，这句话挺煞风景。 <a class="read-more" href="https://x.com/danshipper/status/2137837529751494941" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「很难找到哪个职业的专家愿意回到从前。」他说 coding 已经是这样：绝大部分时间原本花在既不光鲜又不产生直接客户价值的必要工序上，现在这个比例几乎完全倒转——精力更多给了有意思的部分，交付到客户手里的反馈回路从「几个月」变成「几天」。他也留了余地：不是每个职业都有这种收益，但医生、建筑师、律师里已经有大量类似的故事，共同点是「有大量你入行不是为了做的重复性长尾工作」。 <a class="read-more" href="https://x.com/levie/status/2138161568659677228" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Madhu Guru</span>
+              <span class="voice-handle">@realmadhuguru · Meta AI 高级总监（前 Google · Gemini/Veo/Nano Banana）</span>
+              <span class="voice-tag">观察</span>
+            </div>
+            <p class="voice-quote">跟本期播客撞上的一条：AI 对医疗影响的「先行指标」，可能是病人看完 AI 研究之后带进诊室的问题质量。他两次就诊都带着自己的 AI 研究笔记，医生认为其中一些假设可信、欣赏他提的检查思路，两位都要求他分享详细笔记并跟进。「AI 应用还这么早期，它的影响大概还在医疗旅程的前段——病人自己研究、医患对话、诊断探索；对健康结局的大规模影响要更久才量得出来。」他也在问有没有人看到这方面的数据。 <a class="read-more" href="https://x.com/realmadhuguru/status/2138414517575107061" target="_blank" rel="noopener">原推 →</a></p>
           </article>
 
           <article class="voice">
             <div class="voice-head">
               <span class="voice-name">Amjad Masad</span>
               <span class="voice-handle">@amasad · Replit CEO</span>
+              <span class="voice-tag">观点</span>
+            </div>
+            <p class="voice-quote">「很多做 AI 的人明显仇视人类、想毁掉你在乎的一切，这不奇怪。」他说这正是他站出来替黄仁勋说话的原因之一——「少数相信 AI 应该是处于人类控制之下、人人可用的工具，并且 AI 安全是一个可解的技术问题的领导者」；「尤其如果你不是一睁眼就是个失败者」。他也把矛头指向政界：黄被当替罪羊，因为同样有一股厌人的政治立场。 <a class="read-more" href="https://x.com/amasad/status/2138187559565971732" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@mattturck · FirstMark Capital · MAD Podcast</span>
               <span class="voice-tag">观察</span>
             </div>
-            <p class="voice-quote">一条只有四个词的吐槽：「3D slop 时代。」同一天他还发了句哲学味的问题：「如果黎曼猜想被证明了，但周围没人能看懂，它还算被解决了吗？」——年末的 AI 圈，一边是证明级成果，一边是生成内容泛滥，两条推刚好并排。 <a class="read-more" href="https://x.com/amasad/status/2138050687787221395" target="_blank" rel="noopener">原推 →</a></p>
+            <p class="voice-quote">「顶级机构的自我强化闭环」：常春藤招的是最被预先认证过的孩子；顶级 VC 挑的是最容易辨认的创始人；顶级投行选的是最可能被收购的公司。「被预定的成功反过来加固了品牌。重复。」——年末给精英生产线上的一张速写。 <a class="read-more" href="https://x.com/mattturck/status/2138332816811450601" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · Every CEO</span>
+              <span class="voice-tag">产品</span>
+            </div>
+            <p class="voice-quote">把一年前给 2026 年做的预测拿出来逐条打分：说中了——「agent 原生软件之年」、AI 订阅像新的手机流量套餐、知识工作者离开终端、两个切片的团队（一个海盗、一个建筑师）、公司级 agent 胜过个人 agent、AI 创造更多工作而非大规模失业；猜错了——Cursor 那条。节目里还专门聊了「他宁愿读 AI 写作的场合」。 <a class="read-more" href="https://x.com/danshipper/status/2138273921585774879" target="_blank" rel="noopener">原推 →</a></p>
           </article>
     </section>
 
 
 
     <footer class="colophon">
-      数据来源 · <strong>follow-builders feed · 11 位建造者 · 23 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
-      覆盖 11 位建造者，23 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-30 06:28 UTC<br>
-      生成于 2026-12-31T02:00:00Z
+      数据来源 · <strong>follow-builders feed · 11 位建造者 · 19 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 11 位建造者，19 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-31 06:29 UTC<br>
+      生成于 2027-01-01T02:00:00Z
       <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
     </footer>
   </div>
