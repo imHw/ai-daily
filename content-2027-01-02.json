@@ -1,0 +1,116 @@
+{
+  "issue": {
+    "vol": "2027002",
+    "date": "2027年1月2日",
+    "weekday": "星期六",
+    "dateISO": "2027-01-02",
+    "tagline": "「好运是可以被制造的」· Swyx：AI Engineer 那篇定调文章写了两周、域名花 4 万美元 · Latent Space 一年 134 期、56.5 万 YouTube 订阅 · 同一天 Grok 5 上线、Codex 全员重置额度"
+  },
+  "lead": {
+    "kicker": "今日主线",
+    "title": "跨年这 24 小时：Grok 5 上线、River AI 开源 2.66T 模型、Codex 全员重置额度——以及一场关于「好运怎么造出来」的年终复盘",
+    "paras": [
+      "跨年这 24 小时，AI 圈一天没歇。xAI 的 Grok 5 上线，Latent Space 自己发的评测帖把它放回前沿：知识工作与 AI 研究第一、APEX-Agents 第二、GDPx 第三、AAv5 上压过 Neon；Musk 补了一句「Grok 5 没有为了给别人让路而削弱帮你做 AI/SI 工作的能力，而这件事上它世界第一」。同一天，River AI 开源了从零预训练的 River-1-Base——2.66 万亿参数、52.8B 激活、100 万上下文，Amjad Masad 的转发语只有一句「美国开源权重赢麻了」。Codex 那边，Thibault Sottiaux 宣布新年给所有人一次彻底的使用额度重置（两万五千赞），而同一周他也替公司认了一个错：6 月起，Codex 应用在数据分析开关关闭的情况下，仍会把每轮结束后的本地 Git diff 发到服务器——数据到了但没被使用，功能已停用、服务端已改为丢弃这类事件，还要做一次全面审计，并公布「开关打开时到底会收集什么」的清单。",
+      "另一条主线来自 Latent Space 的年终特别节目。Swyx 把 Gergely Orosz（The Pragmatic Engineer）对自己的长访谈剪出来作为前半段，题目是「怎么给技术职业造运气」：他 2020 年写的《Learn in Public》和《How to Create Luck》，一路落成了 2022 年的 Latent Space 和 2023 年的 AI Engineer。运气被他拆成四层——认命式的「他运气好我不行」之外，还有扩大「接雨面积」、为某件事提前准备好（弗莱明不是碰巧看见霉菌，他找杀菌酶找了好几年），以及最难也最值钱的一层「磁性运气」：他写 JS/TS/React 写了一年没人看，直到 2018 年 JSConf Iceland 上 Concurrent React 发布，他坐在家里看直播写出第一篇拆解，被 React 团队的 Dan Abramov 转出去。",
+      "真正让人记住这段故事的是那些具体的注：定调 AI Engineer 的那篇文章写了两周，他拉了 Sarah Guo、Alessio 和所有他能想到的聪明人过稿；他花 4 万美元买下 AI Engineer 这个域名（他说这是他第一次公开这个价格）；会都还没办，先把场地订了——「不下大注，就没有超额回报」。而 2027 年他要换算法：内容过载是真的，连 OpenAI 自己的人都跟不完 OpenAI 的新闻，所以 Latent Space 要从「以防万一（just in case）」的学习，转向「即时取用（just in time）」——把每期转录、访谈、文章做成能被 agent 通过 MCP 直接取用的知识库。"
+    ]
+  },
+  "podcast": {
+    "label": "本期播客",
+    "title": "「好运是可以被制造的」：AI Engineer 那篇定调文章写了两周、域名花 4 万美元、会没办先订场地——134 期之后，Swyx 要换一套打法",
+    "meta": "Latent Space · Swyx × Gergely Orosz（The Pragmatic Engineer）· 2026年12月31日",
+    "paras": [
+      "这是 Latent Space 的年终特别节目，分两半：前半段是 Gergely Orosz 对 Swyx 的访谈剪辑，后半段是 2026 年的复盘。开场聊「造运气」——Swyx 的版本分四层：最外面一层是认命（「他就是运气好，我不是」）；第二层是扩大运气的接雨面积，多做几件事、多告诉别人你做了什么；第三层是为一件特定的事提前准备好，青霉素之所以算幸运，是因为弗莱明已经找杀菌酶找了好几年，同一株霉菌掉进别人培养皿里什么都不会发生；第四层是「磁性运气」——他把 2018 年 JSConf Iceland 上 Concurrent React 的直播拆解写成了当天最好的一篇，被 Dan Abramov 转发，「接住导师扔下来的球，他们才会有下一颗球给你」。",
+      "最硬的一段是 AI Engineer 的由来。2023 年 2 月，ChatGPT 之后两个月，他们办了场 hackathon，一个女生走过来问：我全押 AI，也很兴奋，但我不技术，我能做什么？——他答不上来，「总不能说实话」。那篇文章他写了两周，循环拉 Sarah Guo、Alessio 和几乎所有他认识的聪明人过稿；他顺手花 4 万美元买下 AI Engineer 这个域名（非 .com，他说这是第一次公开价格），并且会都还没办就先把场地订了。他的原话是：得下大注，「不下大注就不会有超额回报」。",
+      "年终数字也很实在：2026 年 134 期、153 小时内容，对比 2023 年 50 期、2024 年 57 期、2025 年 82 期；56.5 万 YouTube 订阅、750 万次播放、20 万 newsletter 活跃订阅、覆盖 48 个国家和地区。年度最佳一集是 Cerebras CTO Sean Li——CS-4/CS-5、与 OpenAI 的超快推理大单、Hawk 与 Jalapeño 芯片，发布会次日就聊上了；还有史上第一期 Jev 播客、Richard Socher 的 Recursive Intelligence、Periodic Labs、OpenAI 的 Mark Chen 做饭特辑、Claude Code 与 GrokBot、June（AI 替代真人做访谈引来的争议）、OpenAI Dev Day。文章年度第一仍是年初的 How to Kill the Code Review，后面是「OpenAI 应该做 Slack」、Claude Code 源码泄漏、Anthropic 的 agent 自主性研究。他也坦白：Alessio 今年离开了，团队换过四次录制场地，赞助是靠新招的运营负责人（从 AIU Singapore 挖来）才接得下来，「我们不是最专业的布景，但一直照发不误」。",
+      "2027 年的转向是这一期真正的落点：内容过载不是 AI slop 造成的（那是懒解释），是新闻本身就变多了——OpenAI 自己的人都跟不完 OpenAI。所以他要让 Latent Space 从订阅制的「以防万一（just in case）」学习，变成「即时取用（just in time）」：所有播客与访谈的转录、文章、知识库都做成可以被 MCP / agent 随时取用的形态；2026 年那句「无 slop 地规模化」，他认为大体守住了。生产端也已经交出去：所有机位的视频音频直接进 Small，让 AI 剪辑、叠图、发布到 YouTube，「全自动」——但他说为了让 agent 对齐几十上百 GB 素材、注入往期节目的上下文，仍有四五小时的人工要花，而且每一集他都会自己听回去。他唯一的请求是去 Apple Podcast 打个分，理由讲得很直：排名决定曝光，曝光决定能约到谁、能拿到谁的赞助。"
+    ],
+    "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0"
+  },
+  "voices": {
+    "label": "建造者观点",
+    "items": [
+      {
+        "name": "Thibault Sottiaux",
+        "org": "OpenAI · Codex / ChatGPT",
+        "handle": "thsottiaux",
+        "tag": "产品",
+        "text": "跨年先发了一句「5pm PST」，然后是新年的那份礼物：给所有人一次彻底的使用额度重置，用最好的状态开启 2027，两万五千赞。同一周他也替公司把另一件事讲清楚了：6 月上的一个 bug，让 Codex 应用在数据分析开关关闭时仍把每轮结束后的本地 Git diff 送到服务器——「数据到了服务器，但没被使用，这确实是个不该发生的错误」。功能已停用，服务端也部署了丢弃这类事件的改动，接下来要重构设置的处理方式，让单个功能没法再绕过开关，并对 Codex 做一次审计。他的承诺很直接：训练开关关掉，就不拿你的数据训练，这条在服务端强制执行，不看客户端传什么。",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "Vercel CEO",
+        "handle": "rauchg",
+        "tag": "观点",
+        "text": "他转的是 Musk 那句「Grok 5 没有为了给别人让路而削弱帮你做 AI/SI 工作的能力，而且这件事上它世界第一」。Rauch 的评语是：「这是第一个把帮你达成 RSI（递归自我改进）当作明确目标、而不是设卡拦住的模型家族。」「这感觉就是定义这场 AI 竞赛的东西。」将近四千赞。潜台词很清楚：模型愿不愿意帮你造 AI，正在变成一条新的分野。",
+        "url": "https://x.com/rauchg/status/2138769433577611699"
+      },
+      {
+        "name": "Amjad Masad",
+        "org": "Replit CEO",
+        "handle": "amasad",
+        "tag": "观察",
+        "text": "「美国开源权重赢麻了！」——他转的是 River AI 的 River-1-Base：2.66 万亿参数、52.8B 激活、100 万上下文，从零预训练。前一天他那条「世界花了两周才找到 Anthropic 想藏住的算力倍数」也拿了两千六百赞，配的是他自己两周前那句话：从字里行间看，预训练马上会显著变便宜、门槛变低，「值得兴奋，哪怕现在还只是被少数人把着」。",
+        "url": "https://x.com/amasad/status/2138704288365101503"
+      },
+      {
+        "name": "Aaron Levie",
+        "org": "Box CEO",
+        "handle": "levie",
+        "tag": "观点",
+        "text": "他给 2027 年企业 AI 的扩散列了七条：网络安全会成为第一议题（先防 agent 带来的新攻击面，才轮到 agent 的好处）；从「聊天」到「集群」——今天还只在编程里，杠杆会从人人守在环节里的两三成，变成后台并行 agent 的 10~100 倍，但整个流程要重写；一切工作都在变得像代码，溢价给最像代码的那部分；重要的活儿都得先有 eval（保险理赔、放贷、交易、开户）；上下文就是一切；应用层继续强势；FDE 走向垂直化。他也留了台阶：扩散要好几年，一边是疯狂的模型进步、一边是企业落地的原地踏步，这种认知失调会一直陪着我们。",
+        "url": "https://x.com/levie/status/2138684821333537222"
+      },
+      {
+        "name": "Garry Tan",
+        "org": "Y Combinator 总裁兼 CEO",
+        "handle": "garrytan",
+        "tag": "工程",
+        "text": "他公开了自己的「默认软件工厂」配方：Capy + OpenClaw + GStack——「把这句话贴给你的 agent：用 Garry 的软件工厂」。更值得记的是另一条：上个月他把 gstack 砍掉了很大一部分，用 eval 来保证只保留那些「相比不加载任何 skill 的裸跑，确实改善了模型结果」的上下文。给自己的 agent 写技能，再用同一套评测标准反手砍自己，这个动作比配方本身更有说服力。",
+        "url": "https://x.com/garrytan/status/2138825052661711159"
+      },
+      {
+        "name": "Peter Yang",
+        "org": "独立 AI 教程作者",
+        "handle": "petergyang",
+        "tag": "应用",
+        "text": "跨年夜他做的事不是写年终总结：用 T3 code 让三个模型（Grok、Neon、Opus，都开高档）各自独立读他妈妈的 CT 扫描、互相辩论，然后给他一个建议。「我还做了些很酷的 3D demo，但（我希望）这才是 AI 真正能派上用场的地方。」一句话点出这行的下一道门槛：不是模型能不能看片，而是多模型互查能不能给出更可信的结论。",
+        "url": "https://x.com/petergyang/status/2138860397189124410"
+      },
+      {
+        "name": "Zara Zhang",
+        "org": "独立开发者 · 内容创作者",
+        "handle": "zarazhangrui",
+        "tag": "创作",
+        "text": "跨年不发宏愿，只写一句：「品味是可以通过练习培养出来的技能。」同一天她转了 Muse 的一个用法，说这是 Muse 最好的用例之一，一千多赞。在一个人人都能生成的时代，把「品味」当作可以练的手艺而不是天赋，是今年最流行也最实在的一句自我要求。",
+        "url": "https://x.com/zarazhangrui/status/2138698515694109179"
+      },
+      {
+        "name": "Matt Turck",
+        "org": "FirstMark Capital · MAD Podcast",
+        "handle": "mattturck",
+        "tag": "投资",
+        "text": "他把 Ivan Burazin 去年假期发的那条翻出来：当时挨了不少骂，可如今 Daytona 的 2026 wrapped 是营收 70 倍、完成 8400 万美元融资。「去年假期他为这条推文挨了喷，现在看，他当时确实嗅到了什么。」——被笑过的判断未必是错的判断。",
+        "url": "https://x.com/mattturck/status/2138712457728172170"
+      },
+      {
+        "name": "Alex Albert",
+        "org": "Anthropic 研究员 · Inside Anthropic 主持",
+        "handle": "alexalbert__",
+        "tag": "观察",
+        "text": "跨年那天他只抛了一个问题：「你对 2027 年 AI 的预测是什么？」并把自己 2025 和 2026 两年的预测串一并贴出，一百六十多条回复。前沿实验室的人把话筒递出去，这些预测串本身就是最好的对照材料——明年这时候，谁押对了。",
+        "url": "https://x.com/alexalbert__/status/2138674043381583896"
+      }
+    ]
+  },
+  "blog": {
+    "label": "",
+    "items": []
+  },
+  "colophon": {
+    "source": "follow-builders feed · 14 位建造者 · 31 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 14 位建造者，31 条 X 动态，1 期播客，0 篇博客；数据截止 2027-01-01 06:29 UTC",
+    "generatedAt": "2027-01-02T02:00:00Z"
+  }
+}
